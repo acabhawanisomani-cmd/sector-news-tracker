@@ -7,7 +7,7 @@
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcnI1bmgwbXdkTUMtVmtSX2FEeS0yU1RrOWtBU3NqY3ZyWTNYajdKbGlnYkNDd3lwR2V6dzRCaENSX05LbW5nYUxPLTk1b2Y1a0QwVGtyeU8zVDM4QmFTSUpKM0ZzVGJIaDRBS3k2ZzZXcWJSLUh6dDNWLVQ5XzFoQk1sLVNFVFBqZ3ZqM2ZwY0F5SjJnUUV5eC1kVldKOW1KajBfQnFlSmlIM3l4Y2c?oc=5",
     "image": "",
     "published_at": "Sun, 29 Nov 2026 10:43:59 GMT",
-    "fetched_at": "2026-11-29T17:37:24.577468+00:00"
+    "fetched_at": "2026-11-29T23:55:46.460479+00:00"
   },
   {
     "id": "d3b4763e7f6d",
@@ -17,17 +17,7 @@
     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOY2NTN0tTNWIwZVV1eU9CRFFPZ2JSS3RhZk55T0o5akpRMGxrM0VMYzNZNlNiTDVsNERxQUZHdDdlQ0lWdThjaF85NDNKcWRrRWpjUGoxeHptNDRrSjF2WE93blE3N2s5RFNyUi1LX0NLX2I3M2puTzBZSjZsYXNqdkNLZ0drR0pXWS1hYmk3ckRiWHhod3B3a0VxZDFfN1ZYVERsdmxMNVJyanFRU09mSTdmY3NBcTBaZlhRNndlcmNCQi1LQUFHSnVGMm16ZE5MRFJZc0N3?oc=5",
     "image": "",
     "published_at": "Tue, 24 Nov 2026 15:52:39 GMT",
-    "fetched_at": "2026-11-29T17:37:24.577524+00:00"
-  },
-  {
-    "id": "a470f5694554",
-    "title": "Anthropic’s expansion will test real estate markets from coast to coast",
-    "source": "The Real Deal",
-    "summary": "Anthropic’s expansion will test real estate markets from coast to coast&nbsp;&nbsp;The Real Deal",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZm9PZnVRTWhhSGlFSHk1WDBsT0gwRXdCcmpYRXpwMllxQjFXV0xHejAwOVNseGc5a1VOVnRINTEzVzEzTHlnc2ZuQVJ0UEVodnN2NnV5SFI1dTM5Tk5kRnFuZjQxTlFXUW9Wcl9kTU9OcmU0NE9KQ09fRVZnSnczTVBiZ2hIQVFQdGpYTzJ3?oc=5",
-    "image": "",
-    "published_at": "Sun, 29 Nov 2026 14:00:00 GMT",
-    "fetched_at": "2026-11-29T17:37:24.577547+00:00"
+    "fetched_at": "2026-11-29T23:55:46.460509+00:00"
   },
   {
     "id": "6a967bd96a2c",
@@ -37,7 +27,27 @@
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSU9xYzQ3cnBpZ2NDSTBMeXJXUmoyWkNGX1NNLUpHQUhzdTVONG5CcGVxWW5KUDhBN1ZnME9XNDczZjZtZzc5aF9uQ0xDS3NfMUI3b2hPSDV5Sk5ZUWpyc2JGcjJDVnhqOE16cnppVlpmMHBQT21sXzdYMEU5TlhSOFRERGRydmc?oc=5",
     "image": "",
     "published_at": "Tue, 10 Nov 2026 08:00:00 GMT",
-    "fetched_at": "2026-11-29T17:37:24.577559+00:00"
+    "fetched_at": "2026-11-29T23:55:46.460526+00:00"
+  },
+  {
+    "id": "a470f5694554",
+    "title": "Anthropic’s expansion will test real estate markets from coast to coast",
+    "source": "The Real Deal",
+    "summary": "Anthropic’s expansion will test real estate markets from coast to coast&nbsp;&nbsp;The Real Deal",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZm9PZnVRTWhhSGlFSHk1WDBsT0gwRXdCcmpYRXpwMllxQjFXV0xHejAwOVNseGc5a1VOVnRINTEzVzEzTHlnc2ZuQVJ0UEVodnN2NnV5SFI1dTM5Tk5kRnFuZjQxTlFXUW9Wcl9kTU9OcmU0NE9KQ09fRVZnSnczTVBiZ2hIQVFQdGpYTzJ3?oc=5",
+    "image": "",
+    "published_at": "Sun, 29 Nov 2026 14:00:00 GMT",
+    "fetched_at": "2026-11-29T23:55:46.460551+00:00"
+  },
+  {
+    "id": "31ba2fd773b2",
+    "title": "Egypt’s Association of Real Estate Developers discusses local market challenges with Senate",
+    "source": "Dailynewsegypt",
+    "summary": "Egypt’s Association of Real Estate Developers discusses local market challenges with Senate&nbsp;&nbsp;Dailynewsegypt",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM2NzTVVHRUJkQ3h5cUcxdWlFZXl0Nkc0VzhLd1NHUkZiMUdTY2J1TXBlWnBMaFIxLWhsTWtCc0tSZGJGTHBVYndrWHBEcGMwRDdiNXRvT05vaUNFancwOXVpSTFQQnVFcjhWdjdTd1k2T0o2Zmw1dmxuNjI2eW9EekJSRjM0NENHSmFGdXcycEd2N3dNNk56NU9vMkppcG1qNm9BdE55Si1kNm9WZjE1cjcyR293eW14dUNPWDlMc3BQc0JlS1JzSQ?oc=5",
+    "image": "",
+    "published_at": "Sun, 29 Nov 2026 17:55:56 GMT",
+    "fetched_at": "2026-11-29T23:55:46.460573+00:00"
   },
   {
     "id": "30392c18c577",
@@ -47,17 +57,27 @@
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWVGNwQ1B6TFdsYlg5VENXZ3djc2FXTjRvNkRLOFVORGFHLWNfN1lQU1ZtalpvbE41d0RwRVl5alk1cXk2RHhzVEJkNjIzeG90amxtUU9BdnZHdWpoTjNDZ21FdERqSUhkbndJQkxNOA?oc=5",
     "image": "",
     "published_at": "Fri, 27 Nov 2026 21:51:53 GMT",
-    "fetched_at": "2026-11-29T17:37:24.577572+00:00"
+    "fetched_at": "2026-11-29T23:55:46.460589+00:00"
   },
   {
     "id": "aa6ba8c74d8f",
-    "title": "President Lee Jae Myung: Core Regions' Prices Plummeting",
+    "title": "President Lee: Core Home Prices Fall by Billions",
     "source": "조선일보",
-    "summary": "President Lee Jae Myung: Core Regions' Prices Plummeting&nbsp;&nbsp;조선일보",
+    "summary": "President Lee: Core Home Prices Fall by Billions&nbsp;&nbsp;조선일보",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUWRkMl9PT3dhanpSTzhvSmJuYWNfM25sSEF6UFJOb1JFOW12LUtUdWxGWU5fbGdsM1MxZHJrU0lmNjF1aUM0Y1ZXZFVmYXZQS3FYUVV4TlBMTHZjc3YtZ19yQTZRR0E2MzVUbk41dUZnNzlTUXZZZnVYLXRYT056dEdHN1Zfdm5P?oc=5",
     "image": "",
-    "published_at": "Sun, 29 Nov 2026 15:57:10 GMT",
-    "fetched_at": "2026-11-29T17:37:24.577583+00:00"
+    "published_at": "Sun, 29 Nov 2026 21:21:58 GMT",
+    "fetched_at": "2026-11-29T23:55:46.460606+00:00"
+  },
+  {
+    "id": "05457b2f858a",
+    "title": "Existing-Home Sales",
+    "source": "National Association of REALTORS®",
+    "summary": "Existing-Home Sales&nbsp;&nbsp;National Association of REALTORS®",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORlU4ZXU5RldrUklXSXVXODR3SkhndkM1TXo3eERSeEstTGZDWkZ1MGNtdThnUXZZaGpLSUY4aW5UTC1NN0xoRHQzZmFGTFRmaktIaVZDNVBzclp2TWJyUmgtSm55dk5hYzlWRnkwMlZvRkFtajhQeWdqMC1zMkdfU1lETGVMelNHb1kxMDQ0TQ?oc=5",
+    "image": "",
+    "published_at": "Thu, 12 Nov 2026 08:00:00 GMT",
+    "fetched_at": "2026-11-29T23:55:46.460621+00:00"
   },
   {
     "id": "d774e18b554b",
@@ -67,7 +87,87 @@
     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1BUEkxQVZSQUNNTWstVy1sb1dRYkM3NGs2RkFieS1vX2pUSVpTcFFZX25tR1oxejBYbnhQY2NTUFlYNXBJdHl1a0M0SEFybmU2VHlVQlVWUC1Qc0hYUGxOUHMxZFByUm5FT2RiV0VVWFctbk9rbC00?oc=5",
     "image": "",
     "published_at": "Fri, 27 Nov 2026 10:00:00 GMT",
-    "fetched_at": "2026-11-29T17:37:24.577592+00:00"
+    "fetched_at": "2026-11-29T23:55:46.460636+00:00"
+  },
+  {
+    "id": "054dd54cfd10",
+    "title": "President Lee: \"Public to Buy Homes if Prices Plunge\"... Measures for Monthly Rent and Deposits in the Works (Comprehensive)",
+    "source": "아시아경제",
+    "summary": "President Lee: \"Public to Buy Homes if Prices Plunge\"... Measures for Monthly Rent and Deposits in the Works (Comprehensive)&nbsp;&nbsp;아시아경제",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9XUWJrWU5DRzlOenlJanJTWGxRSEtjSnFCU0tSbEkxZDZlR3IySWFFVUZwbEJ4TTc3UUEwazcyRzBULWxsNXFjT0pBQmJqM3A3TGUyQ0hKNlVGM3dnZlNlRGtpZ3I?oc=5",
+    "image": "",
+    "published_at": "Sun, 29 Nov 2026 22:23:00 GMT",
+    "fetched_at": "2026-11-29T23:55:46.460660+00:00"
+  },
+  {
+    "id": "479747b3f69b",
+    "title": "Facebook Billionaire Backs New AI Tech To Negotiate Property Prices",
+    "source": "Realtor.com",
+    "summary": "Facebook Billionaire Backs New AI Tech To Negotiate Property Prices&nbsp;&nbsp;Realtor.com",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZUlhdmNFeVVPNFNPbmk0dHg2WW9CVDBQNV9pbW9PQkxBV1ZaX1lOcjJabVdTbkRBR1FXQTRSZXhzY1VWMU9oODE4aUJTQUpTTFlCNGlfSFQzTUo4LUYzUUZnU3B5dnR5Z2lEZW9tVFQ1eDRHcm82cUdhTHJZR3dsUHk1aXBpbzF3NmJwTF9QZlBtcU51WlVvRjliLXdhTmE0SzR2OTVR?oc=5",
+    "image": "",
+    "published_at": "Sat, 28 Nov 2026 17:55:00 GMT",
+    "fetched_at": "2026-11-29T23:55:47.497034+00:00"
+  },
+  {
+    "id": "7dcb8addbe08",
+    "title": "Emerging Trends in Real Estate®: Europe 2027",
+    "source": "PwC",
+    "summary": "Emerging Trends in Real Estate®: Europe 2027&nbsp;&nbsp;PwC",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNa3hOWUlTVkNqcWZGS1lfM0l4elZwOTh4ckl0bHJEMVJxaEQ1LVlKakpxOUhNQnFwUDFSZ2N5V3NpVlVlRkNheTlMSXpiUnJ6YTMtdURuRml4RXlBV01MeDVDamstOVlKUUlJd2RfenJOc3NiQ1V6OGJMa0pqRGZxY3Fja1RPN25jNm5XMDllbkV4SzBsUDkxV3FNeG9ZZw?oc=5",
+    "image": "",
+    "published_at": "Tue, 10 Nov 2026 08:00:00 GMT",
+    "fetched_at": "2026-11-29T23:55:47.497072+00:00"
+  },
+  {
+    "id": "a5b333d462de",
+    "title": "Hungary Property Market Data | HU",
+    "source": "Cushman & Wakefield",
+    "summary": "Hungary Property Market Data | HU&nbsp;&nbsp;Cushman & Wakefield",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5nQVRRaFVhdzk4QmE2dDBsbDFpQklHdFZMSE5QUkZrZ0hyN21tVml0bUlVc2dKOF9yVFQ5SWdVZ0wwN2JubVhxU05neWZoMzB1SUJQN1E5YmlLWWMxMUYxRy13VVRtQmtDS0RnSUZkeUl1VE5MUDV6X3Y0NA?oc=5",
+    "image": "",
+    "published_at": "Mon, 16 Nov 2026 08:00:00 GMT",
+    "fetched_at": "2026-11-29T23:55:47.497105+00:00"
+  },
+  {
+    "id": "0bcf49089285",
+    "title": "Japan Residential Real Estate Market Analysis 2026",
+    "source": "Global Property Guide",
+    "summary": "Japan Residential Real Estate Market Analysis 2026&nbsp;&nbsp;Global Property Guide",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4M3BlSkdQY1NRUU9YM0JtNy1TV1E3Snk2QWdIQ04zNW1TRkphaUdEZkVIb21fbWs3ZGlDakQ2ZTFoVWZXQ25lbnhVNjUtZ2RrS2VrWHJSTFI5bG02TS1NdERKQ2dYS09rZGJZSA?oc=5",
+    "image": "",
+    "published_at": "Sun, 01 Nov 2026 07:00:00 GMT",
+    "fetched_at": "2026-11-29T23:55:47.497122+00:00"
+  },
+  {
+    "id": "1650d15c6f86",
+    "title": "Market Watch",
+    "source": "TRREB",
+    "summary": "Market Watch&nbsp;&nbsp;TRREB",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9pMElYazZnMTNaamFUb05yaEZNMUpzczQxaEJqRE1pUW81cEpiWXA0Y29IWUw3S1JwY2xneUlxUXNKYmxyVjhDM1FteDQzUGJ0VVI5bw?oc=5",
+    "image": "",
+    "published_at": "Thu, 19 Nov 2026 08:00:00 GMT",
+    "fetched_at": "2026-11-29T23:55:47.497134+00:00"
+  },
+  {
+    "id": "bf86ae6fe7e9",
+    "title": "2027 Commercial Real Estate Outlook",
+    "source": "Deloitte",
+    "summary": "2027 Commercial Real Estate Outlook&nbsp;&nbsp;Deloitte",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOckRVZFVWZlZad1hiMmxVQml6eEEwUWR1SFJPRm1SWVQ1NXFsLVlsM0JMb1FDS1pFdE42aWFMWmtkU3Y1WWRQMEppZUZXZFphTm5uWnJrUlhLQ2poN21qXzU4R3BjR3dTbGNCSW9yR1hXd2dEblJQMmp4OWIza2l2WUJobHhXZDB0Mk1FZnVLN0VGY3c1T0RjZHJTalVPWTY1am1tRGNrNHA0bEd1dFJBZ3NocXVBWjJUSm82WDNQN256aE44eUJEcWlxek5vM0FiOGRraHRpVQ?oc=5",
+    "image": "",
+    "published_at": "Thu, 24 Sep 2026 07:00:00 GMT",
+    "fetched_at": "2026-11-29T23:55:47.497149+00:00"
+  },
+  {
+    "id": "22b3df7cb187",
+    "title": "President Lee: “Property Prices in Key Areas Have Fallen by a Surprising Amount”",
+    "source": "파이낸셜뉴스",
+    "summary": "President Lee: “Property Prices in Key Areas Have Fallen by a Surprising Amount”&nbsp;&nbsp;파이낸셜뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE05cHNkYnMzNXJoSEFzYXZNaVZ6cWtHdm8wdmEyRXU1cXlfTHJubmlpemUtOUV2QjRIMHM4M2NHcGR5WnFyclJmNkhFd3Rqeld5Y0xldEJTbnc?oc=5",
+    "image": "",
+    "published_at": "Sun, 29 Nov 2026 07:50:18 GMT",
+    "fetched_at": "2026-11-29T23:55:47.497177+00:00"
   },
   {
     "id": "9a5c3b4cbb50",
@@ -80,16 +180,6 @@
     "fetched_at": "2026-11-29T17:37:24.577603+00:00"
   },
   {
-    "id": "05457b2f858a",
-    "title": "Existing-Home Sales",
-    "source": "National Association of REALTORS®",
-    "summary": "Existing-Home Sales&nbsp;&nbsp;National Association of REALTORS®",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORlU4ZXU5RldrUklXSXVXODR3SkhndkM1TXo3eERSeEstTGZDWkZ1MGNtdThnUXZZaGpLSUY4aW5UTC1NN0xoRHQzZmFGTFRmaktIaVZDNVBzclp2TWJyUmgtSm55dk5hYzlWRnkwMlZvRkFtajhQeWdqMC1zMkdfU1lETGVMelNHb1kxMDQ0TQ?oc=5",
-    "image": "",
-    "published_at": "Thu, 12 Nov 2026 08:00:00 GMT",
-    "fetched_at": "2026-11-29T17:37:24.577612+00:00"
-  },
-  {
     "id": "a8d91ff0641f",
     "title": "Homes aren't selling. Here's the new playbook for selling yours",
     "source": "USA Today",
@@ -98,26 +188,6 @@
     "image": "",
     "published_at": "Thu, 12 Nov 2026 08:00:00 GMT",
     "fetched_at": "2026-11-29T17:37:24.577622+00:00"
-  },
-  {
-    "id": "479747b3f69b",
-    "title": "Facebook Billionaire Backs New AI Tech To Negotiate Property Prices",
-    "source": "Realtor.com",
-    "summary": "Facebook Billionaire Backs New AI Tech To Negotiate Property Prices&nbsp;&nbsp;Realtor.com",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZUlhdmNFeVVPNFNPbmk0dHg2WW9CVDBQNV9pbW9PQkxBV1ZaX1lOcjJabVdTbkRBR1FXQTRSZXhzY1VWMU9oODE4aUJTQUpTTFlCNGlfSFQzTUo4LUYzUUZnU3B5dnR5Z2lEZW9tVFQ1eDRHcm82cUdhTHJZR3dsUHk1aXBpbzF3NmJwTF9QZlBtcU51WlVvRjliLXdhTmE0SzR2OTVR?oc=5",
-    "image": "",
-    "published_at": "Sat, 28 Nov 2026 17:55:00 GMT",
-    "fetched_at": "2026-11-29T17:37:25.479754+00:00"
-  },
-  {
-    "id": "7dcb8addbe08",
-    "title": "Emerging Trends in Real Estate®: Europe 2027",
-    "source": "PwC",
-    "summary": "Emerging Trends in Real Estate®: Europe 2027&nbsp;&nbsp;PwC",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNa3hOWUlTVkNqcWZGS1lfM0l4elZwOTh4ckl0bHJEMVJxaEQ1LVlKakpxOUhNQnFwUDFSZ2N5V3NpVlVlRkNheTlMSXpiUnJ6YTMtdURuRml4RXlBV01MeDVDamstOVlKUUlJd2RfenJOc3NiQ1V6OGJMa0pqRGZxY3Fja1RPN25jNm5XMDllbkV4SzBsUDkxV3FNeG9ZZw?oc=5",
-    "image": "",
-    "published_at": "Tue, 10 Nov 2026 08:00:00 GMT",
-    "fetched_at": "2026-11-29T17:37:25.479775+00:00"
   },
   {
     "id": "739b67fe3490",
@@ -130,26 +200,6 @@
     "fetched_at": "2026-11-29T17:37:25.479783+00:00"
   },
   {
-    "id": "bf86ae6fe7e9",
-    "title": "2027 Commercial Real Estate Outlook",
-    "source": "Deloitte",
-    "summary": "2027 Commercial Real Estate Outlook&nbsp;&nbsp;Deloitte",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOckRVZFVWZlZad1hiMmxVQml6eEEwUWR1SFJPRm1SWVQ1NXFsLVlsM0JMb1FDS1pFdE42aWFMWmtkU3Y1WWRQMEppZUZXZFphTm5uWnJrUlhLQ2poN21qXzU4R3BjR3dTbGNCSW9yR1hXd2dEblJQMmp4OWIza2l2WUJobHhXZDB0Mk1FZnVLN0VGY3c1T0RjZHJTalVPWTY1am1tRGNrNHA0bEd1dFJBZ3NocXVBWjJUSm82WDNQN256aE44eUJEcWlxek5vM0FiOGRraHRpVQ?oc=5",
-    "image": "",
-    "published_at": "Thu, 24 Sep 2026 07:00:00 GMT",
-    "fetched_at": "2026-11-29T17:37:25.479791+00:00"
-  },
-  {
-    "id": "22b3df7cb187",
-    "title": "President Lee: “Property Prices in Key Areas Have Fallen by a Surprising Amount”",
-    "source": "파이낸셜뉴스",
-    "summary": "President Lee: “Property Prices in Key Areas Have Fallen by a Surprising Amount”&nbsp;&nbsp;파이낸셜뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE05cHNkYnMzNXJoSEFzYXZNaVZ6cWtHdm8wdmEyRXU1cXlfTHJubmlpemUtOUV2QjRIMHM4M2NHcGR5WnFyclJmNkhFd3Rqeld5Y0xldEJTbnc?oc=5",
-    "image": "",
-    "published_at": "Sun, 29 Nov 2026 07:50:18 GMT",
-    "fetched_at": "2026-11-29T17:37:25.479810+00:00"
-  },
-  {
     "id": "0550531281a7",
     "title": "8 Key Trends Reshaping Property Insurance Claims and Loss Adjusting",
     "source": "Beinsure",
@@ -158,16 +208,6 @@
     "image": "",
     "published_at": "Sat, 28 Nov 2026 15:32:48 GMT",
     "fetched_at": "2026-11-29T17:37:25.479821+00:00"
-  },
-  {
-    "id": "1650d15c6f86",
-    "title": "Market Watch",
-    "source": "TRREB",
-    "summary": "Market Watch&nbsp;&nbsp;TRREB",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9pMElYazZnMTNaamFUb05yaEZNMUpzczQxaEJqRE1pUW81cEpiWXA0Y29IWUw3S1JwY2xneUlxUXNKYmxyVjhDM1FteDQzUGJ0VVI5bw?oc=5",
-    "image": "",
-    "published_at": "Thu, 19 Nov 2026 08:00:00 GMT",
-    "fetched_at": "2026-11-29T17:37:25.479830+00:00"
   },
   {
     "id": "5bcb6462fc61",
@@ -238,16 +278,6 @@
     "image": "",
     "published_at": "Wed, 04 Nov 2026 08:00:00 GMT",
     "fetched_at": "2026-11-29T08:33:10.391604+00:00"
-  },
-  {
-    "id": "a5b333d462de",
-    "title": "Hungary Property Market Data | HU",
-    "source": "Cushman & Wakefield",
-    "summary": "Hungary Property Market Data | HU&nbsp;&nbsp;Cushman & Wakefield",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5nQVRRaFVhdzk4QmE2dDBsbDFpQklHdFZMSE5QUkZrZ0hyN21tVml0bUlVc2dKOF9yVFQ5SWdVZ0wwN2JubVhxU05neWZoMzB1SUJQN1E5YmlLWWMxMUYxRy13VVRtQmtDS0RnSUZkeUl1VE5MUDV6X3Y0NA?oc=5",
-    "image": "",
-    "published_at": "Mon, 16 Nov 2026 08:00:00 GMT",
-    "fetched_at": "2026-11-29T08:33:11.308459+00:00"
   },
   {
     "id": "ae809c15e03c",
@@ -468,35 +498,5 @@
     "image": "",
     "published_at": "Mon, 23 Nov 2026 10:00:01 GMT",
     "fetched_at": "2026-11-26T23:40:38.308560+00:00"
-  },
-  {
-    "id": "7a0c9d9cb752",
-    "title": "Market has sufficient, but largely unused housing stock",
-    "source": "eKathimerini.com",
-    "summary": "Market has sufficient, but largely unused housing stock&nbsp;&nbsp;eKathimerini.com",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNk1aVmVxejdXVUFBeWJvaGJtNGtjdXZvSG9YZUM2TndMMGtZWTVQS3VPRTFZSjYwNnNSQU9YeTBfNXIyZlRFWHhOcnBsMjJFV2g3VGg1SEs0SEY3bUJ4ZjJhTXJlUmJma0JYUVBvSGpmejZyVVA0UlNpdzJ3N0NfM19ZeWhtYXJpQVEzdk0xbEVrNnNPSEVmM21mS0RYVHVOOFZRQVR0cE1jd2MwY3pFZ2tR?oc=5",
-    "image": "",
-    "published_at": "Thu, 26 Nov 2026 15:13:20 GMT",
-    "fetched_at": "2026-11-26T23:40:38.308633+00:00"
-  },
-  {
-    "id": "6c5dfecf48f8",
-    "title": "Exploring ways buyers and investors can succeed in the property market now",
-    "source": "Ticker News",
-    "summary": "Exploring ways buyers and investors can succeed in the property market now&nbsp;&nbsp;Ticker News",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQkRJTnF5V1Z1T2YtaXRPV0pDSDZ1ZTF2R3oxOGlNU3c2TXlOaFd5ZWZSSlJwR2YwVUJ0a0FRNVJ2Uk93U04zallaTlhtRk5XMkhuaDlfckhfTTkzZnBUaGdVQTh4alFfMGJlUGVzVGZHRXFGRjRxTTRlaHIxS2ozM3RtSFZrelFmMUhlQlJzLTNWM0I2dXczMDZjYzUtdw?oc=5",
-    "image": "",
-    "published_at": "Thu, 26 Nov 2026 21:08:37 GMT",
-    "fetched_at": "2026-11-26T23:40:39.229388+00:00"
-  },
-  {
-    "id": "54340ea3b445",
-    "title": "India Records $5.93 Billion in Real Estate Investments, Led by Domestic Capital",
-    "source": "The Realty Today",
-    "summary": "India Records $5.93 Billion in Real Estate Investments, Led by Domestic Capital&nbsp;&nbsp;The Realty Today",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUFB0RUV6c0VRVHR0eXpCUWNrQWs3N1lYdDdYQS12Ulc0TUdEYnNtVFM1cHB3LTJOa2Q0MUpiQ3hTS01DVzBOT0dxUU5yMUZYUW56clpkR2UyQ0pOdHl1bXlMZk15Y2JqaFR4bjNmeHc2bnQweWVTUEFxQ3dkMllYX0pGSGxvYjhkNmNKajlNYlgyTWhBSTFIZnExSm1VTnVSRUI0YTY5ck40ZkhhNTNBdFZ4UDE5aHRpQTVBaDlHRQ?oc=5",
-    "image": "",
-    "published_at": "Thu, 26 Nov 2026 18:22:01 GMT",
-    "fetched_at": "2026-11-26T23:40:39.229409+00:00"
   }
 ]
