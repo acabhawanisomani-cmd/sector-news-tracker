@@ -1,15 +1,5 @@
 [
   {
-    "id": "1d58aa98c7d0",
-    "title": "Which industries became important in Slovenia’s manufacturing sector?",
-    "source": "Britannica",
-    "summary": "Which industries became important in Slovenia’s manufacturing sector?&nbsp;&nbsp;Britannica",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObjcta3hGSFk0UVVZNVFYcG5kRzQ4THlzb0NpZE1EVmtvWnJlamR6MlpMZ3NwMms2enJVSWo5elJKQ1ZZb3dmTTNhNy1QLWY3em1qTWpxemVSLVVoNXRfWHZEb3pFWjVVc3ZQdXNSUkdRZ291S0pLWUhpc1NWNG56ZG13UUtRdkNHLWFZb1VVc1pvSjdvRVk5VHZIcy1XNG9XQ0E?oc=5",
-    "image": "",
-    "published_at": "Thu, 10 Dec 2026 15:34:03 GMT",
-    "fetched_at": "2026-12-13T02:42:05.684967+00:00"
-  },
-  {
     "id": "f42f192d38b3",
     "title": "2027 Manufacturing Industry Outlook",
     "source": "Deloitte",
@@ -17,7 +7,17 @@
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaExYSjNBLW1OTXdrTXBMazNIdEp6LVFYSUl0aWt4cUY1dEIxVFN6Q1plNm5KWUd5eDJHbk9BSVpLX01FdktXMl9JOG4tVnVpU2dhX0ZxckVOOVdQejZXWk1FTXdvMko0cmJCTld4QmNHWDNyVjBqSU1vMkp0RFNIb05oWmVMTVNSRk1ra3F0bmc4TmtwcFoyUnl0X3lfTk9WbEdGU3BKRmxRSmlwaTJqRzRoZGozVmlZMnc?oc=5",
     "image": "",
     "published_at": "Tue, 17 Nov 2026 08:00:00 GMT",
-    "fetched_at": "2026-12-13T02:42:05.684993+00:00"
+    "fetched_at": "2026-12-13T17:19:41.254425+00:00"
+  },
+  {
+    "id": "1d58aa98c7d0",
+    "title": "Which industries became important in Slovenia’s manufacturing sector?",
+    "source": "Britannica",
+    "summary": "Which industries became important in Slovenia’s manufacturing sector?&nbsp;&nbsp;Britannica",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObjcta3hGSFk0UVVZNVFYcG5kRzQ4THlzb0NpZE1EVmtvWnJlamR6MlpMZ3NwMms2enJVSWo5elJKQ1ZZb3dmTTNhNy1QLWY3em1qTWpxemVSLVVoNXRfWHZEb3pFWjVVc3ZQdXNSUkdRZ291S0pLWUhpc1NWNG56ZG13UUtRdkNHLWFZb1VVc1pvSjdvRVk5VHZIcy1XNG9XQ0E?oc=5",
+    "image": "",
+    "published_at": "Thu, 10 Dec 2026 15:34:03 GMT",
+    "fetched_at": "2026-12-13T17:19:41.254462+00:00"
   },
   {
     "id": "9772c421e31e",
@@ -27,7 +27,7 @@
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV2xDMUpfeGNLT0x6NFQxa3U1SDc3VHRPVk5hcXM5czFNb2VIZENIb3ZCQTdlRFVKdDNmelY4anlLclIxU3Y0dWplUGxuZEVJaFJJTThtQVhxNGVJOWFSa3J5ZnNCUzVneVJSUnBkV284TXFIcU9qTlk5WmIyMHYycFlkVlA0S2J1RUNGQUtpMVQ5N0h4clFOY21oTjVnTjhiTmtQRk8wQlBwakVxSmRyMlZxNlZwZw?oc=5",
     "image": "",
     "published_at": "Fri, 11 Dec 2026 10:05:34 GMT",
-    "fetched_at": "2026-12-13T02:42:05.685010+00:00"
+    "fetched_at": "2026-12-13T17:19:41.254477+00:00"
   },
   {
     "id": "62a98a85de8b",
@@ -37,7 +37,7 @@
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNakhuNlU4TmpnTmlCWlhzZ3V6OTBCNTNnMVlST2Z5OTc0SE12X1BIaUM5N2c3WGxlM3lrdUlxWjYzekFzc0N5ZzZHQ0Vjc3V0Nk12ZnplWTBjODdnRWZobTVNSWZvOEMzbkZWSnZQZkNSMHJ3eVBnMVhXZ3VqTTRsMWRMRFVpSkVXRGFqZ0xFancyVVZPMWVERC1PN18xaE9yOFhFeGRIZlRyR0JVbFQwTGFmcU82dV9nVmR6Zmhrb3Q4V3RRSGk4?oc=5",
     "image": "",
     "published_at": "Tue, 08 Dec 2026 22:45:47 GMT",
-    "fetched_at": "2026-12-13T02:42:05.685024+00:00"
+    "fetched_at": "2026-12-13T17:19:41.254488+00:00"
   },
   {
     "id": "77e8dd2564c6",
@@ -47,7 +47,157 @@
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PQmQzSUhKOG1JVHFRem95OGx2R09tR0hnSHNFb2M1UFB5Ym5FT0tybXl6OW40MS1teTU3THBOZEFtaHFSVUkzUHVkYlBZTl9VaG5UM2Zfc1pBUTV2V21NUEZNUXZ5cG1TWHBLbVNZaVFKRGRN?oc=5",
     "image": "",
     "published_at": "Thu, 10 Dec 2026 20:31:26 GMT",
-    "fetched_at": "2026-12-13T02:42:05.685037+00:00"
+    "fetched_at": "2026-12-13T17:19:41.254499+00:00"
+  },
+  {
+    "id": "b85aaa58f7d4",
+    "title": "Welspun Corp, Perma-Pipe lay foundation stone for $125 million pipe facility in Jordan",
+    "source": "ET Manufacturing",
+    "summary": "Welspun Corp, Perma-Pipe lay foundation stone for $125 million pipe facility in Jordan&nbsp;&nbsp;ET Manufacturing",
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNNWlqTllWS3JaNFlheTFscE5kRFFDNnVfa2ZXLWRZNTU0XzJtQmowZ09Wdjk2Z2tLNGZzaGRiUUZDbXJwbzltYy1vLWZ4QnV2Vm9FV1JENXZkdTVIeUZfSDN1bi1fbkUxNUZUbzdHTUVpaFJvemtzU0NlRWpudXE2Qm1LQXVtZEVXdW5BS1Z5NDZFUy1Mc1BJOTlmaGtYNXhHUWZkVE92c3o3VGFKb3R2Y2lTREIxX00xRkY0VGUxaUJWWWhrVFRSV3I3UVNVWjhGTFUtd3pLVE0tRDZ3RzgwMDhhVllqaWF1RDktdXVWR0_SAfYBQVVfeXFMTkpGVnRJQnZCNE4zcE9IUW5KTk9zanRkeWdzRHhBdS1XSWpQQ2Z5VF85dHN2WTYteWU5cWFmUjFldXl1eXc2anFMc0R5Zk0ta1VCbzBsMkdtc1FGZVBac0w4bFJHNmpreWVpd3NaaFM0ZFY5bjEwN3EwN180d1Rid0xnXzVFdjNhX1k1LXpWY1pRbC16cG03ZjlhakNSTFlDMEZUY3JDMHQ2bXRfNHdIM2E5VG9Xam11M2ZnNU9XRVhndC1ZZnZRZEluOWthU0ZyUmFxZ1J6alVDNE16X0hlOHFBaGNHaVB6bjhWTHphaXJVNGRTcWV3?oc=5",
+    "image": "",
+    "published_at": "Sun, 13 Dec 2026 15:21:13 GMT",
+    "fetched_at": "2026-12-13T17:19:41.254514+00:00"
+  },
+  {
+    "id": "f0efc768e526",
+    "title": "Manufacturing industry outlook",
+    "source": "RSM US",
+    "summary": "Manufacturing industry outlook&nbsp;&nbsp;RSM US",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQjU5SThaZE43QXRRdVNsdWp1ZkpUWnBYUFpzTFgxYUpOSERDY1hJWEh1OGZpWGRTSGZOZVBKY1c3dzl3UTVTZlBId0lSenJ0eFZXUF9kVmtfcWJsZE1LaVUwNkNNS2VYVFhGMWFZWWdFTHlYOFJHZE40MGt5WnRMZndMTQ?oc=5",
+    "image": "",
+    "published_at": "Thu, 10 Sep 2026 07:00:00 GMT",
+    "fetched_at": "2026-12-13T17:19:41.254523+00:00"
+  },
+  {
+    "id": "62f7d2071e06",
+    "title": "4 Solid Stocks to Buy as Manufacturing Sector Makes Steady Recovery",
+    "source": "Yahoo Finance",
+    "summary": "4 Solid Stocks to Buy as Manufacturing Sector Makes Steady Recovery&nbsp;&nbsp;Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcFJYWFdqV2FmT1o1YWlwS1RlWUtSWEVsNWNJVWNKSk84V2dVLUNYbzRTNmFPcDJPQjhXeUVSUHhZV2dLeHFrWXl1UjhIbVNSQjFFcHRfOHcwc2FjNEVKaFJmb1kzeHVmd3FPaTBhV1hBUDE4Y21VVDhNQ25jdzFhdHR1Y3FxTUliOWlNSTh5Ry1hbWgwU0ZObi1tUUkzZw?oc=5",
+    "image": "",
+    "published_at": "Thu, 03 Dec 2026 14:24:00 GMT",
+    "fetched_at": "2026-12-13T17:19:41.254536+00:00"
+  },
+  {
+    "id": "9079df9518aa",
+    "title": "ITA, Confindustria bring Italian aerospace companies to the US",
+    "source": "Aerospace Manufacturing and Design",
+    "summary": "ITA, Confindustria bring Italian aerospace companies to the US&nbsp;&nbsp;Aerospace Manufacturing and Design",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOWhSYTRwZGxDOGpDQVgwWFBtVU5XV3JKbDAwUmtkZzVaQVltYjdfa25wNUE1WUMzczFJdHFrdE1Sc1AtUGNGTk9waW1KRW04Q1pSZlZsVWpCZXRtS2p6VHVMb2JyY1RjeENZT19nc3Vabm9jdW9DMmQyTXBJZkdaWnlsQU43NnJvU1N3NUptS1RxX2VpdUJnUHR2dm93RDBsbnZpdklOMklJbzNG?oc=5",
+    "image": "",
+    "published_at": "Sun, 13 Dec 2026 08:00:00 GMT",
+    "fetched_at": "2026-12-13T17:19:41.254548+00:00"
+  },
+  {
+    "id": "6309bf39cee1",
+    "title": "2026 supply chain survey: Manufacturing insights",
+    "source": "kpmg.com",
+    "summary": "2026 supply chain survey: Manufacturing insights&nbsp;&nbsp;kpmg.com",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVnNKMnFRYzZaMU05QzNtc2tTZjA0ZXRWcjlEMUlkbTgzZlNNVVhza3c4ZWluTDV3RXZPNUtuWjctWVU3UzhHTEUta1BrUWRCZFVjaTZObll3OFlCS3lLdE95Ujd5VE93RDRRUHNOZUhGVUNVajFQbExZVFZDLVlacExKMHNKTzA?oc=5",
+    "image": "",
+    "published_at": "Fri, 11 Dec 2026 11:36:41 GMT",
+    "fetched_at": "2026-12-13T17:19:41.254558+00:00"
+  },
+  {
+    "id": "e33ba64fd46f",
+    "title": "Above the Fold: Supply Chain Logistics News (December 11, 2026)",
+    "source": "Talking Logistics with Adrian Gonzalez",
+    "summary": "Above the Fold: Supply Chain Logistics News (December 11, 2026)&nbsp;&nbsp;Talking Logistics with Adrian Gonzalez",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS3dTN3RpY2VXS2VsdE1LTzI2bVFhRzFtS1A5b0xhUlpRcVZFQzhubkM4SFFvNDdkeWUxS2hzTnRIYklfNTQ1SlNyQVBfZGRzbmYyMkhLTWlxb3o3alBxYk14ZUVCOEd3ZnR2d2lzNWw0QzBlcHY1dmdkUS0zUWhiZl9MT3hOV2t2emVXdTBYTUJrNGZXV2hRYlQxMXQxQmNnRkE?oc=5",
+    "image": "",
+    "published_at": "Fri, 11 Dec 2026 14:41:04 GMT",
+    "fetched_at": "2026-12-13T17:19:42.274745+00:00"
+  },
+  {
+    "id": "0ff8b19b1b06",
+    "title": "The AI Supply Chain Is Becoming Systemically Fragile",
+    "source": "Logistics Viewpoints",
+    "summary": "The AI Supply Chain Is Becoming Systemically Fragile&nbsp;&nbsp;Logistics Viewpoints",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZlgyVjFuWVM3OWhLOWd6empiTmNfTzdQY3BLekJpNVRod2piVUFZdVYySXpqOFdzSDV1QnNhV0R0RVNPbndiRlNmaURMYjJIeG4tSUY4YzE5V1FCQzFDMmdfTVA5WkZyenNpdFdoVG1wM3RGWXBPaDFTa3BkT29TYi1iVFJ4bVVNNkN1SnRDQzg1ZlpzRWRmeGtZdVI?oc=5",
+    "image": "",
+    "published_at": "Thu, 10 Dec 2026 16:00:00 GMT",
+    "fetched_at": "2026-12-13T17:19:42.274774+00:00"
+  },
+  {
+    "id": "ff475a6d3ea8",
+    "title": "Talking Supply Chain: Which decisions should AI be allowed to make?",
+    "source": "Supply Chain Management Review",
+    "summary": "Talking Supply Chain: Which decisions should AI be allowed to make?&nbsp;&nbsp;Supply Chain Management Review",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbHdRWUpyS0JmdTlQbXFyRmRnMmZ3ZVZxYU8xT3ZVQWxWUWdtMlQzd0hSLUYyWTNGUHI2Y3JuQWozazB5eXJpMkRmNDROeW9JSjFBc3dFRnpaTmVxOE5XOG5GRG1Cb1B5X01uOUNFcktRbTNLMFRLN3pXRGZyR09WSTdLTS1iMEY5LTZ6aDNocm9BQ084ZHRheXl3?oc=5",
+    "image": "",
+    "published_at": "Thu, 10 Dec 2026 16:20:00 GMT",
+    "fetched_at": "2026-12-13T17:19:42.274790+00:00"
+  },
+  {
+    "id": "4bd7533cc370",
+    "title": "Kuehne+Nagel Lifts US-Mexico Border Warehousing to 186,000m²",
+    "source": "Supply Chain Digital",
+    "summary": "Kuehne+Nagel Lifts US-Mexico Border Warehousing to 186,000m²&nbsp;&nbsp;Supply Chain Digital",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdW5vZTZyc0I1azFMUXZKYzQ0M0FDZFlCbnBwenNCNHNJVld6MXd4VVNKcjY5aEtjeVRncmRJUERrOVZqaHdZcU9fRUJvMWJFcXMtRDl4RmhkOXpOWldBclU4VXgtU09kckEwYzZ0ZldBcWJhU2YyLWtGQ1dvSTU2dzV6UEdqRzFSenR0aUV5TGpDeTlySUdiLU10ejJDX0lUZWc?oc=5",
+    "image": "",
+    "published_at": "Thu, 10 Dec 2026 14:43:48 GMT",
+    "fetched_at": "2026-12-13T17:19:42.274805+00:00"
+  },
+  {
+    "id": "3100d20a5f86",
+    "title": "The supply chain you never notice",
+    "source": "Welcome to the United Nations",
+    "summary": "The supply chain you never notice&nbsp;&nbsp;Welcome to the United Nations",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14LVpuQlJqYzVYc1hyQm9USHFsY1otcGJaU2RsSUhxVHZNbEw1VjYydkdsZTN5OTl4Y2Z5SEJlYnVlY1hsazJzLXhzTzFQbWZEbUVyb3htQWZYTk1RNlMxcENXbWNnWTlXeEFHVA?oc=5",
+    "image": "",
+    "published_at": "Mon, 07 Dec 2026 23:30:58 GMT",
+    "fetched_at": "2026-12-13T17:19:42.274817+00:00"
+  },
+  {
+    "id": "5ed66706ab30",
+    "title": "Where Is AI Delivering Measurable Results in Supply Chains?",
+    "source": "Inbound Logistics",
+    "summary": "Where Is AI Delivering Measurable Results in Supply Chains?&nbsp;&nbsp;Inbound Logistics",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ0hNRXVjajVvUWJqdkE1OUdWRGpjMzhScDM3Q2xhUklKSWRPNDdLMXpBV2hGLUExSXhJREdhNDB1TVhJbWFVOWRPWS1fWXF4RXJMS2Z6NTJNRTdWNk1IR3NsSzN5QVFqaksyNFJsNmotQk9DY1BUVkxBaUtTZmJneU16R2RKX2tkR2dWaU1kTXBiNHJZR216NGxON2dGMUd6MGU4?oc=5",
+    "image": "",
+    "published_at": "Fri, 11 Dec 2026 22:10:28 GMT",
+    "fetched_at": "2026-12-13T17:19:42.274829+00:00"
+  },
+  {
+    "id": "9c6da898729e",
+    "title": "Expeditors locating logistics and supply chain operations in Marshall County",
+    "source": "Mississippi Development Authority",
+    "summary": "Expeditors locating logistics and supply chain operations in Marshall County&nbsp;&nbsp;Mississippi Development Authority",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR3JEQjhjdHhPRWJqR3FDOUs3amhzb09SMFR6d1hCNjU2emwyZS1UOU45eGg3SDJIbVhiT05ldXloeTNldlFva0JBYTNCUzdWWVVSSHM2WHUxSkVDaTNvN2IyWHBqRl93TVp1dDNhcjViR2M5US1hTy13X0g2MjJjT3pSdG1fLU1IWDJLNlRWV09iQ0NucTBYRW1EcXBsWC00Ul9LMllZTGQ0dw?oc=5",
+    "image": "",
+    "published_at": "Tue, 01 Dec 2026 08:00:00 GMT",
+    "fetched_at": "2026-12-13T17:19:42.274842+00:00"
+  },
+  {
+    "id": "aad5de0ae133",
+    "title": "Volkswagen develops automotive chips to strengthen supply chain control",
+    "source": "Automotive Logistics",
+    "summary": "Volkswagen develops automotive chips to strengthen supply chain control&nbsp;&nbsp;Automotive Logistics",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTDlESFVFLVZqVlVJS0d3M09kZnRkZmgzNWVCQ1p3X1ZtUzdWd016bG5HZlg5WHYzVmdwZGRfUUk2SHNNa2tiR01zRXRNOXB2ejRIeGNZY09PLWdva2xHVU9aZVVrMXBDcmdlRExUR2JYMWdIZDZpNVhxbEhwcmlSaEk2aEwwZnRUWkZtVVJaaEI2d1ZpVTF5ZEh1cERNTXhxS1FEZmVhM0JtQWo5eDlLSjlLcXIyRUJoRWdzMTMyLW90ZEVRdzgxenAwVVRoZGxNVXVLRg?oc=5",
+    "image": "",
+    "published_at": "Fri, 11 Dec 2026 15:04:44 GMT",
+    "fetched_at": "2026-12-13T17:19:42.274854+00:00"
+  },
+  {
+    "id": "ec1902013bf8",
+    "title": "Supply Chain Risk and Opportunity Prediction",
+    "source": "Logistics Business",
+    "summary": "Supply Chain Risk and Opportunity Prediction&nbsp;&nbsp;Logistics Business",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNHhlUkZ1TklZSWtEYjFUUHpGbG5DcDVPelZ6MG1iZ1dHdzBtVk9FdWNYYnlwdW1sUml1SEw3TW1FNnk0VlFrNUVJU180TVRqYVIyNC05QlEwOFpIVmhSM2JiX0dza0M2VFA1TW9UbTkzSFVMWDNJRE1zQkFjRjFLbXFXSm5qa2JNajFOMlVCYWg5Rm5xUWxqdklxVVJXQURpNnk4aHZjZG5RSUpq?oc=5",
+    "image": "",
+    "published_at": "Thu, 10 Dec 2026 14:40:36 GMT",
+    "fetched_at": "2026-12-13T17:19:42.274865+00:00"
+  },
+  {
+    "id": "b53282b813e5",
+    "title": "Retail Supply Chain & Logistics Expo New York",
+    "source": "IRU | World Road Transport Organisation",
+    "summary": "Retail Supply Chain & Logistics Expo New York&nbsp;&nbsp;IRU | World Road Transport Organisation",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUnBDaWhWblZuSlo1cTZHbzlOOHlkR1pnWkZkMVRnS3VVeUpTVXFwUVhsQmFlLW84LVoxS3B1YjVCWXhzZlFaZFZVaThya0ZEYVpUbVRlZkZrY0RYcE5hTnJCczRCb3BMczhIa1VGaE8zak5WdEVSbVp0a0NOeFZmT2kzaXVDVWpwVm5LN0FtSW1VUEU?oc=5",
+    "image": "",
+    "published_at": "Thu, 01 Oct 2026 07:00:00 GMT",
+    "fetched_at": "2026-12-13T17:19:42.274878+00:00"
   },
   {
     "id": "2d789aec7b21",
@@ -80,16 +230,6 @@
     "fetched_at": "2026-12-13T02:42:05.685077+00:00"
   },
   {
-    "id": "62f7d2071e06",
-    "title": "4 Solid Stocks to Buy as Manufacturing Sector Makes Steady Recovery",
-    "source": "Yahoo Finance",
-    "summary": "4 Solid Stocks to Buy as Manufacturing Sector Makes Steady Recovery&nbsp;&nbsp;Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcFJYWFdqV2FmT1o1YWlwS1RlWUtSWEVsNWNJVWNKSk84V2dVLUNYbzRTNmFPcDJPQjhXeUVSUHhZV2dLeHFrWXl1UjhIbVNSQjFFcHRfOHcwc2FjNEVKaFJmb1kzeHVmd3FPaTBhV1hBUDE4Y21VVDhNQ25jdzFhdHR1Y3FxTUliOWlNSTh5Ry1hbWgwU0ZObi1tUUkzZw?oc=5",
-    "image": "",
-    "published_at": "Thu, 03 Dec 2026 14:24:00 GMT",
-    "fetched_at": "2026-12-13T02:42:05.685091+00:00"
-  },
-  {
     "id": "4917a34467a9",
     "title": "Factory Growth Hits 11th Straight Month as 154 New Industrial Manufacturing Projects Planned in November 2026 - WINK News",
     "source": "Southwest Florida",
@@ -100,36 +240,6 @@
     "fetched_at": "2026-12-13T02:42:05.685109+00:00"
   },
   {
-    "id": "e33ba64fd46f",
-    "title": "Above the Fold: Supply Chain Logistics News (December 11, 2026)",
-    "source": "Talking Logistics with Adrian Gonzalez",
-    "summary": "Above the Fold: Supply Chain Logistics News (December 11, 2026)&nbsp;&nbsp;Talking Logistics with Adrian Gonzalez",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS3dTN3RpY2VXS2VsdE1LTzI2bVFhRzFtS1A5b0xhUlpRcVZFQzhubkM4SFFvNDdkeWUxS2hzTnRIYklfNTQ1SlNyQVBfZGRzbmYyMkhLTWlxb3o3alBxYk14ZUVCOEd3ZnR2d2lzNWw0QzBlcHY1dmdkUS0zUWhiZl9MT3hOV2t2emVXdTBYTUJrNGZXV2hRYlQxMXQxQmNnRkE?oc=5",
-    "image": "",
-    "published_at": "Fri, 11 Dec 2026 14:41:04 GMT",
-    "fetched_at": "2026-12-13T02:42:06.670266+00:00"
-  },
-  {
-    "id": "0ff8b19b1b06",
-    "title": "The AI Supply Chain Is Becoming Systemically Fragile",
-    "source": "Logistics Viewpoints",
-    "summary": "The AI Supply Chain Is Becoming Systemically Fragile&nbsp;&nbsp;Logistics Viewpoints",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZlgyVjFuWVM3OWhLOWd6empiTmNfTzdQY3BLekJpNVRod2piVUFZdVYySXpqOFdzSDV1QnNhV0R0RVNPbndiRlNmaURMYjJIeG4tSUY4YzE5V1FCQzFDMmdfTVA5WkZyenNpdFdoVG1wM3RGWXBPaDFTa3BkT29TYi1iVFJ4bVVNNkN1SnRDQzg1ZlpzRWRmeGtZdVI?oc=5",
-    "image": "",
-    "published_at": "Thu, 10 Dec 2026 16:00:00 GMT",
-    "fetched_at": "2026-12-13T02:42:06.670293+00:00"
-  },
-  {
-    "id": "ff475a6d3ea8",
-    "title": "Talking Supply Chain: Which decisions should AI be allowed to make?",
-    "source": "Supply Chain Management Review",
-    "summary": "Talking Supply Chain: Which decisions should AI be allowed to make?&nbsp;&nbsp;Supply Chain Management Review",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbHdRWUpyS0JmdTlQbXFyRmRnMmZ3ZVZxYU8xT3ZVQWxWUWdtMlQzd0hSLUYyWTNGUHI2Y3JuQWozazB5eXJpMkRmNDROeW9JSjFBc3dFRnpaTmVxOE5XOG5GRG1Cb1B5X01uOUNFcktRbTNLMFRLN3pXRGZyR09WSTdLTS1iMEY5LTZ6aDNocm9BQ084ZHRheXl3?oc=5",
-    "image": "",
-    "published_at": "Thu, 10 Dec 2026 16:20:00 GMT",
-    "fetched_at": "2026-12-13T02:42:06.670310+00:00"
-  },
-  {
     "id": "69b25fdea418",
     "title": "Early Threat Detection for Supply Chain Networks",
     "source": "Supply & Demand Chain Executive",
@@ -138,16 +248,6 @@
     "image": "",
     "published_at": "Sat, 12 Dec 2026 17:55:14 GMT",
     "fetched_at": "2026-12-13T02:42:06.670324+00:00"
-  },
-  {
-    "id": "3100d20a5f86",
-    "title": "The supply chain you never notice",
-    "source": "Welcome to the United Nations",
-    "summary": "The supply chain you never notice&nbsp;&nbsp;Welcome to the United Nations",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14LVpuQlJqYzVYc1hyQm9USHFsY1otcGJaU2RsSUhxVHZNbEw1VjYydkdsZTN5OTl4Y2Z5SEJlYnVlY1hsazJzLXhzTzFQbWZEbUVyb3htQWZYTk1RNlMxcENXbWNnWTlXeEFHVA?oc=5",
-    "image": "",
-    "published_at": "Mon, 07 Dec 2026 23:30:58 GMT",
-    "fetched_at": "2026-12-13T02:42:06.670336+00:00"
   },
   {
     "id": "065ab5f3281d",
@@ -168,26 +268,6 @@
     "image": "",
     "published_at": "Sun, 13 Dec 2026 01:30:00 GMT",
     "fetched_at": "2026-12-13T02:42:06.670361+00:00"
-  },
-  {
-    "id": "9c6da898729e",
-    "title": "Expeditors locating logistics and supply chain operations in Marshall County",
-    "source": "Mississippi Development Authority",
-    "summary": "Expeditors locating logistics and supply chain operations in Marshall County&nbsp;&nbsp;Mississippi Development Authority",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR3JEQjhjdHhPRWJqR3FDOUs3amhzb09SMFR6d1hCNjU2emwyZS1UOU45eGg3SDJIbVhiT05ldXloeTNldlFva0JBYTNCUzdWWVVSSHM2WHUxSkVDaTNvN2IyWHBqRl93TVp1dDNhcjViR2M5US1hTy13X0g2MjJjT3pSdG1fLU1IWDJLNlRWV09iQ0NucTBYRW1EcXBsWC00Ul9LMllZTGQ0dw?oc=5",
-    "image": "",
-    "published_at": "Tue, 01 Dec 2026 23:14:34 GMT",
-    "fetched_at": "2026-12-13T02:42:06.670375+00:00"
-  },
-  {
-    "id": "aad5de0ae133",
-    "title": "Volkswagen develops automotive chips to strengthen supply chain control",
-    "source": "Automotive Logistics",
-    "summary": "Volkswagen develops automotive chips to strengthen supply chain control&nbsp;&nbsp;Automotive Logistics",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTDlESFVFLVZqVlVJS0d3M09kZnRkZmgzNWVCQ1p3X1ZtUzdWd016bG5HZlg5WHYzVmdwZGRfUUk2SHNNa2tiR01zRXRNOXB2ejRIeGNZY09PLWdva2xHVU9aZVVrMXBDcmdlRExUR2JYMWdIZDZpNVhxbEhwcmlSaEk2aEwwZnRUWkZtVVJaaEI2d1ZpVTF5ZEh1cERNTXhxS1FEZmVhM0JtQWo5eDlLSjlLcXIyRUJoRWdzMTMyLW90ZEVRdzgxenAwVVRoZGxNVXVLRg?oc=5",
-    "image": "",
-    "published_at": "Fri, 11 Dec 2026 15:04:44 GMT",
-    "fetched_at": "2026-12-13T02:42:06.670388+00:00"
   },
   {
     "id": "aef797be30e0",
@@ -300,16 +380,6 @@
     "fetched_at": "2026-12-12T10:57:04.255391+00:00"
   },
   {
-    "id": "5ed66706ab30",
-    "title": "Where Is AI Delivering Measurable Results in Supply Chains?",
-    "source": "Inbound Logistics",
-    "summary": "Where Is AI Delivering Measurable Results in Supply Chains?&nbsp;&nbsp;Inbound Logistics",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ0hNRXVjajVvUWJqdkE1OUdWRGpjMzhScDM3Q2xhUklKSWRPNDdLMXpBV2hGLUExSXhJREdhNDB1TVhJbWFVOWRPWS1fWXF4RXJMS2Z6NTJNRTdWNk1IR3NsSzN5QVFqaksyNFJsNmotQk9DY1BUVkxBaUtTZmJneU16R2RKX2tkR2dWaU1kTXBiNHJZR216NGxON2dGMUd6MGU4?oc=5",
-    "image": "",
-    "published_at": "Fri, 11 Dec 2026 22:10:28 GMT",
-    "fetched_at": "2026-12-12T10:57:04.255399+00:00"
-  },
-  {
     "id": "74fe737bdf7d",
     "title": "Microreactors Are Going Critical. Can Their Supply Chains Go Commercial?",
     "source": "Logistics Viewpoints",
@@ -328,16 +398,6 @@
     "image": "",
     "published_at": "Fri, 11 Dec 2026 18:55:00 GMT",
     "fetched_at": "2026-12-12T10:57:04.255427+00:00"
-  },
-  {
-    "id": "6309bf39cee1",
-    "title": "2026 supply chain survey: Manufacturing insights",
-    "source": "kpmg.com",
-    "summary": "2026 supply chain survey: Manufacturing insights&nbsp;&nbsp;kpmg.com",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVnNKMnFRYzZaMU05QzNtc2tTZjA0ZXRWcjlEMUlkbTgzZlNNVVhza3c4ZWluTDV3RXZPNUtuWjctWVU3UzhHTEUta1BrUWRCZFVjaTZObll3OFlCS3lLdE95Ujd5VE93RDRRUHNOZUhGVUNVajFQbExZVFZDLVlacExKMHNKTzA?oc=5",
-    "image": "",
-    "published_at": "Fri, 11 Dec 2026 11:36:41 GMT",
-    "fetched_at": "2026-12-11T20:40:01.302141+00:00"
   },
   {
     "id": "cdebc107d4b3",
@@ -438,65 +498,5 @@
     "image": "",
     "published_at": "Thu, 10 Dec 2026 22:42:06 GMT",
     "fetched_at": "2026-12-11T03:11:59.346083+00:00"
-  },
-  {
-    "id": "532d47259c47",
-    "title": "IRG Acquires Manufacturing Plant in Chihuahua",
-    "source": "MEXICONOW",
-    "summary": "IRG Acquires Manufacturing Plant in Chihuahua&nbsp;&nbsp;MEXICONOW",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9odGhNZENYZTFxY2ZVLUlmZFNmWTVMLU0xVVVOazdxbm5TZTZPck45UXc1MnlyOWNuSWFnSVhrbC1CYnUwUjhBai1WcXFIeWRjdzBlQTI3OHdpVW9iaDJ1RzNISjRjNi1TSmhlSlRwOG53eHFkUUZsSQ?oc=5",
-    "image": "",
-    "published_at": "Thu, 10 Dec 2026 21:15:25 GMT",
-    "fetched_at": "2026-12-11T03:11:59.346090+00:00"
-  },
-  {
-    "id": "4bd7533cc370",
-    "title": "Kuehne+Nagel Lifts US-Mexico Border Warehousing to 186,000m²",
-    "source": "Supply Chain Digital",
-    "summary": "Kuehne+Nagel Lifts US-Mexico Border Warehousing to 186,000m²&nbsp;&nbsp;Supply Chain Digital",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdW5vZTZyc0I1azFMUXZKYzQ0M0FDZFlCbnBwenNCNHNJVld6MXd4VVNKcjY5aEtjeVRncmRJUERrOVZqaHdZcU9fRUJvMWJFcXMtRDl4RmhkOXpOWldBclU4VXgtU09kckEwYzZ0ZldBcWJhU2YyLWtGQ1dvSTU2dzV6UEdqRzFSenR0aUV5TGpDeTlySUdiLU10ejJDX0lUZWc?oc=5",
-    "image": "",
-    "published_at": "Thu, 10 Dec 2026 14:43:48 GMT",
-    "fetched_at": "2026-12-11T03:12:00.537051+00:00"
-  },
-  {
-    "id": "d7bced001005",
-    "title": "Q3 2026 Logistics Report: Supply Chain Tech Deals on the Rise",
-    "source": "PitchBook",
-    "summary": "Q3 2026 Logistics Report: Supply Chain Tech Deals on the Rise&nbsp;&nbsp;PitchBook",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZGg1QzNQX2hYcFI1Rm5NSjJhZmw4aTJVdXVtTlNhQ3FYQzFSbjc3T01DaXNNUUtpOVI2bWNQakE0aEVXMHR1SDlWLXVzQzJGN2w2WWxIVHgwaFU2U05lVG80Vzk1UkhocFpWV3k1c1dVbXhiaTBobDZ6WWVjUnNIQ0xjWTVqekdDQ2hCbjAxNkJMV1NfMDNEV0pMUQ?oc=5",
-    "image": "",
-    "published_at": "Thu, 10 Dec 2026 17:36:56 GMT",
-    "fetched_at": "2026-12-11T03:12:00.537068+00:00"
-  },
-  {
-    "id": "d71606d80c33",
-    "title": "Foodservice Delivery Under Pressure",
-    "source": "SupplyChainBrain",
-    "summary": "Foodservice Delivery Under Pressure&nbsp;&nbsp;SupplyChainBrain",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS0ZGZWlHUGFYMHExUEtrNzJmdDY5b1pHM2ZWNmd4MHBnNk1vbEZkb1UyN1JTaXNtY2RBOWNOaDdxNUFhUTdLWWlQbmllbV9fSUo0MkoyblFoZk1rM0MwQ2dwV0R5QmJsTk5TSjczeFQ5SGhJS24yUU10Zm9ZeC1GUGJsek13ZXVWX3k0dHF2eG1TaThnbnFVMlVHMXowOERlajZGVjhkWQ?oc=5",
-    "image": "",
-    "published_at": "Fri, 11 Dec 2026 00:26:18 GMT",
-    "fetched_at": "2026-12-11T03:12:00.537073+00:00"
-  },
-  {
-    "id": "fd098b29641c",
-    "title": "Cheaper, Faster, More Resilient: Can Supply Chains Deliver All Three?",
-    "source": "Harvard Business School",
-    "summary": "Cheaper, Faster, More Resilient: Can Supply Chains Deliver All Three?&nbsp;&nbsp;Harvard Business School",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZmU2dEpHbm1Wal9ubTNSLXBTOGJyRDd2WkNyVXkyakc3WFlCZ0VycGtfRXRVb2gxNjdvRC1sV2dMejdMS2N2NVFUMVZuX2p1bGJkYjhRRnJDNDVRZmdrV1lwai1BNms3NDJ5cGhPOTMyZHVpTEV4MkZadkNPb3Y4dFlUb1hfOGw4UTZmdGFjT2FnXy1wZDgyLUV1cnVXTEZMOV9DdW00QjFEb1hWU2lLRg?oc=5",
-    "image": "",
-    "published_at": "Thu, 10 Dec 2026 13:00:00 GMT",
-    "fetched_at": "2026-12-11T03:12:00.537081+00:00"
-  },
-  {
-    "id": "ec1902013bf8",
-    "title": "Supply Chain Risk and Opportunity Prediction",
-    "source": "Logistics Business",
-    "summary": "Supply Chain Risk and Opportunity Prediction&nbsp;&nbsp;Logistics Business",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNHhlUkZ1TklZSWtEYjFUUHpGbG5DcDVPelZ6MG1iZ1dHdzBtVk9FdWNYYnlwdW1sUml1SEw3TW1FNnk0VlFrNUVJU180TVRqYVIyNC05QlEwOFpIVmhSM2JiX0dza0M2VFA1TW9UbTkzSFVMWDNJRE1zQkFjRjFLbXFXSm5qa2JNajFOMlVCYWg5Rm5xUWxqdklxVVJXQURpNnk4aHZjZG5RSUpq?oc=5",
-    "image": "",
-    "published_at": "Thu, 10 Dec 2026 14:40:36 GMT",
-    "fetched_at": "2026-12-11T03:12:00.537087+00:00"
   }
 ]
