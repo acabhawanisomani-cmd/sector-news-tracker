@@ -1,5 +1,5 @@
 {
-  "last_fetch": "2026-12-13T17:20:19.605910+00:00",
+  "last_fetch": "2026-12-14T07:38:41.144613+00:00",
   "sectors_updated": [
     "Technology",
     "Banking & Finance",
@@ -14,7 +14,7 @@
     "Global",
     "India"
   ],
-  "total_new_articles": 437,
+  "total_new_articles": 424,
   "sources": {
     "google_news_rss": true,
     "newsdata_io": false,
