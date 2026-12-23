@@ -1,5 +1,405 @@
 [
   {
+    "id": "63dc2effd25d",
+    "title": "Microsoft Resolves Xbox Outage, Citing Server Issue",
+    "source": "WSJ",
+    "summary": "Microsoft Resolves Xbox Outage, Citing Server Issue&nbsp;&nbsp;WSJXbox resolves outage that left players locked out of GTA 6, other games&nbsp;&nbsp;The HillXbox network outage has been resolved: Account login and gameplay is back up and running&nbsp;&nbsp;Yahoo TechXbox service is ‘back to normal’ ",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdnNXRmtKZHZ3Z0t5SGUteFRSRTJfdEVZQXdHQXlNVWxVTk1PYlNpWFE0QW0wWE5oMXU5RXBGeWdLeTRpbXNEYWRYbXY5WWlHUl9tRnlMcHU0eXRKZGNnanl5ZEo1bm90TDJ0c3hjN1RmMTlTRUo4YnVPS3Q5RUphcEtRd3VZaGVtSUMyOEVybWhua0FkcjZvbzZFb29Wbzlm?oc=5",
+    "image": "",
+    "published_at": "Tue, 22 Dec 2026 19:22:00 GMT",
+    "fetched_at": "2026-12-23T00:16:45.837676+00:00"
+  },
+  {
+    "id": "94727e9ed12f",
+    "title": "Apple releases iOS 27.4 revised beta 1 for iPhone, plus more",
+    "source": "9to5Mac",
+    "summary": "Apple releases iOS 27.4 revised beta 1 for iPhone, plus more&nbsp;&nbsp;9to5MacApple Seeds Revised First Betas of iOS 27.4 and More&nbsp;&nbsp;MacRumorsApple boots out revised first betas for iOS 27.4, macOS 27.4&nbsp;&nbsp;AppleInsideriOS 27.4: New features and expected release date&nbsp;&nbsp;9to5",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQalpyNzhndEZ5T1VrelVISEh4djRyd2twbERKRW43M2U1RFNycmJTeVg0WXVDbFNyeV9CMjhwV0ZsZDVJd2IwTVE0aV92RDZrQ2I1aHpHS0dvUEJiblJtbGViOEUxOTk1NFcyVWhiQS00bldPZnlhVUFZbEY2SVpIWXhkNXpvNktGM0pRZEhVS2VyMkp4dFE?oc=5",
+    "image": "",
+    "published_at": "Tue, 22 Dec 2026 18:44:00 GMT",
+    "fetched_at": "2026-12-23T00:16:45.837731+00:00"
+  },
+  {
+    "id": "ddf2a05fa77b",
+    "title": "iPhone 18, iPhone 18e, and iPhone Air 2 Designs Revealed in Massive Leak",
+    "source": "Gizmodo",
+    "summary": "iPhone 18, iPhone 18e, and iPhone Air 2 Designs Revealed in Massive Leak&nbsp;&nbsp;GizmodoApple iPhone 18 Release Date And Design Update: Report Reveals Slim Camera Panel&nbsp;&nbsp;ForbesiPhone 18 Rumored to Drop Sculpted Glass Back to Cut Costs&nbsp;&nbsp;MacRumorsiPhone Air 2, 18 and 18e dummy u",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBXZ21YTnhvazhtQ0dzTjI4TkdxQkZKR3NkTEQtWVdUOGstNFFGUmZUMGo3Vm9uRUZvdFBjNTVvRFlZSDkwcGxJSFhDcEpOclI4QWdKY0wyNkhjZlU5Tm9lOFdoWktiVEZDV2ZSbE1aR1RzNU55V2NpWQ?oc=5",
+    "image": "",
+    "published_at": "Tue, 22 Dec 2026 17:30:55 GMT",
+    "fetched_at": "2026-12-23T00:16:45.837771+00:00"
+  },
+  {
+    "id": "4562dbbde346",
+    "title": "Google is bringing 'Transitive Pairing' to Android, and we've dug into how it works",
+    "source": "Android Authority",
+    "summary": "Google is bringing 'Transitive Pairing' to Android, and we've dug into how it works&nbsp;&nbsp;Android AuthorityAndroid owners might finally get their wireless earbuds working with in-flight entertainment thanks to this new Google feature&nbsp;&nbsp;TechRadarAndroid may get in-flight Bluetooth pairi",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOS0kxeExGdC1vT1g3Z2ZJdVZycFVSUzNrUVdWVWxEa2pSSUhDa01VS1lYVDEwZlNGZ2NMcEozaVlTNzBvMHhsY0dRMFNIdG56UmN2dmVYRjlSbzN3Q3FIQ2ZQZTl2QkE3N0tRNWsyWFd5blVneE9COHlGQzhnSnFRTw?oc=5",
+    "image": "",
+    "published_at": "Tue, 22 Dec 2026 05:05:00 GMT",
+    "fetched_at": "2026-12-23T00:16:45.837830+00:00"
+  },
+  {
+    "id": "0c26846658d0",
+    "title": "An 8-year-old Linux kernel flaw gives attackers root access",
+    "source": "Ars Technica",
+    "summary": "An 8-year-old Linux kernel flaw gives attackers root access&nbsp;&nbsp;Ars TechnicaA ‘dirty’ 8-year-old Linux bug just got a working root exploit&nbsp;&nbsp;PCWorldCVE-2026-145930: Dirty Wrap Linux Kernel Vulnerability Enables Root Privilege Escalation and Container Escape&nbsp;&nbsp;SOC PrimeDirty ",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZkowZ2xpdkNCUW1wb0NpRnVnRF9XMF9RcmY3c3J5eXJ6N2FKQktXUnRJbEhtamNkTVAyOV9wQVlzdnYyQkNOcm04cWx4NnBqSEIzR29nUVFKNElvZEZpaXdxMjZxMHZUTEZPbVRQY050bVB0c2NpVVlSUV9tZ1hvU0xVblIxV0FsZi1sWmlKNnJSeWh5Wk1MeDh4eHVWZng1aVQ2TEd2Rzc5LU5kbFE?oc=5",
+    "image": "",
+    "published_at": "Tue, 22 Dec 2026 20:30:45 GMT",
+    "fetched_at": "2026-12-23T00:16:45.837866+00:00"
+  },
+  {
+    "id": "4c68ee74f2cf",
+    "title": "Can your PC or Mac run local AI? Even a basic business laptop can cut your token bill",
+    "source": "ZDNET",
+    "summary": "Can your PC or Mac run local AI? Even a basic business laptop can cut your token bill&nbsp;&nbsp;ZDNET4 small but powerful local LLMs worth trying out on your computer this weekend (December 18 - 20)&nbsp;&nbsp;MakeUseOfI Tested Local AI on a 6GB GPU. Here’s What Actually Worked.&nbsp;&nbsp;DataDriv",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tSkV2aUFHMlM0c3hERXBFbkhKcGNsYV9ic3NZMHN5ajJRM1hjd2VvaTJMbDcycVlFcDFhamJ6M0ljeEFySEM3WERSRWZBdjZKdjhJLUFiX2F0Q01iUXJUMDVSY25ZMFBkSFItSnRMX1hQMmJ5ZWc?oc=5",
+    "image": "",
+    "published_at": "Tue, 22 Dec 2026 01:00:00 GMT",
+    "fetched_at": "2026-12-23T00:16:45.837903+00:00"
+  },
+  {
+    "id": "5e53a7ce5122",
+    "title": "The Arc browser is dead. It’s also everywhere",
+    "source": "The Verge",
+    "summary": "The Arc browser is dead. It’s also everywhere&nbsp;&nbsp;The VergeArc Browser for Mac and Windows Shuts Down Today&nbsp;&nbsp;MacRumorsArc Browser shutdown: data export and alternatives&nbsp;&nbsp;KarloBag.euArc Goes Dark, but byearc Compares 132 Replacements&nbsp;&nbsp;TidBITSBack up your Arc brows",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcTFlUUpyY3lZaFBFbi13WXJ1aTJzSzFtMFV1bl9mV19EbTlfcHUybmFjaHp4RXA5a2VwMVZRUnItUUVva1RNTjFIVWxZUm43UGJ6UXhqMVRnMUNFRTN4cC1WSDdyZkN1MzdoOExDc1Q1amxSVk1wRUUwODR2WkRObmRQQnY?oc=5",
+    "image": "",
+    "published_at": "Tue, 22 Dec 2026 13:00:00 GMT",
+    "fetched_at": "2026-12-23T00:16:45.837935+00:00"
+  },
+  {
+    "id": "a0264b57c08e",
+    "title": "Mass Effect 5 footage appears online, showing planned features",
+    "source": "Video Games Chronicle",
+    "summary": "Mass Effect 5 footage appears online, showing planned features&nbsp;&nbsp;Video Games ChronicleMass Effect: Universe Gameplay Footage Leaks Online&nbsp;&nbsp;Polygon.comEarly Mass Effect: Universe Gameplay Animations Show The Next Evolution Of Biotic Abilities&nbsp;&nbsp;KotakuMass Effect: Universe ",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbnRYS0VTU21xZTBiMWo5Qnd6ZFoyUUNublBSdVBBWm1YTnpyYy1wWjZLazc2RUtGUmtOSU5taENrNDNUNTZFdC1kX1I2ZmtzcnZ1Ml83OUNEVU9tN3lpT2dzRUMtUC1DRkRvT0hvTWs1WkQtbU1fdmJKUENkeWFVY2lXY3M2ZDN1Y0ZLdDVpbF9ibExTc1dUanoxdnhrQVBYZnVPTWt3?oc=5",
+    "image": "",
+    "published_at": "Tue, 22 Dec 2026 12:07:26 GMT",
+    "fetched_at": "2026-12-23T00:16:45.837972+00:00"
+  },
+  {
+    "id": "994ff6f4a715",
+    "title": "Google Home brings a plethora of merry smart home upgrades right in time for the holidays",
+    "source": "Digital Trends",
+    "summary": "Google Home brings a plethora of merry smart home upgrades right in time for the holidays&nbsp;&nbsp;Digital TrendsGoogle Home brings Gemini into automation setup, but there's a catch&nbsp;&nbsp;Android CentralGoogle pushes another massive Google Home update before Christmas&nbsp;&nbsp;Android Polic",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb2tvanA0OWZQeGRFWWZfel9XMExrY0VQSGFnVVl4eHZlMWJlbjVPNmFSWWV2cFRBbFlsRW8xdkpFYVV4ZWlCWjVxU2wzWEMtR1M1VzV0ZzlGeWNqMFdwVi1CV2VaWjlHT0Z1ckpmd2xIMUVDRWltdEt6ckJsZXZvTHlld24xb1dzYXhRWkdQNWg3WnFUbUlUUGhOWUJfZDRJcnpoVFZrQXJLVmZwM1JjbkNQcVBPbU9URDU4anFSaEJBejA?oc=5",
+    "image": "",
+    "published_at": "Tue, 22 Dec 2026 11:09:16 GMT",
+    "fetched_at": "2026-12-23T00:16:45.838012+00:00"
+  },
+  {
+    "id": "6ded2b5e6714",
+    "title": "Apple says security flaw exploited in 'extremely sophisticated attack'",
+    "source": "Reuters",
+    "summary": "Apple says security flaw exploited in 'extremely sophisticated attack'&nbsp;&nbsp;ReutersApple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks&nbsp;&nbsp;The Hacker NewsUpdate Your iPhone Now: iOS 27.3.1 Patches 3 Big Flaws&nbsp;&nbsp;PCMagApple's Newest Security ",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORlpjRlZtVHI1cm9MQXhpZnY5OWRGTzVRbnRBVE1UZy1kRHRiMlBzX1NjM001NWg0ZmV3MGt5LTVIWVlPUDBMOWhORWx4VHdTa2x4LUtMMjBXZ1l5THo4OHRnX1Z1UlZKWmFPMVN4R1VTcm1kSGZ3N1VaUWV3bTg4a05zdWV0TEFyYldHV1R6OWIxSVNkb2VzRktDYndkamsydno1b3UtY1A0YXMtelh0SXNB?oc=5",
+    "image": "",
+    "published_at": "Tue, 22 Dec 2026 20:37:32 GMT",
+    "fetched_at": "2026-12-23T00:16:45.838042+00:00"
+  },
+  {
+    "id": "e5f746a1c344",
+    "title": "Red Piranha Appoints Technology Industry Veteran Vivian Stewart as Non-Executive Director and Chair of the Board",
+    "source": "The Journal News | lohud.com",
+    "summary": "Red Piranha Appoints Technology Industry Veteran Vivian Stewart as Non-Executive Director and Chair of the Board&nbsp;&nbsp;The Journal News | lohud.com",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQTmpoa2g5YjdsSmY0NVl3eWZjdFhtVVJoWGhJNFJkd1dTdktqd012bFVISFUtb2hUVExWZzU0TDZ2SXZZNGpTeGJlS05fckVVa055RnBhMVpDaWRRd3dJd29RR3BuLXN4R2d0Sk14YUFRMDFKMmNfVGNDS1NyanhNME9TNGotcFRnNXp1NXhDVlMtMFFjMjFxdGNCazE3QXVhNkhSTG1Ma0o1bFpoTTVLU2pxZFh5U3MwT0NHNVFTNnF2TXdYcjc5M1JodTdSMjZCaEEybnlJZ1pTNVdYZ1djV0gwWnFET2VXRGswbmNmYVVGRWpP?oc=5",
+    "image": "",
+    "published_at": "Tue, 22 Dec 2026 23:20:07 GMT",
+    "fetched_at": "2026-12-23T00:16:46.258150+00:00"
+  },
+  {
+    "id": "084fb482b886",
+    "title": "How 'compute' went from a verb to the tech industry's favorite noun",
+    "source": "NPR",
+    "summary": "How 'compute' went from a verb to the tech industry's favorite noun&nbsp;&nbsp;NPR",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1OTFwclhBVEdHUHNEQWpDRW8zRFBvWjFvclc1WEFTU0pUdGlCOVYzTFhzQUhHODdRUnJ4cXpNRFVDVW91NWpQWFZrcmd6Zk0zYXdoNkNtdUFLOS1OMzU1aE5jNnJ4LVZUQS1oUWduYnY?oc=5",
+    "image": "",
+    "published_at": "Tue, 22 Dec 2026 11:00:00 GMT",
+    "fetched_at": "2026-12-23T00:16:46.258182+00:00"
+  },
+  {
+    "id": "7622148c51c5",
+    "title": "Clean Tech Industry Advances Grid-Ready 1MW DG Proposals",
+    "source": "Mexico Business News",
+    "summary": "Clean Tech Industry Advances Grid-Ready 1MW DG Proposals&nbsp;&nbsp;Mexico Business News",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcnFDbVZCQ2xvUDRuV0hSaUlFVVN5VVBSaktUMnlkM29WdzNxR2dMLU9xci1CZVpGOW85SWtocmVnTGlHODRjM3lKQkNHdFNZaHh4c0ZjV1VVQy1VbW1aT1NkdU8yRFJZZlV3ZUNQN0dYUXBWVlhuam5vSHVvNGg4ZldZTXd0VlBFQV80cjNyUFpSU29QR1gzcnlRV1A?oc=5",
+    "image": "",
+    "published_at": "Tue, 22 Dec 2026 15:18:02 GMT",
+    "fetched_at": "2026-12-23T00:16:46.258195+00:00"
+  },
+  {
+    "id": "01c609da3233",
+    "title": "Aalto University Secures €16.5 Million for Quantum and Space Research",
+    "source": "The Quantum Insider",
+    "summary": "Aalto University Secures €16.5 Million for Quantum and Space Research&nbsp;&nbsp;The Quantum Insider",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZTllZ0w0N2VVLTFlVjlHR3VNYVRJZGFGcnBFcE96TWg3MnJQakUxMG04RUFtR2ZZQkNKYWNRUTl2eXpaSlBZSWhWcW1xenpTRlVRU3ZTUzdDbDdfeHhKT3JQM0dSdFUzX0IzV1ppaHlsY09HRWF4SkJfblZNdnhqQkFXVk5JUXkxcE1jQkVGdUwzeDVmT2pfZjVB?oc=5",
+    "image": "",
+    "published_at": "Tue, 22 Dec 2026 13:23:04 GMT",
+    "fetched_at": "2026-12-23T00:16:46.258217+00:00"
+  },
+  {
+    "id": "5ccee17b46cc",
+    "title": "ITI Honors Five Tech Leaders with 2026 Industry Awards",
+    "source": "Information Technology Industry Council",
+    "summary": "ITI Honors Five Tech Leaders with 2026 Industry Awards&nbsp;&nbsp;Information Technology Industry Council",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX1Bob3BHVklKM0hKMUxxZmhDcUlZVV9JT3JGd0YtYVpEd0sxZTRiTkUzcENVN2FJdjZKUV90amdLNm9vMXpRcHp2Y21mbVpOSXVLN19VY3JOeTJqRGJyakZhYlNlWlR5TXNJTkFwaF8wTGxOOHdyUnNjX1puUk5lNnVoc3p1eG96RFJBbg?oc=5",
+    "image": "",
+    "published_at": "Thu, 17 Dec 2026 17:16:19 GMT",
+    "fetched_at": "2026-12-23T00:16:46.258229+00:00"
+  },
+  {
+    "id": "9f46e42c80cd",
+    "title": "Tech layoffs tracker 2026: All the job losses across Spotify, Qualcomm, Amazon, Intel, Apple, Meta and others",
+    "source": "Yahoo Tech",
+    "summary": "Tech layoffs tracker 2026: All the job losses across Spotify, Qualcomm, Amazon, Intel, Apple, Meta and others&nbsp;&nbsp;Yahoo Tech",
+    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUVlVRUVxeC14N09QYzVZOVBjWjFXTG1YSmROZDB0M19wdXpQMFdsX1lCOWhUV2x2X29ncWhDbWxGWG13OFp1cnI2cjJPemF3Y3cxeUVTYVpHOUJWWkhMWWt0SlV3eDl0RTZTb3VqMGlIX2twRGFUVWgtQzJtcjczSGZlX3RZbWNCZ2xoT2ozRE01ZWVTQnYzUWplNWdpRXdxTGpCc0cycWtZU3VQS0ZWdndQWHhxOWNZY3JBNXZHZWFlS1B1clVkeGlBdnB5M0k0ZHpBbXBJNmUtbzkzSlhwMzV1anpWSWQtR0ZnczNoUjl4SXR5U092UURfNjh1YlVN?oc=5",
+    "image": "",
+    "published_at": "Tue, 22 Dec 2026 19:19:48 GMT",
+    "fetched_at": "2026-12-23T00:16:46.258245+00:00"
+  },
+  {
+    "id": "f1386e936a12",
+    "title": "Trending Industry Today: Micron Technology Leads Losses Pre-Market In Semiconductors Stocks",
+    "source": "Moomoo",
+    "summary": "Trending Industry Today: Micron Technology Leads Losses Pre-Market In Semiconductors Stocks&nbsp;&nbsp;Moomoo",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbDhoVkItSUZpLXMzMi1LTjhKeWt1TXN2Q01KdDloYWF4S2VqZTUyOFp5YmRDNmpOQ2RpZzJTc052aFdiQTVKZTc3NmxieE1fR3VybzJPQUFrVE5qNEhESXFfNkNhLXBVekhqVW1hLVh4Q3BfSi1MN19Mbzh3dXFoNzBOXzJ0c0VIY2ljU1NNd1hRSk80YnJJVnN4N2R3YlVVakQ2UGNVb0pOY2JGWVFRT0JR?oc=5",
+    "image": "",
+    "published_at": "Tue, 22 Dec 2026 13:51:57 GMT",
+    "fetched_at": "2026-12-23T00:16:46.258257+00:00"
+  },
+  {
+    "id": "3675dc4bea40",
+    "title": "Cerence AI Adds Technology Industry Leader Christine Boles to its Board of Directors",
+    "source": "Nasdaq",
+    "summary": "Cerence AI Adds Technology Industry Leader Christine Boles to its Board of Directors&nbsp;&nbsp;Nasdaq",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcFZtVHQ1MUZqM0tEb2lCSHdxZEc1M01RN3BXMlowa3NHNF84dXk5WW5Ca04yS0NWNUVvdGUxMklyc1ZXWmxITE16ajI5Rlg2OXIzVDFGVTZ0elh3dVRBdWNIdHdlMkc3aWs4VklkSnd2TG5mZ2t5LW51VUVyX2w4MS1tS2VqeG16Y01waXVubjJIZDViSkxUN2xJNEtCV0JfcVp2MV85QTlmVllTQjRPNTAyTFlMeUNheGxTMQ?oc=5",
+    "image": "",
+    "published_at": "Mon, 21 Dec 2026 13:00:00 GMT",
+    "fetched_at": "2026-12-23T00:16:46.258270+00:00"
+  },
+  {
+    "id": "a29a7dfc8210",
+    "title": "Tech Industry To SCOTUS: Kill Political Ad Disclosure Law",
+    "source": "TV News Check",
+    "summary": "Tech Industry To SCOTUS: Kill Political Ad Disclosure Law&nbsp;&nbsp;TV News Check",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY1lQUUlkZzBmcVd0RDRKUF9xOHMyR1JrVmJ2LUFxTjFWdllva3hTSGtONEw0UVZQOFk4dTVXalREVmlVRVYxYXFjOVZqNGFrVFBYTVFVM3dhYnBTZHh5eUNoVEJLcnBSeGM0WERoSnRZTkgwd3J5enV5aDhUN1FWd2NmY0dNLVpocGVkelJ4ZGZNLTYzYW9SZ3EyNFR5ZFlBZEE?oc=5",
+    "image": "",
+    "published_at": "Tue, 22 Dec 2026 20:24:00 GMT",
+    "fetched_at": "2026-12-23T00:16:46.258282+00:00"
+  },
+  {
+    "id": "765e8f91b897",
+    "title": "Staten Island tech company that started in spare bedroom earns national industry award",
+    "source": "SILive.com",
+    "summary": "Staten Island tech company that started in spare bedroom earns national industry award&nbsp;&nbsp;SILive.com",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOX0FPblBiT29Xb3FGdU1FUVJTaUZsOFRaLU5MUnQ3ZlFzR193bGEwdFktTUpDVUtraGZBWmI2QnRGb2VPOE92aXpCRWtFUjJrZkh4SmFNOVRWdEpOZXFKYTcyTV9IWjZocEhwdlRJRU1jNVRLaGFrRmxuMFZIY0RYdnhkRGZOczJhODAtR3o3cEQ3aTNUWDc1em85cXVWUkgyZXdQWTExSmF1TXRYQ0JEZktSSVhYR2RvNUpITTBmcVI3d21kMFRZN1JZcw?oc=5",
+    "image": "",
+    "published_at": "Tue, 22 Dec 2026 13:00:00 GMT",
+    "fetched_at": "2026-12-23T00:16:46.258296+00:00"
+  },
+  {
+    "id": "8c0fa814a29c",
+    "title": "AI Chip Export Control Bills Sink Semiconductors. Here's What Investors Should Do Next.",
+    "source": "Yahoo Finance",
+    "summary": "AI Chip Export Control Bills Sink Semiconductors. Here's What Investors Should Do Next.&nbsp;&nbsp;Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONVItRENZNUliWDNiYjZfTmFZM0dZZVM3R2VnWHhfb1dhZ3JZbFhJUElBTmlrMUpITzZDb3FmR2tJYlgtLWRQNVJSMHFQejZXMHI2ckxXZkZTc2hseUI3ek9KRTNCdDBVU0NELXV0QlJWdjhON2pTaE9mWF9oVmlBcFFTZ1NFTDRpQXlIbXVRNHU0SldadE1V?oc=5",
+    "image": "",
+    "published_at": "Tue, 22 Dec 2026 19:00:12 GMT",
+    "fetched_at": "2026-12-23T00:16:47.183831+00:00"
+  },
+  {
+    "id": "7ad03fc88bdd",
+    "title": "Physics Matters More In AI-Driven EDA",
+    "source": "Semiconductor Engineering",
+    "summary": "Physics Matters More In AI-Driven EDA&nbsp;&nbsp;Semiconductor Engineering",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Bc0RJMVN3c2JvaTUzN1Q2S1dZdkNTTXNmN29VR1Z6TkZ5c3BjZ3hsLXFGeVlURzJKaHJsVkhsbUp0azJ4X3BFaEoyUjgtTnQ5WGc1dXZGMndKcGw4QWN5NUJMVjdhVjEwVGRYcnhHSVlvdTFf?oc=5",
+    "image": "",
+    "published_at": "Tue, 22 Dec 2026 08:35:40 GMT",
+    "fetched_at": "2026-12-23T00:16:47.183859+00:00"
+  },
+  {
+    "id": "33c4d8f77521",
+    "title": "Prediction: This Artificial Intelligence (AI) Chipmaker Will Be the Top-Performing Semiconductor Stock in 2027 (Hint: It's Not Nvidia)",
+    "source": "The Motley Fool",
+    "summary": "Prediction: This Artificial Intelligence (AI) Chipmaker Will Be the Top-Performing Semiconductor Stock in 2027 (Hint: It's Not Nvidia)&nbsp;&nbsp;The Motley Fool",
+    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPZ0lmeTdFTGVhVS1VZG5ZXzBxRHluMTFCbVZxcjZ5ajJtNVJ3cmloZnV0cGVhR21DYV9BU2xacTNrZ29BZFBRbXZrbEg5cHJWeEpiNUdOdVA1QlRpWmxiU2RMLTBDcE9nZmR6M3U0elQ0RHhMN0VJbDh0cGpENURITHhPamRJcktqQzI5NlNEMEFUdGw4MHRDUUdERV9iRzREVnktbDJPelJHZlJvUk5DYmFZZjlCOWl2aE9RekdqTkNBVkRHeDFyOEVuZzRVdU9FSXpaWjJwbEY0RDlrbXprM005eWx1S21Tc2UxTktCZVo4NkNqZGtvM1lwLS1WSnJW?oc=5",
+    "image": "",
+    "published_at": "Mon, 21 Dec 2026 18:00:02 GMT",
+    "fetched_at": "2026-12-23T00:16:47.183877+00:00"
+  },
+  {
+    "id": "7fc8194cf0f3",
+    "title": "Exclusive: SK Hynix to Build AI Semiconductor Test Facility in Silicon Valley",
+    "source": "조선일보",
+    "summary": "Exclusive: SK Hynix to Build AI Semiconductor Test Facility in Silicon Valley&nbsp;&nbsp;조선일보",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWVpUeVBpRHd4RVJQY1JyV1lBdngxT19SN1BObkZvVS1fc0ZhS1QxZ05wc2R2OVhaWnljMHh3UUZRZ3YzcURsQ0FDRTd2TUpyS0tkWE9mYUZhTC1PdlpxYl9iYURORjVpYUJqRmMtQUdpOXVOMDVDeEtVZWZVZ29GanpLWEdjX0pu?oc=5",
+    "image": "",
+    "published_at": "Tue, 22 Dec 2026 20:07:19 GMT",
+    "fetched_at": "2026-12-23T00:16:47.183898+00:00"
+  },
+  {
+    "id": "eca2fe7c9349",
+    "title": "Nvidia's China Troubles Could Hand Intel A $22 Billion Opportunity. Trump Could Still Stand In Its Way.",
+    "source": "International Business Times",
+    "summary": "Nvidia's China Troubles Could Hand Intel A $22 Billion Opportunity. Trump Could Still Stand In Its Way.&nbsp;&nbsp;International Business Times",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbkRDX2ZDN0tGaTM0WWhkWmx6QlREWkVlZERTSEY4Z3dzV3o0Q1JGNmU4dWE3dldJYjgtQUlWWFZhazdabWZRb1Z5ZlNZUDZVSmh4ODRZR2UyQ1lOQ3pXSnpJOHZmU09Wc2FWb1ZFUmV3NUdtSHZ2OWREQjdZd25Za1p3?oc=5",
+    "image": "",
+    "published_at": "Tue, 22 Dec 2026 14:15:06 GMT",
+    "fetched_at": "2026-12-23T00:16:47.183914+00:00"
+  },
+  {
+    "id": "c0bf93932092",
+    "title": "Huawei Ascend 960 AI chips surfaced ahead of 2027 launch",
+    "source": "Huawei Central",
+    "summary": "Huawei Ascend 960 AI chips surfaced ahead of 2027 launch&nbsp;&nbsp;Huawei Central",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44RWJFLVpPRnlfekNEQ0ZZSWVmLUZvSTZSMUk1SDR6OGVtUXlfVG5YaVNtTFdHUU0zZF9DZmNSUEJlSmJYSGNzYUtwVmtpdGdNRENBNTQwSzRvMFByUVpKUGZ1VkF0b2g2dDN2MDRMa9IBdEFVX3lxTE8tU0VmMlJrWFF6ZEl1WU5TNFFadTFXQTl6TDE4TVIxNm51ekRJeUhDN1VhNmpLRVhzR29IMEEtTVJPc2s4WUVLZU9GaFdmNjQzeHUxblF4c0E2WkswbHNGZmRKZExWZklKci1VWUR6Y0xmWkFJ?oc=5",
+    "image": "",
+    "published_at": "Tue, 22 Dec 2026 02:50:03 GMT",
+    "fetched_at": "2026-12-23T00:16:47.183926+00:00"
+  },
+  {
+    "id": "3b085a993ada",
+    "title": "Nvidia’s AI chips could soon face new requirement",
+    "source": "TheStreet",
+    "summary": "Nvidia’s AI chips could soon face new requirement&nbsp;&nbsp;TheStreet",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWnhENGJkdHlidU9sa3dublB0MHI3Q1FXMkxqNlVOY1Z1QnBJaTYyZE80Q25GUmJHZ0dST2RqQ2N0R0paalVmX0JUNV9Fb29iMkxITFVDMFJFMTdDUjRkRmNxLV9Uc0pYSEp3V0VRbWhZZGZTR2FSNmVEQjhQNmsxNHJUbUVHNVFzWThv?oc=5",
+    "image": "",
+    "published_at": "Mon, 21 Dec 2026 18:33:00 GMT",
+    "fetched_at": "2026-12-23T00:16:47.183940+00:00"
+  },
+  {
+    "id": "9620db740c86",
+    "title": "Applied Materials vs. Advanced Micro Devices: AMD Could Deliver Explosive AI Growth in 2027. But Is Applied Materials the Smarter Buy?",
+    "source": "Yahoo Finance",
+    "summary": "Applied Materials vs. Advanced Micro Devices: AMD Could Deliver Explosive AI Growth in 2027. But Is Applied Materials the Smarter Buy?&nbsp;&nbsp;Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRHBwbVBzelNRd2hQLWRoX2kwN3pBWFYtdUt1empWZUR4Mjl6SUsybG9lR3FQcjU4ajVNbjBsMFQ4RlczY19rb0VhYlJzOUQybDBWeFc1WnYtdEd6b09OX2l5QThEeFpjcEVrSF9YUmpVWlFaY0JaQmlwcWdSbUFiakFyU2tXWWxYVFh2czhSQ2tqMGVLYzBlX0N1cGZzMEZr?oc=5",
+    "image": "",
+    "published_at": "Tue, 22 Dec 2026 10:50:02 GMT",
+    "fetched_at": "2026-12-23T00:16:47.183956+00:00"
+  },
+  {
+    "id": "493bef9009e4",
+    "title": "A Former Top Wall Street Semiconductor Analyst Just Issued a Major Warning on Nvidia and Other AI Infrastructure Stocks. Is Now the Time to Sell?",
+    "source": "The Motley Fool",
+    "summary": "A Former Top Wall Street Semiconductor Analyst Just Issued a Major Warning on Nvidia and Other AI Infrastructure Stocks. Is Now the Time to Sell?&nbsp;&nbsp;The Motley Fool",
+    "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNM2k4RmpKX081bXEyYk5XbTZvOC1BVVVzdHI0Y0l1V0x2ZXNUb3V1ZkN6RnY1bHRBYzhBb2VSMW45Z0puVGpPdGs4a3MzYzZXUy1VLWJSUFFUTm10d1ZZNGZ3YjZkRjVlOTF4TzFsU0ZwendfbTc2cDhOUjdBYjZDem1VSS1zcVV4ZFBRbXYxSzBxS0NVbUNNQTJWbllWMkhIcVlYU3U1YXk4djBkRGhKR1NzSFd6dDN5S1lnUTRfSWxQM2xtVEV2MFBxc3ZaMXd6eUNqeldjanB4aU9NN2xwQXhhdW1kaWlWU1ZoeWVJdElIV2hsRVRwamFPbEZILUloODg2R3V0TVQ4NW90VGtGRTZLV2E?oc=5",
+    "image": "",
+    "published_at": "Mon, 21 Dec 2026 09:33:01 GMT",
+    "fetched_at": "2026-12-23T00:16:47.183974+00:00"
+  },
+  {
+    "id": "88c416265ad6",
+    "title": "Not Nvidia. Not Micron. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Semiconductor Stock Through 2030, This Would Be It.",
+    "source": "The Motley Fool",
+    "summary": "Not Nvidia. Not Micron. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Semiconductor Stock Through 2030, This Would Be It.&nbsp;&nbsp;The Motley Fool",
+    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOaTBJZmFiVkpRU3Y1MVlZZXVvamVQMWZsaXlOaEdmaWtLX29ndlEyc25HNG8ybFloV3Bhd0gzSGM0S1pWbnRoUmV5RVBpSWlFVkdzMW9GbnlFM1d3clVXX2dhckd6SC02RG9pMldmbXZpUjBKNlFEYkJmSWhhVjY0bVdJdnlsaE9tWnQ3S1pfTExKZHAwUmMzenJlakF6YlB2bFNYd2tueXVOUWU0MXcyU0NhdGk2VDlfdjJudW5lbDdDaDloYkZob21VTUtmNHlXMVFxMC1ZXzZObFF2UFNYbXhuYm1hOUIxV3A5MXU2X2V0WXYxYWFwR3I0MXZkRXBxQVE?oc=5",
+    "image": "",
+    "published_at": "Thu, 26 Nov 2026 08:00:00 GMT",
+    "fetched_at": "2026-12-23T00:16:47.183992+00:00"
+  },
+  {
+    "id": "118f7d848eef",
+    "title": "REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)",
+    "source": "TechCrunch",
+    "summary": "What if you could ask your AI assistant how any app works and get a real answer, backed by evidence, without ever seeing the source code? You use an app, tap a feature, and wonder how it was built. Maybe it is a fast search bar, a clever clipboard trick, or a mechanic in an old game. Until recently,",
+    "url": "https://techncruncher.blogspot.com/2026/11/rea-open-source-ai-tool-that-can.html",
+    "image": "",
+    "published_at": "Thu, 05 Nov 2026 11:03:50 +0000",
+    "fetched_at": "2026-12-23T00:16:53.089236+00:00"
+  },
+  {
+    "id": "ebe6abbf73bf",
+    "title": "How I Get Free Traffic from ChatGPT in 2025 (AIO vs SEO)",
+    "source": "TechCrunch",
+    "summary": "Three weeks ago, I tested something that completely changed how I think about organic traffic. I opened ChatGPT and asked a simple question: \"What's the best course on building SaaS with WordPress?\" The answer that appeared stopped me cold. My course showed up as the first result, recommended direct",
+    "url": "https://techncruncher.blogspot.com/2025/12/how-i-get-free-traffic-from-chatgpt-in.html",
+    "image": "",
+    "published_at": "Thu, 04 Dec 2025 05:37:00 +0000",
+    "fetched_at": "2026-12-23T00:16:53.091232+00:00"
+  },
+  {
+    "id": "6aac02d1f4a7",
+    "title": "Top 10 AI Tools That Will Transform Your Content Creation in 2025",
+    "source": "TechCrunch",
+    "summary": "Looking to level up your content creation game in 2025? You're in the right place! The digital landscape has evolved dramatically, and AI tools have become essential for creators who want to stay ahead of the curve. In this guide, I'll show you the top 10 AI tools that are revolutionizing content cr",
+    "url": "https://techncruncher.blogspot.com/2025/01/top-10-ai-tools-that-will-transform.html",
+    "image": "",
+    "published_at": "Thu, 02 Jan 2025 09:26:00 +0000",
+    "fetched_at": "2026-12-23T00:16:53.091679+00:00"
+  },
+  {
+    "id": "d6588d418b59",
+    "title": "LimeWire AI Studio Review 2023: Details, Pricing & Features",
+    "source": "TechCrunch",
+    "summary": "&nbsp;In the rapidly advancing landscape of AI technology and innovation, LimeWire emerges as a unique platform in the realm of generative AI tools. This platform not only stands out from the multitude of existing AI tools but also brings a fresh approach to content generation. LimeWire not only emp",
+    "url": "https://techncruncher.blogspot.com/2023/12/limewire-ai-studio-review-2023-details.html",
+    "image": "",
+    "published_at": "Tue, 12 Dec 2023 16:10:00 +0000",
+    "fetched_at": "2026-12-23T00:16:53.092129+00:00"
+  },
+  {
+    "id": "071402f71008",
+    "title": "Top 10 AI Tools in 2023 That Will Make Your Life Easier",
+    "source": "TechCrunch",
+    "summary": "&nbsp;In this article, we explore the top 10 AI tools that are driving innovation and efficiency in various industries. These tools are designed to automate repetitive tasks, improve workflow, and increase productivity. The tools included in our list are some of the most advanced and widely used in ",
+    "url": "https://techncruncher.blogspot.com/2023/01/top-10-ai-tools-in-2023-that-will-make.html",
+    "image": "",
+    "published_at": "Wed, 25 Jan 2023 19:52:00 +0000",
+    "fetched_at": "2026-12-23T00:16:53.092806+00:00"
+  },
+  {
+    "id": "08835a787364",
+    "title": "Top 10 AI Content Generator & Writer Tools in 2022",
+    "source": "TechCrunch",
+    "summary": "Are you looking for a way to create content that is both effective and efficient? If so, then you should consider using an AI content generator. AI content generators are a great way to create content that is both engaging and relevant to your audience.&nbsp;There are a number of different AI conten",
+    "url": "https://techncruncher.blogspot.com/2022/11/top-10-ai-content-generator-writer.html",
+    "image": "",
+    "published_at": "Tue, 15 Nov 2022 08:58:00 +0000",
+    "fetched_at": "2026-12-23T00:16:53.093648+00:00"
+  },
+  {
+    "id": "59fde58c53dc",
+    "title": "Beginner Guide to CJ Affiliate (Commission Junction) in 2022",
+    "source": "TechCrunch",
+    "summary": "Image by vectorjuice on FreepikIn this CJ Affiliate guide, I will share with you everything you need to get started on the platform, I will give you an in-depth look at the network and how it works.You will learn how to earn money with the platform. If you're not interested, I'll share some of the b",
+    "url": "https://techncruncher.blogspot.com/2022/09/cj-affiliate-ultimate-guide-to.html",
+    "image": "",
+    "published_at": "Sat, 10 Sep 2022 08:57:00 +0000",
+    "fetched_at": "2026-12-23T00:16:53.094075+00:00"
+  },
+  {
+    "id": "c9a51bd59628",
+    "title": "TOP 11 AI MARKETING TOOLS YOU SHOULD USE (Updated 2022)",
+    "source": "TechCrunch",
+    "summary": "&nbsp;&nbsp;&nbsp;The marketing industry is turning to artificial intelligence (AI) as a way to save time and execute smarter, more personalized campaigns. 61% of marketers say AI software is the most important aspect of their data strategy.&nbsp; If you’re late to the AI party, don’t worry. It’s ea",
+    "url": "https://techncruncher.blogspot.com/2022/07/top-10-ai-marketing-tools-you-should-use.html",
+    "image": "",
+    "published_at": "Wed, 13 Jul 2022 15:25:00 +0000",
+    "fetched_at": "2026-12-23T00:16:53.094524+00:00"
+  },
+  {
+    "id": "05af36d15aeb",
+    "title": "Most Frequently Asked Questions About Affiliate Marketing",
+    "source": "TechCrunch",
+    "summary": "There are lots of questions floating around about how affiliate marketing works, what to do and what not to do when it comes to setting up a business. With so much uncertainty surrounding both personal and business aspects of affiliate marketing. In this post, we will answer the most frequently aske",
+    "url": "https://techncruncher.blogspot.com/2022/06/most-frequently-asked-questions-about.html",
+    "image": "",
+    "published_at": "Wed, 01 Jun 2022 13:03:00 +0000",
+    "fetched_at": "2026-12-23T00:16:53.094836+00:00"
+  },
+  {
+    "id": "8dde3734dc3a",
+    "title": "What is Blockchain: Everything You Need to Know (2022)",
+    "source": "TechCrunch",
+    "summary": "If you want to pay online, you need to register an account and provide credit card information. If you don't have a credit card, you can pay with bank transfer. With the rise of cryptocurrencies, these methods may become old.Imagine a world in which you can do transactions and many other things with",
+    "url": "https://techncruncher.blogspot.com/2022/04/what-is-blockchain-everything-you-need.html",
+    "image": "",
+    "published_at": "Mon, 18 Apr 2022 05:49:00 +0000",
+    "fetched_at": "2026-12-23T00:16:53.095196+00:00"
+  },
+  {
     "id": "cb7b3f00a840",
     "title": "Xbox is down, stopping users from signing in and playing games",
     "source": "The Verge",
@@ -60,26 +460,6 @@
     "fetched_at": "2026-12-22T19:02:15.795008+00:00"
   },
   {
-    "id": "5e53a7ce5122",
-    "title": "The Arc browser is dead. It’s also everywhere",
-    "source": "The Verge",
-    "summary": "The Arc browser is dead. It’s also everywhere&nbsp;&nbsp;The VergeArc was 'doomed to be a niche' browser, says its CEO as it shuts down&nbsp;&nbsp;The Next WebArc Browser for Mac and Windows Shuts Down Today&nbsp;&nbsp;MacRumorsArc Browser shuts down today: What happens to your tabs and passwords?&n",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcTFlUUpyY3lZaFBFbi13WXJ1aTJzSzFtMFV1bl9mV19EbTlfcHUybmFjaHp4RXA5a2VwMVZRUnItUUVva1RNTjFIVWxZUm43UGJ6UXhqMVRnMUNFRTN4cC1WSDdyZkN1MzdoOExDc1Q1amxSVk1wRUUwODR2WkRObmRQQnY?oc=5",
-    "image": "",
-    "published_at": "Tue, 22 Dec 2026 13:00:00 GMT",
-    "fetched_at": "2026-12-22T19:02:15.795040+00:00"
-  },
-  {
-    "id": "4c68ee74f2cf",
-    "title": "Can your PC or Mac run local AI? Even a basic business laptop can cut your token bill",
-    "source": "ZDNET",
-    "summary": "Can your PC or Mac run local AI? Even a basic business laptop can cut your token bill&nbsp;&nbsp;ZDNET4 small but powerful local LLMs worth trying out on your computer this weekend (December 18 - 20)&nbsp;&nbsp;MakeUseOfI Tested Local AI on a 6GB GPU. Here’s What Actually Worked. | by Kory Becker | ",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tSkV2aUFHMlM0c3hERXBFbkhKcGNsYV9ic3NZMHN5ajJRM1hjd2VvaTJMbDcycVlFcDFhamJ6M0ljeEFySEM3WERSRWZBdjZKdjhJLUFiX2F0Q01iUXJUMDVSY25ZMFBkSFItSnRMX1hQMmJ5ZWc?oc=5",
-    "image": "",
-    "published_at": "Tue, 22 Dec 2026 01:00:00 GMT",
-    "fetched_at": "2026-12-22T19:02:15.795084+00:00"
-  },
-  {
     "id": "b7e9227d4cdd",
     "title": "DDR5 Memory Prices In Germany Hit A Record 614% Of July 2025 Levels, Even As December Brought Only A 1.3% Rise",
     "source": "Wccftech",
@@ -110,46 +490,6 @@
     "fetched_at": "2026-12-22T19:02:16.216950+00:00"
   },
   {
-    "id": "084fb482b886",
-    "title": "How 'compute' went from a verb to the tech industry's favorite noun",
-    "source": "NPR",
-    "summary": "How 'compute' went from a verb to the tech industry's favorite noun&nbsp;&nbsp;NPR",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1OTFwclhBVEdHUHNEQWpDRW8zRFBvWjFvclc1WEFTU0pUdGlCOVYzTFhzQUhHODdRUnJ4cXpNRFVDVW91NWpQWFZrcmd6Zk0zYXdoNkNtdUFLOS1OMzU1aE5jNnJ4LVZUQS1oUWduYnY?oc=5",
-    "image": "",
-    "published_at": "Tue, 22 Dec 2026 11:00:00 GMT",
-    "fetched_at": "2026-12-22T19:02:16.216982+00:00"
-  },
-  {
-    "id": "01c609da3233",
-    "title": "Aalto University Secures €16.5 Million for Quantum and Space Research",
-    "source": "The Quantum Insider",
-    "summary": "Aalto University Secures €16.5 Million for Quantum and Space Research&nbsp;&nbsp;The Quantum Insider",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZTllZ0w0N2VVLTFlVjlHR3VNYVRJZGFGcnBFcE96TWg3MnJQakUxMG04RUFtR2ZZQkNKYWNRUTl2eXpaSlBZSWhWcW1xenpTRlVRU3ZTUzdDbDdfeHhKT3JQM0dSdFUzX0IzV1ppaHlsY09HRWF4SkJfblZNdnhqQkFXVk5JUXkxcE1jQkVGdUwzeDVmT2pfZjVB?oc=5",
-    "image": "",
-    "published_at": "Tue, 22 Dec 2026 13:23:04 GMT",
-    "fetched_at": "2026-12-22T19:02:16.217005+00:00"
-  },
-  {
-    "id": "f1386e936a12",
-    "title": "Trending Industry Today: Micron Technology Leads Losses Pre-Market In Semiconductors Stocks",
-    "source": "Moomoo",
-    "summary": "Trending Industry Today: Micron Technology Leads Losses Pre-Market In Semiconductors Stocks&nbsp;&nbsp;Moomoo",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbDhoVkItSUZpLXMzMi1LTjhKeWt1TXN2Q01KdDloYWF4S2VqZTUyOFp5YmRDNmpOQ2RpZzJTc052aFdiQTVKZTc3NmxieE1fR3VybzJPQUFrVE5qNEhESXFfNkNhLXBVekhqVW1hLVh4Q3BfSi1MN19Mbzh3dXFoNzBOXzJ0c0VIY2ljU1NNd1hRSk80YnJJVnN4N2R3YlVVakQ2UGNVb0pOY2JGWVFRT0JR?oc=5",
-    "image": "",
-    "published_at": "Tue, 22 Dec 2026 13:51:57 GMT",
-    "fetched_at": "2026-12-22T19:02:16.217019+00:00"
-  },
-  {
-    "id": "5ccee17b46cc",
-    "title": "ITI Honors Five Tech Leaders with 2026 Industry Awards",
-    "source": "Information Technology Industry Council",
-    "summary": "ITI Honors Five Tech Leaders with 2026 Industry Awards&nbsp;&nbsp;Information Technology Industry Council",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX1Bob3BHVklKM0hKMUxxZmhDcUlZVV9JT3JGd0YtYVpEd0sxZTRiTkUzcENVN2FJdjZKUV90amdLNm9vMXpRcHp2Y21mbVpOSXVLN19VY3JOeTJqRGJyakZhYlNlWlR5TXNJTkFwaF8wTGxOOHdyUnNjX1puUk5lNnVoc3p1eG96RFJBbg?oc=5",
-    "image": "",
-    "published_at": "Thu, 17 Dec 2026 17:16:19 GMT",
-    "fetched_at": "2026-12-22T19:02:16.217031+00:00"
-  },
-  {
     "id": "9f689d459e61",
     "title": "Cerence AI Adds Technology Industry Leader Christine Boles to its Board of Directors",
     "source": "Morningstar",
@@ -158,345 +498,5 @@
     "image": "",
     "published_at": "Mon, 21 Dec 2026 13:00:00 GMT",
     "fetched_at": "2026-12-22T19:02:16.217046+00:00"
-  },
-  {
-    "id": "7622148c51c5",
-    "title": "Clean Tech Industry Advances Grid-Ready 1MW DG Proposals",
-    "source": "Mexico Business News",
-    "summary": "Clean Tech Industry Advances Grid-Ready 1MW DG Proposals&nbsp;&nbsp;Mexico Business News",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcnFDbVZCQ2xvUDRuV0hSaUlFVVN5VVBSaktUMnlkM29WdzNxR2dMLU9xci1CZVpGOW85SWtocmVnTGlHODRjM3lKQkNHdFNZaHh4c0ZjV1VVQy1VbW1aT1NkdU8yRFJZZlV3ZUNQN0dYUXBWVlhuam5vSHVvNGg4ZldZTXd0VlBFQV80cjNyUFpSU29QR1gzcnlRV1A?oc=5",
-    "image": "",
-    "published_at": "Tue, 22 Dec 2026 15:18:02 GMT",
-    "fetched_at": "2026-12-22T19:02:16.217058+00:00"
-  },
-  {
-    "id": "765e8f91b897",
-    "title": "Staten Island tech company that started in spare bedroom earns national industry award",
-    "source": "SILive.com",
-    "summary": "Staten Island tech company that started in spare bedroom earns national industry award&nbsp;&nbsp;SILive.com",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOX0FPblBiT29Xb3FGdU1FUVJTaUZsOFRaLU5MUnQ3ZlFzR193bGEwdFktTUpDVUtraGZBWmI2QnRGb2VPOE92aXpCRWtFUjJrZkh4SmFNOVRWdEpOZXFKYTcyTV9IWjZocEhwdlRJRU1jNVRLaGFrRmxuMFZIY0RYdnhkRGZOczJhODAtR3o3cEQ3aTNUWDc1em85cXVWUkgyZXdQWTExSmF1TXRYQ0JEZktSSVhYR2RvNUpITTBmcVI3d21kMFRZN1JZcw?oc=5",
-    "image": "",
-    "published_at": "Tue, 22 Dec 2026 13:00:00 GMT",
-    "fetched_at": "2026-12-22T19:02:16.217071+00:00"
-  },
-  {
-    "id": "9f46e42c80cd",
-    "title": "Tech layoffs tracker 2026: All the job losses across Spotify, Qualcomm, Amazon, Intel, Apple, Meta and others",
-    "source": "Yahoo Tech",
-    "summary": "Tech layoffs tracker 2026: All the job losses across Spotify, Qualcomm, Amazon, Intel, Apple, Meta and others&nbsp;&nbsp;Yahoo Tech",
-    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUVlVRUVxeC14N09QYzVZOVBjWjFXTG1YSmROZDB0M19wdXpQMFdsX1lCOWhUV2x2X29ncWhDbWxGWG13OFp1cnI2cjJPemF3Y3cxeUVTYVpHOUJWWkhMWWt0SlV3eDl0RTZTb3VqMGlIX2twRGFUVWgtQzJtcjczSGZlX3RZbWNCZ2xoT2ozRE01ZWVTQnYzUWplNWdpRXdxTGpCc0cycWtZU3VQS0ZWdndQWHhxOWNZY3JBNXZHZWFlS1B1clVkeGlBdnB5M0k0ZHpBbXBJNmUtbzkzSlhwMzV1anpWSWQtR0ZnczNoUjl4SXR5U092UURfNjh1YlVN?oc=5",
-    "image": "",
-    "published_at": "Tue, 22 Dec 2026 13:11:18 GMT",
-    "fetched_at": "2026-12-22T19:02:16.217086+00:00"
-  },
-  {
-    "id": "0a198b9feb3c",
-    "title": "I took Microsoft's retirement buyout in my 50s. I'm pivoting to working with my hands and volunteering.",
-    "source": "Business Insider",
-    "summary": "I took Microsoft's retirement buyout in my 50s. I'm pivoting to working with my hands and volunteering.&nbsp;&nbsp;Business Insider",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX20xU2ROci03RW1ZbHo0bERxX0RDb2ZRY2NsQmU0b0pOWWpubzRENkxRdldYTVpiWTIyN0ljNUIyUGREaGZqa1ZtdG92M2R5MDlnZ3cwVnF6c0JOUUZrNG9iSlVuQ2lfemhSUl85S3JWVGhEODdGcndLMUhmWW11NXZYVFp0NXVkSDlwREg4M1BNakhKc1Z3a1FDRmhMQnREam9JYWhiR2xtUTBhMG5XV1EyYUp4M2NGSWc?oc=5",
-    "image": "",
-    "published_at": "Tue, 22 Dec 2026 10:00:00 GMT",
-    "fetched_at": "2026-12-22T19:02:16.217102+00:00"
-  },
-  {
-    "id": "c6e3eb75addb",
-    "title": "Applied Materials vs. Advanced Micro Devices: AMD Could Deliver Explosive AI Growth in 2027. But Is Applied Materials the Smarter Buy?",
-    "source": "The Motley Fool",
-    "summary": "Applied Materials vs. Advanced Micro Devices: AMD Could Deliver Explosive AI Growth in 2027. But Is Applied Materials the Smarter Buy?&nbsp;&nbsp;The Motley Fool",
-    "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPM1JsZTBzRXpBUW0xaXREakRjWGR6S01xYXU5cmdTUHo2V1dWODQ4TUFHRWxIUjRNNncwbnNvNWJVREg0NjI5blBqdnk2bnVMeXRSV0pFYkliOThJMHF3OEtyMlZ6cWhleFpqZEdtd0JiNFJNTjhuWW16N3c1LWRzMkJLeXd3WE9ST3Z2SWdwdm9ad1RqcEVrbEJESnQ0aHduYTZEWHRUSjZLSF9pNDNUX2hrbUJna0hrVl9JMl83WEpGbGZsVmhDdEZtMjV2d3hiZk83NGo2VWttaDlQNFRQeTh0ODVIUWJwYVVHalVTWmlJMFNiZ2R4cG5CYm51Ny0tVzVReHJkXzlvOVhYS3Q3MA?oc=5",
-    "image": "",
-    "published_at": "Tue, 22 Dec 2026 10:30:02 GMT",
-    "fetched_at": "2026-12-22T19:02:17.163579+00:00"
-  },
-  {
-    "id": "eb981b92105a",
-    "title": "Infineon Sees Strong Growth in Semiconductor-Based Security Solutions Driven by AI and Quantum Computing",
-    "source": "Business Wire",
-    "summary": "Infineon Sees Strong Growth in Semiconductor-Based Security Solutions Driven by AI and Quantum Computing&nbsp;&nbsp;Business Wire",
-    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTDU5ZHYyeEplWUs5bU1JZnNoSUVoVXJLdzhOWkdDODdMNEF2OVNPeEVpdmVlVkk1WGYxdF9Tb2J5UVh3NFhoeWtxUFM2VVh3SllMTUVqa2tsZ29fMjY5eU03dzBLT29XUDFpQVZpQXhxTmNzeTNxU19JS2gzeTlSaFh5ZGw2LWY4TkdHTkxNRVlFemdhR3UzcURETEJxX3JTeGY1LWJxVEZ6QTZsSjdMNjhMMDFzd19SNnpoSWdnMnVaUVZzdE9OdGhzWHNJN0FSb3BJMzEzUUZMZzNfX2lUbVZPZjJqdVBnSXd4YkhrNUhVT28?oc=5",
-    "image": "",
-    "published_at": "Tue, 22 Dec 2026 13:00:00 GMT",
-    "fetched_at": "2026-12-22T19:02:17.163626+00:00"
-  },
-  {
-    "id": "3b085a993ada",
-    "title": "Nvidia’s AI chips could soon face new requirement",
-    "source": "TheStreet",
-    "summary": "Nvidia’s AI chips could soon face new requirement&nbsp;&nbsp;TheStreet",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWnhENGJkdHlidU9sa3dublB0MHI3Q1FXMkxqNlVOY1Z1QnBJaTYyZE80Q25GUmJHZ0dST2RqQ2N0R0paalVmX0JUNV9Fb29iMkxITFVDMFJFMTdDUjRkRmNxLV9Uc0pYSEp3V0VRbWhZZGZTR2FSNmVEQjhQNmsxNHJUbUVHNVFzWThv?oc=5",
-    "image": "",
-    "published_at": "Mon, 21 Dec 2026 18:33:00 GMT",
-    "fetched_at": "2026-12-22T19:02:17.163652+00:00"
-  },
-  {
-    "id": "51a0185b9078",
-    "title": "Chip industry raking in cash ... for now, thanks to AI. But the future looks uncertain",
-    "source": "The Register",
-    "summary": "Chip industry raking in cash ... for now, thanks to AI. But the future looks uncertain&nbsp;&nbsp;The Register",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMm80Rk9DWkdqYXljLXlNeVpEN2RlcEtJanRyZHAxQ3Y0aFp3aVhnQkQ1b0VMaUtkTkZScXM0NW9IalVXbkVmN084MFpNQlN0OHpvdk56a3dpV3g2N3RjZ0lTZEFtV0RUSi11TE5LVTdRMGFpS0pNYkY1OExyTUZYWjFLSFNnRFlSUTBvTm9iTFd1OEhkSDFoUHc0Yll3UnJ6YklodVpLV0NVZXliaHFoUzNPRl9UbEJ6Z3FycXdzeUJUSE11MFNRSk1XQXRQR3pG?oc=5",
-    "image": "",
-    "published_at": "Mon, 21 Dec 2026 16:31:00 GMT",
-    "fetched_at": "2026-12-22T19:02:17.163668+00:00"
-  },
-  {
-    "id": "2c688239a47f",
-    "title": "My 3 Favorite AI Semiconductor Stocks for 2027",
-    "source": "Yahoo Finance",
-    "summary": "My 3 Favorite AI Semiconductor Stocks for 2027&nbsp;&nbsp;Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbEhOVmx6ZkdwMHhyNHFFTU1hZXJyZ3NNWEFpYjhvSzFwbXY5LUlfQW50SVVrazZSN3RWMjVFMnBrcFJJME16bWNXZms2OXc5eE5oTGpTUTk3ajd2bEdnOXVkZWU5Z3lzbFAwNy1GMVNSWDNRcTZ0N0xFcUhvR1l6OENMdlQ5WVRFWXlyNG5iTmJfR0I3SUlRMV9ETGlHYnM?oc=5",
-    "image": "",
-    "published_at": "Sat, 19 Dec 2026 09:26:02 GMT",
-    "fetched_at": "2026-12-22T19:02:17.163680+00:00"
-  },
-  {
-    "id": "3142d37b2c56",
-    "title": "Can AI Capture Chip Design Expertise?",
-    "source": "Semiconductor Engineering",
-    "summary": "Can AI Capture Chip Design Expertise?&nbsp;&nbsp;Semiconductor Engineering",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBsSEVDbmlXVnpRaDBBb2s2SHRaRklRUkJqb1JXYjFhanA1djI4VnlCUi1qdWFBZWV5V29CZnJ5SVRrWnBnWlktbi1WM2JmQVM5X19nb1hORk1Kc044MGc1eFgwQ25Db3J1QWVWTmVDTUNCTnc?oc=5",
-    "image": "",
-    "published_at": "Tue, 22 Dec 2026 08:35:40 GMT",
-    "fetched_at": "2026-12-22T19:02:17.163691+00:00"
-  },
-  {
-    "id": "c0bf93932092",
-    "title": "Huawei Ascend 960 AI chips surfaced ahead of 2027 launch",
-    "source": "Huawei Central",
-    "summary": "Huawei Ascend 960 AI chips surfaced ahead of 2027 launch&nbsp;&nbsp;Huawei Central",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44RWJFLVpPRnlfekNEQ0ZZSWVmLUZvSTZSMUk1SDR6OGVtUXlfVG5YaVNtTFdHUU0zZF9DZmNSUEJlSmJYSGNzYUtwVmtpdGdNRENBNTQwSzRvMFByUVpKUGZ1VkF0b2g2dDN2MDRMa9IBdEFVX3lxTE8tU0VmMlJrWFF6ZEl1WU5TNFFadTFXQTl6TDE4TVIxNm51ekRJeUhDN1VhNmpLRVhzR29IMEEtTVJPc2s4WUVLZU9GaFdmNjQzeHUxblF4c0E2WkswbHNGZmRKZExWZklKci1VWUR6Y0xmWkFJ?oc=5",
-    "image": "",
-    "published_at": "Tue, 22 Dec 2026 02:50:03 GMT",
-    "fetched_at": "2026-12-22T19:02:17.163703+00:00"
-  },
-  {
-    "id": "808d4ba162bb",
-    "title": "AI Chip Export Control Bills Sink Semiconductors. Here's What Investors Should Do Next.",
-    "source": "The Motley Fool",
-    "summary": "AI Chip Export Control Bills Sink Semiconductors. Here's What Investors Should Do Next.&nbsp;&nbsp;The Motley Fool",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTEd4LU9jVktkVUZVcDZ2alkydDZDZTlzZHlLcEhqSS1RZGQ5b2J4bVY3ZmJfWDFYclNOWEIyZG9VcFhiUXNRTHpvSGF0bC0tV0lNU3BpSGUxUktSR0V5dEJXc24zR3VlaDFPWTFnWGVhNUtEemF6V1U0S1A4NmRVV1ctTW1OOUUwVzUwcllGRkdHUVlzajJsckNzVUlfeW1ibWdrWjZUdE82akhfbGJuRmtGaGE2cm5Xcm9HYlNZLUF3OE1FMEEw?oc=5",
-    "image": "",
-    "published_at": "Tue, 22 Dec 2026 18:40:12 GMT",
-    "fetched_at": "2026-12-22T19:02:17.163718+00:00"
-  },
-  {
-    "id": "33c4d8f77521",
-    "title": "Prediction: This Artificial Intelligence (AI) Chipmaker Will Be the Top-Performing Semiconductor Stock in 2027 (Hint: It's Not Nvidia)",
-    "source": "The Motley Fool",
-    "summary": "Prediction: This Artificial Intelligence (AI) Chipmaker Will Be the Top-Performing Semiconductor Stock in 2027 (Hint: It's Not Nvidia)&nbsp;&nbsp;The Motley Fool",
-    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPZ0lmeTdFTGVhVS1VZG5ZXzBxRHluMTFCbVZxcjZ5ajJtNVJ3cmloZnV0cGVhR21DYV9BU2xacTNrZ29BZFBRbXZrbEg5cHJWeEpiNUdOdVA1QlRpWmxiU2RMLTBDcE9nZmR6M3U0elQ0RHhMN0VJbDh0cGpENURITHhPamRJcktqQzI5NlNEMEFUdGw4MHRDUUdERV9iRzREVnktbDJPelJHZlJvUk5DYmFZZjlCOWl2aE9RekdqTkNBVkRHeDFyOEVuZzRVdU9FSXpaWjJwbEY0RDlrbXprM005eWx1S21Tc2UxTktCZVo4NkNqZGtvM1lwLS1WSnJW?oc=5",
-    "image": "",
-    "published_at": "Mon, 21 Dec 2026 18:00:02 GMT",
-    "fetched_at": "2026-12-22T19:02:17.163749+00:00"
-  },
-  {
-    "id": "493bef9009e4",
-    "title": "A Former Top Wall Street Semiconductor Analyst Just Issued a Major Warning on Nvidia and Other AI Infrastructure Stocks. Is Now the Time to Sell?",
-    "source": "The Motley Fool",
-    "summary": "A Former Top Wall Street Semiconductor Analyst Just Issued a Major Warning on Nvidia and Other AI Infrastructure Stocks. Is Now the Time to Sell?&nbsp;&nbsp;The Motley Fool",
-    "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNM2k4RmpKX081bXEyYk5XbTZvOC1BVVVzdHI0Y0l1V0x2ZXNUb3V1ZkN6RnY1bHRBYzhBb2VSMW45Z0puVGpPdGs4a3MzYzZXUy1VLWJSUFFUTm10d1ZZNGZ3YjZkRjVlOTF4TzFsU0ZwendfbTc2cDhOUjdBYjZDem1VSS1zcVV4ZFBRbXYxSzBxS0NVbUNNQTJWbllWMkhIcVlYU3U1YXk4djBkRGhKR1NzSFd6dDN5S1lnUTRfSWxQM2xtVEV2MFBxc3ZaMXd6eUNqeldjanB4aU9NN2xwQXhhdW1kaWlWU1ZoeWVJdElIV2hsRVRwamFPbEZILUloODg2R3V0TVQ4NW90VGtGRTZLV2E?oc=5",
-    "image": "",
-    "published_at": "Mon, 21 Dec 2026 09:33:01 GMT",
-    "fetched_at": "2026-12-22T19:02:17.163769+00:00"
-  },
-  {
-    "id": "118f7d848eef",
-    "title": "REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)",
-    "source": "TechCrunch",
-    "summary": "What if you could ask your AI assistant how any app works and get a real answer, backed by evidence, without ever seeing the source code? You use an app, tap a feature, and wonder how it was built. Maybe it is a fast search bar, a clever clipboard trick, or a mechanic in an old game. Until recently,",
-    "url": "https://techncruncher.blogspot.com/2026/11/rea-open-source-ai-tool-that-can.html",
-    "image": "",
-    "published_at": "Thu, 05 Nov 2026 11:03:50 +0000",
-    "fetched_at": "2026-12-22T19:02:23.393287+00:00"
-  },
-  {
-    "id": "ebe6abbf73bf",
-    "title": "How I Get Free Traffic from ChatGPT in 2025 (AIO vs SEO)",
-    "source": "TechCrunch",
-    "summary": "Three weeks ago, I tested something that completely changed how I think about organic traffic. I opened ChatGPT and asked a simple question: \"What's the best course on building SaaS with WordPress?\" The answer that appeared stopped me cold. My course showed up as the first result, recommended direct",
-    "url": "https://techncruncher.blogspot.com/2025/12/how-i-get-free-traffic-from-chatgpt-in.html",
-    "image": "",
-    "published_at": "Thu, 04 Dec 2025 05:37:00 +0000",
-    "fetched_at": "2026-12-22T19:02:23.395359+00:00"
-  },
-  {
-    "id": "6aac02d1f4a7",
-    "title": "Top 10 AI Tools That Will Transform Your Content Creation in 2025",
-    "source": "TechCrunch",
-    "summary": "Looking to level up your content creation game in 2025? You're in the right place! The digital landscape has evolved dramatically, and AI tools have become essential for creators who want to stay ahead of the curve. In this guide, I'll show you the top 10 AI tools that are revolutionizing content cr",
-    "url": "https://techncruncher.blogspot.com/2025/01/top-10-ai-tools-that-will-transform.html",
-    "image": "",
-    "published_at": "Thu, 02 Jan 2025 09:26:00 +0000",
-    "fetched_at": "2026-12-22T19:02:23.395809+00:00"
-  },
-  {
-    "id": "d6588d418b59",
-    "title": "LimeWire AI Studio Review 2023: Details, Pricing & Features",
-    "source": "TechCrunch",
-    "summary": "&nbsp;In the rapidly advancing landscape of AI technology and innovation, LimeWire emerges as a unique platform in the realm of generative AI tools. This platform not only stands out from the multitude of existing AI tools but also brings a fresh approach to content generation. LimeWire not only emp",
-    "url": "https://techncruncher.blogspot.com/2023/12/limewire-ai-studio-review-2023-details.html",
-    "image": "",
-    "published_at": "Tue, 12 Dec 2023 16:10:00 +0000",
-    "fetched_at": "2026-12-22T19:02:23.396234+00:00"
-  },
-  {
-    "id": "071402f71008",
-    "title": "Top 10 AI Tools in 2023 That Will Make Your Life Easier",
-    "source": "TechCrunch",
-    "summary": "&nbsp;In this article, we explore the top 10 AI tools that are driving innovation and efficiency in various industries. These tools are designed to automate repetitive tasks, improve workflow, and increase productivity. The tools included in our list are some of the most advanced and widely used in ",
-    "url": "https://techncruncher.blogspot.com/2023/01/top-10-ai-tools-in-2023-that-will-make.html",
-    "image": "",
-    "published_at": "Wed, 25 Jan 2023 19:52:00 +0000",
-    "fetched_at": "2026-12-22T19:02:23.396915+00:00"
-  },
-  {
-    "id": "08835a787364",
-    "title": "Top 10 AI Content Generator & Writer Tools in 2022",
-    "source": "TechCrunch",
-    "summary": "Are you looking for a way to create content that is both effective and efficient? If so, then you should consider using an AI content generator. AI content generators are a great way to create content that is both engaging and relevant to your audience.&nbsp;There are a number of different AI conten",
-    "url": "https://techncruncher.blogspot.com/2022/11/top-10-ai-content-generator-writer.html",
-    "image": "",
-    "published_at": "Tue, 15 Nov 2022 08:58:00 +0000",
-    "fetched_at": "2026-12-22T19:02:23.397812+00:00"
-  },
-  {
-    "id": "59fde58c53dc",
-    "title": "Beginner Guide to CJ Affiliate (Commission Junction) in 2022",
-    "source": "TechCrunch",
-    "summary": "Image by vectorjuice on FreepikIn this CJ Affiliate guide, I will share with you everything you need to get started on the platform, I will give you an in-depth look at the network and how it works.You will learn how to earn money with the platform. If you're not interested, I'll share some of the b",
-    "url": "https://techncruncher.blogspot.com/2022/09/cj-affiliate-ultimate-guide-to.html",
-    "image": "",
-    "published_at": "Sat, 10 Sep 2022 08:57:00 +0000",
-    "fetched_at": "2026-12-22T19:02:23.398260+00:00"
-  },
-  {
-    "id": "c9a51bd59628",
-    "title": "TOP 11 AI MARKETING TOOLS YOU SHOULD USE (Updated 2022)",
-    "source": "TechCrunch",
-    "summary": "&nbsp;&nbsp;&nbsp;The marketing industry is turning to artificial intelligence (AI) as a way to save time and execute smarter, more personalized campaigns. 61% of marketers say AI software is the most important aspect of their data strategy.&nbsp; If you’re late to the AI party, don’t worry. It’s ea",
-    "url": "https://techncruncher.blogspot.com/2022/07/top-10-ai-marketing-tools-you-should-use.html",
-    "image": "",
-    "published_at": "Wed, 13 Jul 2022 15:25:00 +0000",
-    "fetched_at": "2026-12-22T19:02:23.398741+00:00"
-  },
-  {
-    "id": "05af36d15aeb",
-    "title": "Most Frequently Asked Questions About Affiliate Marketing",
-    "source": "TechCrunch",
-    "summary": "There are lots of questions floating around about how affiliate marketing works, what to do and what not to do when it comes to setting up a business. With so much uncertainty surrounding both personal and business aspects of affiliate marketing. In this post, we will answer the most frequently aske",
-    "url": "https://techncruncher.blogspot.com/2022/06/most-frequently-asked-questions-about.html",
-    "image": "",
-    "published_at": "Wed, 01 Jun 2022 13:03:00 +0000",
-    "fetched_at": "2026-12-22T19:02:23.399061+00:00"
-  },
-  {
-    "id": "8dde3734dc3a",
-    "title": "What is Blockchain: Everything You Need to Know (2022)",
-    "source": "TechCrunch",
-    "summary": "If you want to pay online, you need to register an account and provide credit card information. If you don't have a credit card, you can pay with bank transfer. With the rise of cryptocurrencies, these methods may become old.Imagine a world in which you can do transactions and many other things with",
-    "url": "https://techncruncher.blogspot.com/2022/04/what-is-blockchain-everything-you-need.html",
-    "image": "",
-    "published_at": "Mon, 18 Apr 2022 05:49:00 +0000",
-    "fetched_at": "2026-12-22T19:02:23.399428+00:00"
-  },
-  {
-    "id": "c36c1e95f8fd",
-    "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-    "source": "The Hacker News",
-    "summary": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks&nbsp;&nbsp;The Hacker NewsUpdate Now: iOS 27.3.1 Fixes Flaw Possibly Used in Attacks&nbsp;&nbsp;MacRumorsApple Says Siri AI Can Now Do These 10 Things Now, so I Put Them to the Test&nbsp;&nbsp;LifehackerApple's",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1FLW5KQWhmdVAtMW92MXAyUFJyYmxrR25janVacVR1QUJMcG84WEthekxMQ0FpOWRldTN1cmtIM3FiQW13SXN3VHNCT3Rod0JXak9jeTB2N1ppVDhvVlhkVml1OXJqRUNJS0I5a1NOaHJleGYxRk0w?oc=5",
-    "image": "",
-    "published_at": "Tue, 22 Dec 2026 02:39:00 GMT",
-    "fetched_at": "2026-12-22T11:15:46.370185+00:00"
-  },
-  {
-    "id": "6fdd509375f8",
-    "title": "Galaxy S27's Exynos 2700 chip goes official with up to 33% more powerful GPU",
-    "source": "SamMobile",
-    "summary": "Galaxy S27's Exynos 2700 chip goes official with up to 33% more powerful GPU&nbsp;&nbsp;SamMobileSamsung announces the chip that’ll power some Galaxy S27 phones.&nbsp;&nbsp;The VergeSamsung’s Exynos 2700 could finally close the Snapdragon gap for Galaxy S27 buyers&nbsp;&nbsp;Digital TrendsExynos 260",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNi00bHRNa19CV0huZV90YnctdkRIeEM3Mi1kNFh4bEFTcTlNeTFJdGlzZHVqUHJnLVN0UlMtOXhyc0s1MkpubmJDV2lNYnBBNzc3ZHV4Qkwxb1djTzB4aDRHekZjSVZzYnV4b05PQlgyV0NxdHFjUWg3RXNlVnkxYURQdVhQMG00YVFoRGQwT2JCZDdHM21HcHZhTVhhZw?oc=5",
-    "image": "",
-    "published_at": "Tue, 22 Dec 2026 03:44:00 GMT",
-    "fetched_at": "2026-12-22T11:15:46.370279+00:00"
-  },
-  {
-    "id": "fc10e381b347",
-    "title": "Longsys Launches Its First LPDIMM, Bringing Low-Power, High-Bandwidth Memory to Edge AI Devices",
-    "source": "TechPowerUp",
-    "summary": "Longsys Launches Its First LPDIMM, Bringing Low-Power, High-Bandwidth Memory to Edge AI Devices&nbsp;&nbsp;TechPowerUpLPDIMM Memory Integrates LPDDR5 DRAM on Pluggable SODIMM Sticks, Brings 20% Lower Cost & 60% Power Reduction While Offering Similar or Better Performance&nbsp;&nbsp;WccftechLongsys w",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQR2Z4c2VOVFNRaUxGLUVtTWFXQ08xdHZBMHZ5YnRSb3RTRFo0RmQxcEN5dURPMGdKWVU3eE42a3dJcXZtdklrRzloVE9JakR4cEt4cENmU3JudzQwaVkySTJnS2NJSGJxQWNOYTJFYkRJb1ZoUWxlYzBWYnYyUXFWME91dlh0NU11Y3JZU3B6UGxObDZGUndlcHlUbFpicmxpaWZFbkVHVWpKZkNNNGVxMnBVd05HZmxHQU8yeHg0M2xYTG9hSFkw0gHMAUFVX3lxTE14dDZUS1Q4cWozdm16SGNNanlOYUlzZllMYkFfeFRBS1hVRHFZN2lKWWpISnB0Ml85ZUx6bVE0ZjJ2ZTBjVzdPOHBUZkJ3MGUzcWUtVDVMdlV5TU1MdlpEd2xQd1JJMXJMSU5lQ2FNQ0VKMEh1b2lyc0swSzE0N2tKMy15cUFhcExxWDJKSmZ3ODNnSWRONEQyUnhyS1lvb3c3dTczWGhDMTZQVmg3dGVmVHZ3Y0dFdlhlcTQ2a3lGdXV5RTAyVk5WOHgzZg?oc=5",
-    "image": "",
-    "published_at": "Mon, 21 Dec 2026 18:13:05 GMT",
-    "fetched_at": "2026-12-22T11:15:46.370342+00:00"
-  },
-  {
-    "id": "de9531c17a77",
-    "title": "Violet Phone announced for $99 with open-source VioletOS, no Android or Linux",
-    "source": "Notebookcheck",
-    "summary": "Violet Phone announced for $99 with open-source VioletOS, no Android or Linux&nbsp;&nbsp;NotebookcheckViolet Phone: $99, 6 Apps, No Android or Linux&nbsp;&nbsp;shattered.io$99 Violet Phone drops Android for seL4 and AI-built apps, no calls yet&nbsp;&nbsp;MLQ.aiThis $99 open-source smartphone ditches",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNWNfRHV1dE0yZU5fNWFmNTA5TFh1MXlqSUVFR3VWSU51bGhSR0tkVTZtcXZiSm4tMEVxOS16QkdKcF9MUmhsN1pNRFdSLTI2ZXdrekJReWxkdEVhY1FhTU5QODlfeDRRM0o2RVJfOWhEZElwN2tYTGhmQkh4X1I4Mi0xbnRQNDU2c0J4ckIxOHNzaFpESFNVbURCV3Y3dEgtR1RONXhmQlZaUFVjdWoyNFRsSFBwMDhpU1J1dA?oc=5",
-    "image": "",
-    "published_at": "Mon, 21 Dec 2026 21:15:00 GMT",
-    "fetched_at": "2026-12-22T11:15:46.370394+00:00"
-  },
-  {
-    "id": "ac337378a6ad",
-    "title": "What’s new in Android’s December 2026 Google System Updates [U: Transitive Pairing]",
-    "source": "9to5Google",
-    "summary": "What’s new in Android’s December 2026 Google System Updates [U: Transitive Pairing]&nbsp;&nbsp;9to5GoogleGoogle is bringing 'Transitive Pairing' to Android, and we've dug into how it works&nbsp;&nbsp;Android AuthorityGoogle wants to end the most annoying part of in-flight entertainment&nbsp;&nbsp;Di",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5BRDRVMElSakdlMTNaUnE5ZDR1X1U0Ni1MLWI3eU8tY0RjaGI5ZDlyZkE1VHBEdWVVTmtOOVVNekZUS3VBbW9rMU82MzNlNnFLNl8zeW1Ccjg4MG13cHBlNjBLWEUxTm9Ud29rMExVVmdSc0xNczJvZm1n?oc=5",
-    "image": "",
-    "published_at": "Mon, 21 Dec 2026 23:45:00 GMT",
-    "fetched_at": "2026-12-22T11:15:46.370454+00:00"
-  },
-  {
-    "id": "6b298d0f612d",
-    "title": "Google Messages warns users that ‘only send SMS’ toggle is going away",
-    "source": "9to5Google",
-    "summary": "Google Messages warns users that ‘only send SMS’ toggle is going away&nbsp;&nbsp;9to5GoogleGoogle Messages starts warning users that they’ll soon lose the per-chat RCS toggle&nbsp;&nbsp;Android AuthorityGoogle Messages is axing a much-loved SMS feature&nbsp;&nbsp;PhoneArenaGoogle is dropping 'only s",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBsYzAyLXdxOGZwTW9BVmVVY3BkeWdJWmlHMEN0ZzBuLW5fcTYzbkU1eGR0SWxHMERGcTRJWU5WWFJodE1UMHMxQ0hqaTBFTmVYemlrNzFkRDZhZWRTQzliZzFqTlhkQUtTTUdKel9nRWt1N2o2V25ybDFQVQ?oc=5",
-    "image": "",
-    "published_at": "Mon, 21 Dec 2026 13:15:00 GMT",
-    "fetched_at": "2026-12-22T11:15:46.370504+00:00"
-  },
-  {
-    "id": "2c18cfe0bfed",
-    "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
-    "source": "The Verge",
-    "summary": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards&nbsp;&nbsp;The VergeHappy Linux 7.4 release to all who celebrate: What’s inside&nbsp;&nbsp;ZDNETGNU Linux-Libre 7.4 Released, \"Free The Firmware\" Call To Reverse Engineer More Firmware&nbsp;&nbsp;PhoronixLinux 7.4 release – Main changes",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80aVZQbWNLN1NfbHNPMmhjSFFfVjViR1lLWE5OSVZ4bkRGOFlnU3BIUFhXNmxGa0JacVhhaWxEZ1JydlVKb3l2ZkZMVmNLSFhuZEkxdjR2Zm9LdEpad0JRNnZwRGQ2clc5amZzbA?oc=5",
-    "image": "",
-    "published_at": "Mon, 21 Dec 2026 21:42:20 GMT",
-    "fetched_at": "2026-12-22T11:15:46.370551+00:00"
-  },
-  {
-    "id": "eb054c7cb232",
-    "title": "4K at 360Hz and more - ASUS' 2027 ROG OLED monitors leak",
-    "source": "OC3D",
-    "summary": "4K at 360Hz and more - ASUS' 2027 ROG OLED monitors leak&nbsp;&nbsp;OC3DAsus ROG Announce a Range of Exciting New OLED Monitors for CES 2027&nbsp;&nbsp;TFTCentralASUS wants one OLED monitor to handle three different kinds of gaming&nbsp;&nbsp;Digital TrendsASUS ROG Strix OLED XG34WCDMS review: For d",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMUZrOHpZQlJFSUREU1V0ay1tN1FYYm82N0xXOGNZREg1NmhMWWx1MTgyM25DVGpNOFVWZWIxSnpmd0puU1hoUC11Sm9Na0tOM01HYTZsaGwwbWZVcG0xUG5LMDBqaWtZclRhaHVPQ1dnd2lfZzRCbXRBajd3MEJNSmlJQlVFOXFsQjFrbHFzOGZIV3ljRVJvLVM4dw?oc=5",
-    "image": "",
-    "published_at": "Mon, 21 Dec 2026 10:50:56 GMT",
-    "fetched_at": "2026-12-22T11:15:46.370620+00:00"
-  },
-  {
-    "id": "a31351baa752",
-    "title": "I Tested Gemini's Free 'Computer Use' Feature, and Here's What I'd Use It For",
-    "source": "Lifehacker",
-    "summary": "I Tested Gemini's Free 'Computer Use' Feature, and Here's What I'd Use It For&nbsp;&nbsp;LifehackerInside Google's bid to crack one of tech's trickiest design problems: what AI should feel like&nbsp;&nbsp;Business InsiderI let Google’s new free Gemini agent make calls for me – and it actually worked",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBpMGRrMkdabDJxcWJzaHBqaDJtdlJtOEg0bFlWUEVyZUozNU9zXzBGSWg2aEVqNjdtR2N6eG0yNjBnSWNJVjB3Q0VXekVoSjdlUm1NSGtGQzQ0Z2Ftd2FVaEdUTHljZktxUlV1eGozQ3VqU0hXQnIw?oc=5",
-    "image": "",
-    "published_at": "Mon, 21 Dec 2026 17:38:49 GMT",
-    "fetched_at": "2026-12-22T11:15:46.370677+00:00"
-  },
-  {
-    "id": "bd5782681051",
-    "title": "Samsung Galaxy Studio and Galaxy Buds Active get a step closer to launch as they get Bluetooth certified - GSMArena.com news",
-    "source": "GSMArena.com",
-    "summary": "Samsung Galaxy Studio and Galaxy Buds Active get a step closer to launch as they get Bluetooth certified - GSMArena.com news&nbsp;&nbsp;GSMArena.com5 reasons to be excited for Samsung’s Galaxy Studio headphones&nbsp;&nbsp;SamMobileSamsung Galaxy Studio Bluetooth SIG Certification: What It Confirms&n",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOTdzdk83dGM5QWE2UUFjVmJYNnJtNDJKRG5EQUNHWDIzYlVhRFFsVjVaenhoNnpQbXE3SzlmUU1kcF9zdUl1MkI5NlNqR1VqUnBQOXpUUThyUlNYdDBsTDluaWEzUmVNdXEyeU92UVVUdE9zYmxmMzk5YXA4U1luNzFxaVpvWWQySVZfQThqRjM0ekZ6bnVaM3lZTk9wSHd0d0VvV3BSMNIBowFBVV95cUxNTGdDdmw1NkF0V1FWV2FNeklKM1JIYzE3MHpuUDFua3JJZnd5MFk4LTByWlJSOVRSVHRUb0hGTFU3NVRWYllLMXAyd01xaHBRRmdCbGNwRm02aGktc2I5bTAxdllVSkFBR2pyRmh1VnJuT3RZYThxTnNZMWYwU0hFeklJVTVyaU5OMGZfeEVsa2Z5bHZod3A3V2tkLWg2VVc2VkM0?oc=5",
-    "image": "",
-    "published_at": "Sun, 20 Dec 2026 19:21:02 GMT",
-    "fetched_at": "2026-12-22T11:15:46.370728+00:00"
   }
 ]
