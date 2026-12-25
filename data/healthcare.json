@@ -1,5 +1,45 @@
 [
   {
+    "id": "2f0bc7fa632d",
+    "title": "Scientists find a surprisingly effective way to reduce irregular heartbeats",
+    "source": "Science Daily",
+    "summary": "Scientists find a surprisingly effective way to reduce irregular heartbeats&nbsp;&nbsp;Science DailyRegular Exercise Reduces Atrial Fibrillation by 45%&nbsp;&nbsp;조선일보In Norway, an exercise program reduced time with atrial fibrillation by 45% — ScienceDaily&nbsp;&nbsp;UA.NEWSStructured exercise prog",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYU01VVy1JNnI0Q09TUjd5c3NoTFZ1ay1lbko3Ym1hOTd3ZXBNZ3ZPTDJwVkpfaDZpUXBwQjFwNUlFM09wU1BGVmFzUEdVTkUxSzB1djJTRTJaSEFwa3dsdWVjMXpOOWFWcmxKRy1QQQ?oc=5",
+    "image": "",
+    "published_at": "Fri, 25 Dec 2026 12:34:36 GMT",
+    "fetched_at": "2026-12-25T17:34:26.728938+00:00"
+  },
+  {
+    "id": "10e42c32d777",
+    "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
+    "source": "The Guardian",
+    "summary": "Fear among doctors after AI found to abandon medical advice as patients push back&nbsp;&nbsp;The GuardianAI chatbots abandon safe medical advice when facing patient resistance&nbsp;&nbsp;Medical XpressA.I. Models Gave Sound Health Advice, Until They Faced Pushback&nbsp;&nbsp;The New York TimesFeelin",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc252Qk1XMklWYlFYTGVPODR0ODFuRjhhaFZTV0VoazRNcWN4TTZqSEFZVkRiR1JDcGQ5NFkwY3VUM2lTbk9RbjFaS2tuakNvTzdUQnJCU1pCZDdfQnZjemxmT2pZNkJES25lUXJBZHdKQmQ4b2Vnb1l2NkJHR1ZOMFlIdjA3bFROT2phaXRrZnVQZVVZ?oc=5",
+    "image": "",
+    "published_at": "Fri, 25 Dec 2026 14:44:00 GMT",
+    "fetched_at": "2026-12-25T17:34:26.728970+00:00"
+  },
+  {
+    "id": "eb140c3f17ed",
+    "title": "‘Highly contagious’ virus sweeps California. CDC has a new plan to stop it",
+    "source": "Sacramento Bee",
+    "summary": "‘Highly contagious’ virus sweeps California. CDC has a new plan to stop it&nbsp;&nbsp;Sacramento BeePublic health officials warn RFK Jr. could undermine CDC’s measles plan&nbsp;&nbsp;The HillThe CDC's measles plan is a start. Now it needs funding and teeth.&nbsp;&nbsp;CIDRAPWastewater reveals measle",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CSzlVZ2pFb1ZQb0kxVEJqVHFmUGV1Wm5JVllYSXpqdXBiNFM2UXYzdE5xNk1PSS01YVB1LUEzVWh2aXVnSlRWNUlrYzV6U2UySXluVE1QVV9rdzNmcFYwMjdINkFtNUpjMkd0NtIBbEFVX3lxTE14S3ZDS29uWHNROFZqZjQxTGVsLVBxc2lFMGhkZXl3OG9tcWlRZi1JYmpUc1ZYaTBNa0ZieTVBT254dWc2dlJDaXlwUXI3ZWtPcG12bFBCakprZ1UtOWtQTlc1UDlEN21kTjNXdA?oc=5",
+    "image": "",
+    "published_at": "Wed, 23 Dec 2026 23:19:07 GMT",
+    "fetched_at": "2026-12-25T17:34:26.728991+00:00"
+  },
+  {
+    "id": "bafc129eacf6",
+    "title": "New potential measles exposure locations identified in southern Iowa",
+    "source": "KCCI",
+    "summary": "New potential measles exposure locations identified in southern Iowa&nbsp;&nbsp;KCCIIowa health officials identify potential measles exposure in Bloomfield&nbsp;&nbsp;KTVONew measles exposure location identified in southeast Iowa&nbsp;&nbsp;WHO13.comState shares new potential measles exposure locati",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZlF5Zy1HU21xY2thc0QxQ1poZnZhWVZxYzB1RndXVnBpWFJ6dXc0QkJxTmRpRzFRdFhlOE4xQzdydURMMElMVmhBZ1M3YkJnZ1ZDeFYtQlhPMkRoRjVKN2Q0THY1N3FoUkJKQkF2eEFmZHU0ajVhSXVlVTVLcEhrdFJIS3R4YVRFOWd0QmpNN1VKXzdIck5YUjU5Q2VxTC1hMjNsZUp4emZiOVcxMnc?oc=5",
+    "image": "",
+    "published_at": "Thu, 24 Dec 2026 23:14:00 GMT",
+    "fetched_at": "2026-12-25T17:34:26.729008+00:00"
+  },
+  {
     "id": "3a52fd87dfb2",
     "title": "Fourth child diagnosed with measles in King County in one week",
     "source": "KOMO",
@@ -7,7 +47,257 @@
     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPMWU5aWpFekRzMFR5cVhwdTFab3dISi1NZFl1ckVCb21fUy1xVjA2aEJvcGtpdi1SZ3VvQzMtMmVkbHM5UmVIR3BlUlZINk9nNXRQUTNFV0M3bUhuemxPR0xyRUZPblRfLW8xYzlsRTJJYVFxRURQa0hFVW1BTEdIbEFRSTE1ekFKXzhpU1hmWnNMRE9SREJtWUEwVHpicksxdEs3WWhjV09WSjZSU09uVVgwRHZpNzVyV1ZWemhORW9BZ01oS3JaNFZhU2liWnozS0hGeExodk5VV1dkOTF6N2p0czFTLU9XRGZ6SjRsdHBROGZoLXk0dnJJbS1KQjNVdDBfOXBHVDlTbXQyc1BDcUlB?oc=5",
     "image": "",
     "published_at": "Fri, 25 Dec 2026 01:11:29 GMT",
-    "fetched_at": "2026-12-25T10:07:27.859642+00:00"
+    "fetched_at": "2026-12-25T17:34:26.729028+00:00"
+  },
+  {
+    "id": "54218b4b62de",
+    "title": "A different mpox strain is spreading across the US. Here’s what the CDC wants you to know",
+    "source": "Cleveland.com",
+    "summary": "A different mpox strain is spreading across the US. Here’s what the CDC wants you to know&nbsp;&nbsp;Cleveland.comIncreasing Domestic Transmission of Clade Ib Monkeypox Virus in the United States&nbsp;&nbsp;Centers for Disease Control and Prevention | CDC (.gov)CDC issues health alert for mpox as di",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRWlOUVJpMkFFRE9yenNtUUtBWU8za1dxZ2RtUnpMMG9QbmpXZk0yZmtUUVV3dG82TlRwdDNaVHhweDA1ZGpxWHZ6OElleWUtclFFSGVMQVhGeEJmRVpnQWhJLThEZUZMbzE5OGNvUXN0NnlaWmZsQ0RIRGl1NXJTMS05TkZXNkRxcVVUOTd6OGVvV1llOXpJRTJ4YU8wUHpMeXdSeWZzUDJ3Qk9tSXNGVmVPZlhCQzhmYzBGWmRtVDVRb3RrUl85aVgxZ9IB3wFBVV95cUxNLTZlTlhfNEZyMWJaSW40dUZLU2tnWElmSjNZR3ozekV5NkpTbUdTRmUwVnAzQkdySU9nbkQ5Ql9UZjZGaUR1MGRlUnpZa1hGc0d6TkFnRVIxSTVSLS1aZmhyZ0oyYnJtV2FnbnZLXzBCVHk5UWZjSGlYR3I0WGtWX3VUTGtvQnFKSjZfalJzeGNucWZ2N2xsbFpsdHZEWkMzaEIwY2x2WXcwSDNCZFZRVU1Fb3VNalZFcDhTVjZaZnNmWGlXMi1TVGhMUW0wcVRjSDdsQWNpMEVVblRGLU93?oc=5",
+    "image": "",
+    "published_at": "Fri, 25 Dec 2026 08:00:00 GMT",
+    "fetched_at": "2026-12-25T17:34:26.729051+00:00"
+  },
+  {
+    "id": "d4d7a7f24135",
+    "title": "Quadruple viral threat impacts holiday gatherings in Georgia and the US",
+    "source": "WSB-TV",
+    "summary": "Quadruple viral threat impacts holiday gatherings in Georgia and the US&nbsp;&nbsp;WSB-TV‘Tripledemic’ of Flu, Covid and R.S.V. Threatens Americans This Winter&nbsp;&nbsp;The New York TimesRising flu, COVID cases put a damper on holiday celebrations&nbsp;&nbsp;KOLDCases of flu, COVID and RSV are ris",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWDhuc2w1Njh1Y0lncHl3SjhQSGp4eUJoS3I1R1NuMG95TGNCcldXZlktQ2NobElOMDFtSGRtdmFWNFhqN0FYdy1Edi1BejBVOXVnai1sRDUyRXAxbG1RRVcwandsSVZMZ0RmcHltdnNFWE00WWtYX3VqS1ZSZDc4TWg4eWVKTFotWFpyWjUwVUdtSXFoUEszLXhNZjJDYU1xcERVQ0JqMVc0ajNDX0E2NFEwN2dYdzlyd0g5TmlIOXl1cXFOejk5NdIB3AFBVV95cUxPenR1MkxyWE5lMnRjTVhJM0hieHhmNWk4RzBUdnNGZ09KTFcwVlJTOXFndllLU1dnWUFqNHJ2VmVGR1RnSVQwY2IxMThrb29fd25tVlVyMV9meklYWVVHZ05HU2RHTmpHN09mam1kaHFkaEpIUW9PbWNXMFhweWZ6c09CR3VMSWlsdjBsRkdUXzlLWGhSRF9ndTZoR2xHY2UyUWktQVp0c1E2Q0VVaGF3TmNqdUxHVERScEtHWlgwRjNSSmlJRVVBVEItNUIybXR5ZVdHNVB0SDQtSGtQ?oc=5",
+    "image": "",
+    "published_at": "Wed, 23 Dec 2026 21:59:37 GMT",
+    "fetched_at": "2026-12-25T17:34:26.729070+00:00"
+  },
+  {
+    "id": "9a5034cbaa76",
+    "title": "WHO says Chinese authorities reported no epidemiological links between MERS cases",
+    "source": "Reuters",
+    "summary": "WHO says Chinese authorities reported no epidemiological links between MERS cases&nbsp;&nbsp;ReutersWhat to Know About the Mysterious New Coronavirus Cases in China&nbsp;&nbsp;The New York TimesStatement of the WHO Technical Advisory Group on Virus Evolution (TAG-VE) on MERS-Coronavirus&nbsp;&nbsp;W",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOHF0RXJ3ZDdtQTg3ZXVPMVFaczF5ZXJIMDNoMnR5cUg1Y1FiWC1vTExhS0xldzFWZHBlNm8tbWlEazRydHM0Tkw0aTI2aWdiMlBKeDd4Uy1yY0lYalVhZG1GSmhrLTI2Z1Nia2RVaVp1NFhsSEg1LXNYSTljRGRoVGh4U0xOS3lGMFItMXBmV2J5Q2JPeWpuSS1CaGpFSEk2bXZNQWtzZ25ld2ZqclNRWTdnX292dmFGX0dnN1BUU2NlaVVJV2xNTHB5YTNRaUxiWUFfdUh4cXZubHdIZ2pESA?oc=5",
+    "image": "",
+    "published_at": "Thu, 24 Dec 2026 13:01:11 GMT",
+    "fetched_at": "2026-12-25T17:34:26.729087+00:00"
+  },
+  {
+    "id": "1010f0a780be",
+    "title": "Health Officials Confirm Childhood Cancer Cluster in California Suburb",
+    "source": "Gizmodo",
+    "summary": "Health Officials Confirm Childhood Cancer Cluster in California Suburb&nbsp;&nbsp;GizmodoSantana: Listen to Ladera Moms&nbsp;&nbsp;Voice of OCRiverside County group seeks investigation after Ladera Ranch cancer cluster confirmed&nbsp;&nbsp;ABC7 Los AngelesRare bone cancer cluster confirmed in wealth",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQU0ZtQzMydVZGR3cxX1B5Rlo4S0NBaThaUjFsUzZQNHlXemhUM0ZtQkFXakdSZ1RQUGFQMEowY1NCS2w2bWFRV1VMVEpJeU5qRkZQSWwweDY4R0pLVkVobEkxR3ZDaEY5RGJuV2p5elh3SGh0RTIxb1UzQzgzbkxGbERuamJuejFlWHN4Zk5zOXlhaEdzOUNIa3BCMjlpN1BqdUdWNmNEYi15YmRYbC1EUFVHTEpwWVFVd0E?oc=5",
+    "image": "",
+    "published_at": "Thu, 24 Dec 2026 15:30:52 GMT",
+    "fetched_at": "2026-12-25T17:34:26.729100+00:00"
+  },
+  {
+    "id": "a6cdb025c969",
+    "title": "Child dies from RSV in Wisconsin",
+    "source": "5 EYEWITNESS NEWS",
+    "summary": "Child dies from RSV in Wisconsin&nbsp;&nbsp;5 EYEWITNESS NEWSWisconsin records first pediatric RSV-linked death of the respiratory virus season&nbsp;&nbsp;WLUKWisconsin reports first RSV child death this season: How to protect babies&nbsp;&nbsp;Racine County EyeMeasles spread eases slightly; child’s",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE52clVBM2Q4eGtWNXd2SnVUcEZCUVF1RnViNHE3b1kxQ0pDUnB5VW5BclVxZHZuYVZGZVViYW42Ujh1RUJGSjBjUkdzTHRHSVEtcFkzS0FLRVgxdlprZlU3OXMwdFNDVnJVNFRSUmpGdkRvUGNHUkxYNEhOTQ?oc=5",
+    "image": "",
+    "published_at": "Wed, 23 Dec 2026 21:48:59 GMT",
+    "fetched_at": "2026-12-25T17:34:26.729118+00:00"
+  },
+  {
+    "id": "eee03fe9b3f5",
+    "title": "UK Department of Health and Social Care: New guidance on the reporting of industry payments to the healthcare sector",
+    "source": "McDermott Will & Schulte",
+    "summary": "UK Department of Health and Social Care: New guidance on the reporting of industry payments to the healthcare sector&nbsp;&nbsp;McDermott Will & Schulte",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPakdzWkhqbnQ1a0NJV0REM0dVTk5VMExidUJJTkdDZFhUeXNUN3BCSkJwd25sVUdoWEVRLXloUGdseWFma293QWh3aDlYa0ZhZm1OWFhpaFZ6MDZsYkk3ZjFuc2dBdWR3OVU2dWJteEkyZHNVOEVubWlOVWNJZ3hyYThaN1ZYbVl4aGc0elVLVnNfNHhlMXJIVWpoTzRDR1U3NHk0b3I4SjRoYVVheDNpVzJneEZJODhpSHlFUl8zbGRLd0NtdDJMQkZqbXFXalAyNUx4MHNiQmEzQnl4X0lBdTk0LTlvYVFla3c?oc=5",
+    "image": "",
+    "published_at": "Wed, 23 Dec 2026 16:14:21 GMT",
+    "fetched_at": "2026-12-25T17:34:27.274240+00:00"
+  },
+  {
+    "id": "bea36171c1ee",
+    "title": "From startup to success: How Greenville-based ChartSpan became a healthcare industry leader",
+    "source": "upstate business journal",
+    "summary": "From startup to success: How Greenville-based ChartSpan became a healthcare industry leader&nbsp;&nbsp;upstate business journal",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdzdjX0kzbmJ2Y0V0aFpXODQtei1jMFpxcU5VQ1RScDRBLTBiYVdDYTFsY1ZvZ2Q2NW9uZW0ydGp5ajlqWlV4cUVaMkk1Rkw0TkNGeFNnbnFHWUw1ZTY2YkUzSmdzMUJTLWFoc2s3bHUzVjBKTFFPemdzS0wyOGdRYVVlNW5ObkUzbXlvTThPbzhZU0hKMVJHS2VKM1BkbmllenlwZU93QWx3WGlzWjB5dFN5SXZUWVZRSlduaFdoMWloZ1dqNjBFNFJtYS1lLVRSckViRmM0Zw?oc=5",
+    "image": "",
+    "published_at": "Mon, 21 Dec 2026 14:31:52 GMT",
+    "fetched_at": "2026-12-25T17:34:27.274264+00:00"
+  },
+  {
+    "id": "897699e5518f",
+    "title": "Editor's Corner—Fierce Healthcare's top 15 stories of 2026",
+    "source": "Fierce Healthcare",
+    "summary": "Editor's Corner—Fierce Healthcare's top 15 stories of 2026&nbsp;&nbsp;Fierce Healthcare",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdDhaY0hQOXMtbVRSeGFwQjhBNFBtb0xpV0hTRk1xcVp1aVY2b2dIMUFpYk5YNXRrNEduQ3VVVEM1WDBVTXZyMTJLRkwyM3AxZ2JKMk1VdGFPUjBxWVRXLXp4ck5KMi1TbVJ2LVAxR2RhaFdiUG1VQUtSVFJRRXd3dkJGV2JTOThXMGlqUUNOM1ZiUGNzMVhZVkU2RDRoSzg?oc=5",
+    "image": "",
+    "published_at": "Wed, 23 Dec 2026 16:00:00 GMT",
+    "fetched_at": "2026-12-25T17:34:27.274280+00:00"
+  },
+  {
+    "id": "7e36eca2ce2d",
+    "title": "Top 5 health system articles of 2026",
+    "source": "Managed Healthcare Executive",
+    "summary": "Top 5 health system articles of 2026&nbsp;&nbsp;Managed Healthcare Executive",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcFd1VVlsN0REcXNoRkVoN0pxSldLRHpTT0I5dEZuMHoxbTdzYktfYm9lZURzTzBtc0Y1SXV6TUJSQWZEMllpQWZ3SV9lNGVpa2JDdS1HVFFDU2ZjZDBFcFNLVkpyQjhPREJmbXZxRllPWDE4SlFLU01RNV9iRll2QUlnbGtSZlAx?oc=5",
+    "image": "",
+    "published_at": "Fri, 25 Dec 2026 13:07:37 GMT",
+    "fetched_at": "2026-12-25T17:34:27.274288+00:00"
+  },
+  {
+    "id": "1d464b22a726",
+    "title": "Preparing for a New Era of Healthcare Affordability Policies",
+    "source": "Forvis Mazars US",
+    "summary": "Preparing for a New Era of Healthcare Affordability Policies&nbsp;&nbsp;Forvis Mazars US",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObG0zR09pbUk2MlZGNGQ1RDNQUTFMS3BsRzQ1ckdPRFpaLURJYzRNTE1ZdF9BTTJ1c29oeENCSTdMWjdGWDZnWjZoWThUS2ltbXZMR3pNcDZWRzBVX3JnN0xicW5qdHB6X1UzanQ4VXFSRkdzVnJrMW9mdjR5cEd6X2QzWWNmUUhsWlVIYUI5SXpkLXFFWUEwVGhqX2dCbTkxUUF2cUMzYmFOQQ?oc=5",
+    "image": "",
+    "published_at": "Wed, 23 Dec 2026 14:23:54 GMT",
+    "fetched_at": "2026-12-25T17:34:27.274296+00:00"
+  },
+  {
+    "id": "3c57ec2d7b27",
+    "title": "How the healthcare industry takes pay raises from workers",
+    "source": "Arizona Daily Star",
+    "summary": "How the healthcare industry takes pay raises from workers&nbsp;&nbsp;Arizona Daily Star",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTXFEZ3kwZllwWU9CM01SSmkzN0VzeFE3RlVCdF9RVTRPUXJnUFFhSlRIdDJTWHlMcnVPbVpYaGxwekIxQ1U2alYwbm9IRU5CbXBjaVdGWDBieGN0WHZHaWl6X0xxTjJjWGNrWUV2UWt4WkcyZUJrZFBXSmpmZU1QQjk2eU1zNjRDSlcwNGNwQUppUG9sbF9TWTRfcFIwVWQ4aXhxMUFR?oc=5",
+    "image": "",
+    "published_at": "Sun, 20 Dec 2026 00:35:49 GMT",
+    "fetched_at": "2026-12-25T17:34:27.274303+00:00"
+  },
+  {
+    "id": "c2867c27644b",
+    "title": "10 predictions for the future of a changing industry",
+    "source": "Modern Healthcare",
+    "summary": "10 predictions for the future of a changing industry&nbsp;&nbsp;Modern Healthcare",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRFFJXzdFYWczaGE1OTE1X2p0cU5ld2NhVlhfcUFKYjFaZ3pPWkdLQ0tUNklxbXBGX3Izdm9PWFhDMEwwX3E0a2QwT1ZicWdpdlZWWGZPWWhvU21XZ2x6dnZncTZ6TVZQbWMtR2kzQTk2amhQWEYyWHc4b0lYdEtPSWMxT05xNm92SDlDWW10T1lab3dXbUd6OVl0aXlSOUFN?oc=5",
+    "image": "",
+    "published_at": "Wed, 25 Nov 2026 08:00:00 GMT",
+    "fetched_at": "2026-12-25T17:34:27.274310+00:00"
+  },
+  {
+    "id": "753fd4b7b9d0",
+    "title": "Stronger Together: Ascendiun Family of Companies CEOs Share Predictions for 2027",
+    "source": "Blue Shield of California | News Center",
+    "summary": "Stronger Together: Ascendiun Family of Companies CEOs Share Predictions for 2027&nbsp;&nbsp;Blue Shield of California | News Center",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRmFkUW54N1piTUd1d1l6NUhCZW1NZWwzb3NEemIxUHBfaEJzNmJjN2NlVm5aWHB2WnRVTjlZUktMU1BsSlJJTGFXVUZIMk1oVzhUYTBUM3I3MTZzSTF1R1JPQW9mNW9oV19NNlUzM3BpcGJNeWZmUEYxRW5UcXJlTEtrcGRGZzN4dHlvUnRxNkxiMG43cXo5bzR6cTdYc3RDQW1oTlBHcTdCelFoY1haYnRiVVRpUy1xRVFibQ?oc=5",
+    "image": "",
+    "published_at": "Mon, 21 Dec 2026 21:09:32 GMT",
+    "fetched_at": "2026-12-25T17:34:27.274319+00:00"
+  },
+  {
+    "id": "83d54492dcd2",
+    "title": "CHAI releases playbooks to help healthcare tackle AI-enabled cyberattacks",
+    "source": "Healthcare Dive",
+    "summary": "CHAI releases playbooks to help healthcare tackle AI-enabled cyberattacks&nbsp;&nbsp;Healthcare Dive",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVXJSclJraDFZXzJGTWdjb1FMZTR3UGdjV0wwVTBHWmtJaFgxZHVhRWVoeEtVenU0QTFPVXZ6Z1JacFZaRGV3SGxVOVVCZW5Ea3RUY2lkaXQtcFJnQml4SVZpN0YtWFNsZUZ4M3FLUGNORkI4ZU02SjJMVnc1NkI5Q0lwS3NEdExSTG1ndzRpd01fNFQ3UG43TmpDcEIteV85NTNUSXJaUEJkLUpGUHI3TVAxQzhVYXlL?oc=5",
+    "image": "",
+    "published_at": "Mon, 21 Dec 2026 16:09:45 GMT",
+    "fetched_at": "2026-12-25T17:34:27.274326+00:00"
+  },
+  {
+    "id": "f89ac5f52d5e",
+    "title": "Opinion: Chicago could make a good living making healthcare less expensive",
+    "source": "Crain's Chicago Business",
+    "summary": "Opinion: Chicago could make a good living making healthcare less expensive&nbsp;&nbsp;Crain's Chicago Business",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbjVPcGRrWkdBeWl5d1llNHE2RUpRUFp6bTdzQ2U0M1NyLTZqeUtaRkFza2dLSUVtdndWN2k5cXRkZnF0cUM2N3pYcHFVYVFtX214UFFxd2lkVDhpV3hodHZESHRfQ1J0dFo5ZTY2Vk8yNThVQ1QyWHJZQjVLRzJGbXh3TFQxbDZVNWhOZ0FXemV3Rm5mblhJMjdB?oc=5",
+    "image": "",
+    "published_at": "Wed, 23 Dec 2026 12:03:52 GMT",
+    "fetched_at": "2026-12-25T17:34:27.274334+00:00"
+  },
+  {
+    "id": "1678d8472547",
+    "title": "Pharma manufacturing growth in Broward likely to see a ‘very, very active’ year in 2027, observers say",
+    "source": "Sun Sentinel",
+    "summary": "Pharma manufacturing growth in Broward likely to see a ‘very, very active’ year in 2027, observers say&nbsp;&nbsp;Sun Sentinel",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPXzg5Rm5SUVZtMWRNeFFyMG5LdUVqWG1tdzJyQ2twUmpOUmQyU0RmZU9sTnJMSGNpRHRvYnJNT3Y2QmRGQlRCd2p5T2xRRGNuMnNVVEM1czcxeHVicnhFWlRGRTBFNm1IaW9rZERFMUVIUUZjbjJSMGF2aDRiRTBwbU5SMEx2Tnl2T2NQY2hieW9oSHR0R2F1TnRDMmZaaXlxdmVyeEJvMGswbllJLU5zX0xfck45SnVEd1Y2cFNPRjFpeTBra3o0RlVFRzJoSFdkVjk2MTdR?oc=5",
+    "image": "",
+    "published_at": "Fri, 25 Dec 2026 12:00:47 GMT",
+    "fetched_at": "2026-12-25T17:34:28.310353+00:00"
+  },
+  {
+    "id": "360cda6d28bd",
+    "title": "Nearly 20 A-Share Companies Invest in AI Drug Discovery: Who Will Earn the First Bucket of Gold?",
+    "source": "36Kr",
+    "summary": "Nearly 20 A-Share Companies Invest in AI Drug Discovery: Who Will Earn the First Bucket of Gold?&nbsp;&nbsp;36Kr",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81NEk4cHRuMllMdUZfTC1rUG1FMXJILUtLQV9oLXlscEJ1N2pRbkRzTTZ2eVZ2T05meGwyWWdya0pOV2lNa25CZ1dFX0I0Q2hWdWtr?oc=5",
+    "image": "",
+    "published_at": "Fri, 25 Dec 2026 08:53:45 GMT",
+    "fetched_at": "2026-12-25T17:34:28.310379+00:00"
+  },
+  {
+    "id": "8d037165e649",
+    "title": "Drug middlemen work through business orgs like the Ohio Chamber to fight change",
+    "source": "Ohio Capital Journal",
+    "summary": "Drug middlemen work through business orgs like the Ohio Chamber to fight change&nbsp;&nbsp;Ohio Capital Journal",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTktrdkZ1TnZhUjlXUVcwekdPcjczUmE0aHA4MTJjQ3BjaXNHd01XRUM1dEp4aUN2bXI1d1p4Q3ZISjIyck1tLWZlMW91TkFPNHJubTJaRzQyX0l6UE9uNlJ0TUZiNEhVM25hSW9XclNpRFdKazA4SWlmcjl4QnlrUUZOTi10VXlHSkRKT2p3a1JxMGJJc0N5MkROY3R3M09ycU5ocnVLMzRidTUxWG84Q2dnVEM3dEhFTmZnYUt6UQ?oc=5",
+    "image": "",
+    "published_at": "Tue, 22 Dec 2026 09:04:04 GMT",
+    "fetched_at": "2026-12-25T17:34:28.310389+00:00"
+  },
+  {
+    "id": "329927229478",
+    "title": "Business Watch: Chipotle gets in hot water over Teflon grills, and more",
+    "source": "Chemical & Engineering News",
+    "summary": "Business Watch: Chipotle gets in hot water over Teflon grills, and more&nbsp;&nbsp;Chemical & Engineering News",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZFJNUTdwYk1OaFhIT3BwT2hucE91X3JuMjNzeUpSaDJJcndteE1LYnFCbkhxV04zandoY0lwNlhFUG1wQ3BOUWRZbDJVQ1JWVlRQVDZ0eloxTEM1Zkk2eFVQVFh6VnJXbG45U1lkNDJtckFZWUpvN1g3VmptX1d5SWJJaTJna3ZiOXVEQktqRWNSaUlodFhTYW5rUlVyQS1tZ2xCbmd2LXEtNldNd0tpTkNn?oc=5",
+    "image": "",
+    "published_at": "Tue, 22 Dec 2026 19:02:52 GMT",
+    "fetched_at": "2026-12-25T17:34:28.310397+00:00"
+  },
+  {
+    "id": "8e04e411e062",
+    "title": "Roche Pins Hopes for Oncology Business on Breast-Cancer Pill",
+    "source": "WSJ",
+    "summary": "Roche Pins Hopes for Oncology Business on Breast-Cancer Pill&nbsp;&nbsp;WSJ",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMG9uandrWFhJT3h2N0Y3bzc0bmpNOWpjMDJXeGJHNHdYVWZTU0cwLUxjYmZVV2JyNnZfVW9lelNLYktxdm1fU1BTUFpyZnBEOGZtR0lWUTlwclI5V1YtQWJaUTdtODhPZmhRQzRpUWwzRHNscDYzeHdSbk1EZXVYdHJwZkhLRExva3M3TXJMRDNvWlRpSVRnTTN5QXFlRVVUQzdQZ1N3?oc=5",
+    "image": "",
+    "published_at": "Wed, 23 Dec 2026 12:53:00 GMT",
+    "fetched_at": "2026-12-25T17:34:28.310405+00:00"
+  },
+  {
+    "id": "e5523f8d0341",
+    "title": "France to get accelerated access to pancreatic cancer treatment Rasonque",
+    "source": "France 24",
+    "summary": "France to get accelerated access to pancreatic cancer treatment Rasonque&nbsp;&nbsp;France 24",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMkpVVEMwaGtuSmJTVGhVSmpnXzdBLVBYMXFFWUFOMks2UTc4VnRiZkM4MTFhWFo3SE02NkVtaTZNYW1FNEhKU0RsSUgtLXNDZ2p3dnJpa0RNZEtXNXQxNTYtT0x6Q2dSXzN6ZUs4c1NZRl91dDdHQS1FUzF1RnBRSUZkemhoNVNTRmtTYXNzRW1BdlVCS193anhMNG1EeUpEa2hQT19qZ0NEajNRdHc?oc=5",
+    "image": "",
+    "published_at": "Thu, 24 Dec 2026 18:59:47 GMT",
+    "fetched_at": "2026-12-25T17:34:28.310413+00:00"
+  },
+  {
+    "id": "8b33334f3889",
+    "title": "Biotech manufacturing grows 11.7% in the Triad, fueled by lower costs and talent",
+    "source": "The Business Journals",
+    "summary": "Biotech manufacturing grows 11.7% in the Triad, fueled by lower costs and talent&nbsp;&nbsp;The Business Journals",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRkI1WUJxdUZXOFhBSkZOZVQxcDBpMGVHaTcyYzZNV05JWHZlcXhBZGRtQjMteURCQkQ0VjdiXzA3ZzNVZ3pWTy1BcjFELWZGQUtHTVY4aXRTNk5CT3FZYWViOEhOTEJzQnJBT3M1SURVYk1LWXA3eV9tVUd2THNjZ3djZkd4TmVGaVNSUWNHbzBwb2ppZGlySDBpQ3RkOEE5SFdSb2Nn?oc=5",
+    "image": "",
+    "published_at": "Thu, 24 Dec 2026 16:30:00 GMT",
+    "fetched_at": "2026-12-25T17:34:28.310421+00:00"
+  },
+  {
+    "id": "8397b0c106d2",
+    "title": "German chemical industry faces tough 2027 as structural problems resurface, Ifo says",
+    "source": "Reuters",
+    "summary": "German chemical industry faces tough 2027 as structural problems resurface, Ifo says&nbsp;&nbsp;Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYlJGdm0yNWdaVzQ3RTZZeU9jcjkycGtlN0NMTEF3b1V4R1BzcUxiQVBSQkpiajZFeFFOQTB4QXo1NHdoSkxnM1N5bzlYMllEZkMza1FpRVNfWkpoeGpzbFlKYU1WYVRwcHFsdmtLblVkWE5obF9mWHRfM25wUXA2YVNRRDJtSThDUVJ2RzJGQlpsRXBQMWpScjRJeW9vUUpMZXNiZ19pa1dONzZfbmg0aXdJb1VQSzRwMTc3aC13R0VBTzA?oc=5",
+    "image": "",
+    "published_at": "Wed, 23 Dec 2026 06:34:49 GMT",
+    "fetched_at": "2026-12-25T17:34:28.310428+00:00"
+  },
+  {
+    "id": "c92c813541af",
+    "title": "What Next for Pharma in 2027?",
+    "source": "The Medicine Maker",
+    "summary": "What Next for Pharma in 2027?&nbsp;&nbsp;The Medicine Maker",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNd0dXWGxYNkxqSWc1RjM4WWlEWnVIa0l6ODh2YnVxcTNWX3p5YjZ3VVA0Q1g4dlRJTkhZN1I1NjU4WjBJbUEzYVZrRVkxRjZvQXhKd0dsalpjcUhoOHBaSkVjbEh1WGI5cnFJNlBEUGViSEpOSmxXbDVudl9McWRJcU16Zms1UUhhVDZPVnBvTFhLUQ?oc=5",
+    "image": "",
+    "published_at": "Wed, 23 Dec 2026 10:36:49 GMT",
+    "fetched_at": "2026-12-25T17:34:28.310435+00:00"
+  },
+  {
+    "id": "b875587ed536",
+    "title": "Missed Astellas Pharma (TSE:4503)'s Rally? Here's The Bet Holders Made",
+    "source": "Yahoo Finance",
+    "summary": "Missed Astellas Pharma (TSE:4503)'s Rally? Here's The Bet Holders Made&nbsp;&nbsp;Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTHVnWE9kVVoyWGRZVFNvU2VhLURoREVTZkRIY3pCOE0yeHBYbjF5RUM0WEw0TmNzamRBc25sNnJkYzFkLUFPNmtzN3FuVmk5bzlFRmE5YjZvcEdKckFLdXc0dHB2R1dYUl9zYUhmQnhrNGhWblgxcWdRQWdwb3NCQTl3ZHNpWGVDMlFNMU9mcHJETWJzY1VsVWgxNFE?oc=5",
+    "image": "",
+    "published_at": "Fri, 25 Dec 2026 02:09:00 GMT",
+    "fetched_at": "2026-12-25T17:34:28.310442+00:00"
   },
   {
     "id": "3b1d0dc0e984",
@@ -60,36 +350,6 @@
     "fetched_at": "2026-12-25T10:07:27.859787+00:00"
   },
   {
-    "id": "d4d7a7f24135",
-    "title": "Quadruple viral threat impacts holiday gatherings in Georgia and the US",
-    "source": "WSB-TV",
-    "summary": "Quadruple viral threat impacts holiday gatherings in Georgia and the US&nbsp;&nbsp;WSB-TV‘Tripledemic’ of Flu, Covid and R.S.V. Threatens Americans This Winter&nbsp;&nbsp;The New York TimesCases of flu, COVID and RSV are rising. What you need to know&nbsp;&nbsp;NPR'Tripledemic' | Flu, COVID-19 and R",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWDhuc2w1Njh1Y0lncHl3SjhQSGp4eUJoS3I1R1NuMG95TGNCcldXZlktQ2NobElOMDFtSGRtdmFWNFhqN0FYdy1Edi1BejBVOXVnai1sRDUyRXAxbG1RRVcwandsSVZMZ0RmcHltdnNFWE00WWtYX3VqS1ZSZDc4TWg4eWVKTFotWFpyWjUwVUdtSXFoUEszLXhNZjJDYU1xcERVQ0JqMVc0ajNDX0E2NFEwN2dYdzlyd0g5TmlIOXl1cXFOejk5NdIB3AFBVV95cUxPenR1MkxyWE5lMnRjTVhJM0hieHhmNWk4RzBUdnNGZ09KTFcwVlJTOXFndllLU1dnWUFqNHJ2VmVGR1RnSVQwY2IxMThrb29fd25tVlVyMV9meklYWVVHZ05HU2RHTmpHN09mam1kaHFkaEpIUW9PbWNXMFhweWZ6c09CR3VMSWlsdjBsRkdUXzlLWGhSRF9ndTZoR2xHY2UyUWktQVp0c1E2Q0VVaGF3TmNqdUxHVERScEtHWlgwRjNSSmlJRVVBVEItNUIybXR5ZVdHNVB0SDQtSGtQ?oc=5",
-    "image": "",
-    "published_at": "Wed, 23 Dec 2026 21:59:37 GMT",
-    "fetched_at": "2026-12-25T10:07:27.859816+00:00"
-  },
-  {
-    "id": "9a5034cbaa76",
-    "title": "WHO says Chinese authorities reported no epidemiological links between MERS cases",
-    "source": "Reuters",
-    "summary": "WHO says Chinese authorities reported no epidemiological links between MERS cases&nbsp;&nbsp;ReutersWhat to Know About the Mysterious New Coronavirus Cases in China&nbsp;&nbsp;The New York TimesStatement of the WHO Technical Advisory Group on Virus Evolution (TAG-VE) on MERS-Coronavirus&nbsp;&nbsp;W",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOHF0RXJ3ZDdtQTg3ZXVPMVFaczF5ZXJIMDNoMnR5cUg1Y1FiWC1vTExhS0xldzFWZHBlNm8tbWlEazRydHM0Tkw0aTI2aWdiMlBKeDd4Uy1yY0lYalVhZG1GSmhrLTI2Z1Nia2RVaVp1NFhsSEg1LXNYSTljRGRoVGh4U0xOS3lGMFItMXBmV2J5Q2JPeWpuSS1CaGpFSEk2bXZNQWtzZ25ld2ZqclNRWTdnX292dmFGX0dnN1BUU2NlaVVJV2xNTHB5YTNRaUxiWUFfdUh4cXZubHdIZ2pESA?oc=5",
-    "image": "",
-    "published_at": "Thu, 24 Dec 2026 13:01:11 GMT",
-    "fetched_at": "2026-12-25T10:07:27.859841+00:00"
-  },
-  {
-    "id": "1010f0a780be",
-    "title": "Health Officials Confirm Childhood Cancer Cluster in California Suburb",
-    "source": "Gizmodo",
-    "summary": "Health Officials Confirm Childhood Cancer Cluster in California Suburb&nbsp;&nbsp;GizmodoRare bone cancer cluster confirmed in wealthy town, leaving state officials baffled&nbsp;&nbsp;Fox NewsSantana: Listen to Ladera Moms&nbsp;&nbsp;Voice of OCRiverside County group seeks investigation after Ladera",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQU0ZtQzMydVZGR3cxX1B5Rlo4S0NBaThaUjFsUzZQNHlXemhUM0ZtQkFXakdSZ1RQUGFQMEowY1NCS2w2bWFRV1VMVEpJeU5qRkZQSWwweDY4R0pLVkVobEkxR3ZDaEY5RGJuV2p5elh3SGh0RTIxb1UzQzgzbkxGbERuamJuejFlWHN4Zk5zOXlhaEdzOUNIa3BCMjlpN1BqdUdWNmNEYi15YmRYbC1EUFVHTEpwWVFVd0E?oc=5",
-    "image": "",
-    "published_at": "Thu, 24 Dec 2026 15:30:52 GMT",
-    "fetched_at": "2026-12-25T10:07:27.859863+00:00"
-  },
-  {
     "id": "74c7cc3f7535",
     "title": "Highly contagious virus detected in NJ wastewater",
     "source": "Yahoo",
@@ -98,56 +358,6 @@
     "image": "",
     "published_at": "Thu, 24 Dec 2026 15:40:58 GMT",
     "fetched_at": "2026-12-25T10:07:27.859874+00:00"
-  },
-  {
-    "id": "eee03fe9b3f5",
-    "title": "UK Department of Health and Social Care: New guidance on the reporting of industry payments to the healthcare sector",
-    "source": "McDermott Will & Schulte",
-    "summary": "UK Department of Health and Social Care: New guidance on the reporting of industry payments to the healthcare sector&nbsp;&nbsp;McDermott Will & Schulte",
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPakdzWkhqbnQ1a0NJV0REM0dVTk5VMExidUJJTkdDZFhUeXNUN3BCSkJwd25sVUdoWEVRLXloUGdseWFma293QWh3aDlYa0ZhZm1OWFhpaFZ6MDZsYkk3ZjFuc2dBdWR3OVU2dWJteEkyZHNVOEVubWlOVWNJZ3hyYThaN1ZYbVl4aGc0elVLVnNfNHhlMXJIVWpoTzRDR1U3NHk0b3I4SjRoYVVheDNpVzJneEZJODhpSHlFUl8zbGRLd0NtdDJMQkZqbXFXalAyNUx4MHNiQmEzQnl4X0lBdTk0LTlvYVFla3c?oc=5",
-    "image": "",
-    "published_at": "Wed, 23 Dec 2026 16:14:21 GMT",
-    "fetched_at": "2026-12-25T10:07:28.276806+00:00"
-  },
-  {
-    "id": "c2867c27644b",
-    "title": "10 predictions for the future of a changing industry",
-    "source": "Modern Healthcare",
-    "summary": "10 predictions for the future of a changing industry&nbsp;&nbsp;Modern Healthcare",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRFFJXzdFYWczaGE1OTE1X2p0cU5ld2NhVlhfcUFKYjFaZ3pPWkdLQ0tUNklxbXBGX3Izdm9PWFhDMEwwX3E0a2QwT1ZicWdpdlZWWGZPWWhvU21XZ2x6dnZncTZ6TVZQbWMtR2kzQTk2amhQWEYyWHc4b0lYdEtPSWMxT05xNm92SDlDWW10T1lab3dXbUd6OVl0aXlSOUFN?oc=5",
-    "image": "",
-    "published_at": "Wed, 25 Nov 2026 08:00:00 GMT",
-    "fetched_at": "2026-12-25T10:07:28.276831+00:00"
-  },
-  {
-    "id": "bea36171c1ee",
-    "title": "From startup to success: How Greenville-based ChartSpan became a healthcare industry leader",
-    "source": "upstate business journal",
-    "summary": "From startup to success: How Greenville-based ChartSpan became a healthcare industry leader&nbsp;&nbsp;upstate business journal",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdzdjX0kzbmJ2Y0V0aFpXODQtei1jMFpxcU5VQ1RScDRBLTBiYVdDYTFsY1ZvZ2Q2NW9uZW0ydGp5ajlqWlV4cUVaMkk1Rkw0TkNGeFNnbnFHWUw1ZTY2YkUzSmdzMUJTLWFoc2s3bHUzVjBKTFFPemdzS0wyOGdRYVVlNW5ObkUzbXlvTThPbzhZU0hKMVJHS2VKM1BkbmllenlwZU93QWx3WGlzWjB5dFN5SXZUWVZRSlduaFdoMWloZ1dqNjBFNFJtYS1lLVRSckViRmM0Zw?oc=5",
-    "image": "",
-    "published_at": "Mon, 21 Dec 2026 14:31:52 GMT",
-    "fetched_at": "2026-12-25T10:07:28.276844+00:00"
-  },
-  {
-    "id": "897699e5518f",
-    "title": "Editor's Corner—Fierce Healthcare's top 15 stories of 2026",
-    "source": "Fierce Healthcare",
-    "summary": "Editor's Corner—Fierce Healthcare's top 15 stories of 2026&nbsp;&nbsp;Fierce Healthcare",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdDhaY0hQOXMtbVRSeGFwQjhBNFBtb0xpV0hTRk1xcVp1aVY2b2dIMUFpYk5YNXRrNEduQ3VVVEM1WDBVTXZyMTJLRkwyM3AxZ2JKMk1VdGFPUjBxWVRXLXp4ck5KMi1TbVJ2LVAxR2RhaFdiUG1VQUtSVFJRRXd3dkJGV2JTOThXMGlqUUNOM1ZiUGNzMVhZVkU2RDRoSzg?oc=5",
-    "image": "",
-    "published_at": "Wed, 23 Dec 2026 16:00:00 GMT",
-    "fetched_at": "2026-12-25T10:07:28.276861+00:00"
-  },
-  {
-    "id": "3c57ec2d7b27",
-    "title": "How the healthcare industry takes pay raises from workers",
-    "source": "Arizona Daily Star",
-    "summary": "How the healthcare industry takes pay raises from workers&nbsp;&nbsp;Arizona Daily Star",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTXFEZ3kwZllwWU9CM01SSmkzN0VzeFE3RlVCdF9RVTRPUXJnUFFhSlRIdDJTWHlMcnVPbVpYaGxwekIxQ1U2alYwbm9IRU5CbXBjaVdGWDBieGN0WHZHaWl6X0xxTjJjWGNrWUV2UWt4WkcyZUJrZFBXSmpmZU1QQjk2eU1zNjRDSlcwNGNwQUppUG9sbF9TWTRfcFIwVWQ4aXhxMUFR?oc=5",
-    "image": "",
-    "published_at": "Sun, 20 Dec 2026 00:35:49 GMT",
-    "fetched_at": "2026-12-25T10:07:28.276871+00:00"
   },
   {
     "id": "d76824d90229",
@@ -160,36 +370,6 @@
     "fetched_at": "2026-12-25T10:07:28.276881+00:00"
   },
   {
-    "id": "753fd4b7b9d0",
-    "title": "Stronger Together: Ascendiun Family of Companies CEOs Share Predictions for 2027",
-    "source": "Blue Shield of California | News Center",
-    "summary": "Stronger Together: Ascendiun Family of Companies CEOs Share Predictions for 2027&nbsp;&nbsp;Blue Shield of California | News Center",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRmFkUW54N1piTUd1d1l6NUhCZW1NZWwzb3NEemIxUHBfaEJzNmJjN2NlVm5aWHB2WnRVTjlZUktMU1BsSlJJTGFXVUZIMk1oVzhUYTBUM3I3MTZzSTF1R1JPQW9mNW9oV19NNlUzM3BpcGJNeWZmUEYxRW5UcXJlTEtrcGRGZzN4dHlvUnRxNkxiMG43cXo5bzR6cTdYc3RDQW1oTlBHcTdCelFoY1haYnRiVVRpUy1xRVFibQ?oc=5",
-    "image": "",
-    "published_at": "Mon, 21 Dec 2026 21:09:32 GMT",
-    "fetched_at": "2026-12-25T10:07:28.276893+00:00"
-  },
-  {
-    "id": "83d54492dcd2",
-    "title": "CHAI releases playbooks to help healthcare tackle AI-enabled cyberattacks",
-    "source": "Healthcare Dive",
-    "summary": "CHAI releases playbooks to help healthcare tackle AI-enabled cyberattacks&nbsp;&nbsp;Healthcare Dive",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVXJSclJraDFZXzJGTWdjb1FMZTR3UGdjV0wwVTBHWmtJaFgxZHVhRWVoeEtVenU0QTFPVXZ6Z1JacFZaRGV3SGxVOVVCZW5Ea3RUY2lkaXQtcFJnQml4SVZpN0YtWFNsZUZ4M3FLUGNORkI4ZU02SjJMVnc1NkI5Q0lwS3NEdExSTG1ndzRpd01fNFQ3UG43TmpDcEIteV85NTNUSXJaUEJkLUpGUHI3TVAxQzhVYXlL?oc=5",
-    "image": "",
-    "published_at": "Mon, 21 Dec 2026 16:09:45 GMT",
-    "fetched_at": "2026-12-25T10:07:28.276903+00:00"
-  },
-  {
-    "id": "f89ac5f52d5e",
-    "title": "Opinion: Chicago could make a good living making healthcare less expensive",
-    "source": "Crain's Chicago Business",
-    "summary": "Opinion: Chicago could make a good living making healthcare less expensive&nbsp;&nbsp;Crain's Chicago Business",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbjVPcGRrWkdBeWl5d1llNHE2RUpRUFp6bTdzQ2U0M1NyLTZqeUtaRkFza2dLSUVtdndWN2k5cXRkZnF0cUM2N3pYcHFVYVFtX214UFFxd2lkVDhpV3hodHZESHRfQ1J0dFo5ZTY2Vk8yNThVQ1QyWHJZQjVLRzJGbXh3TFQxbDZVNWhOZ0FXemV3Rm5mblhJMjdB?oc=5",
-    "image": "",
-    "published_at": "Wed, 23 Dec 2026 12:03:52 GMT",
-    "fetched_at": "2026-12-25T10:07:28.276913+00:00"
-  },
-  {
     "id": "1458f2f76803",
     "title": "Workplace Safety Comes To The Forefront For Expanding Healthcare Industry",
     "source": "Legal 500",
@@ -198,96 +378,6 @@
     "image": "",
     "published_at": "Wed, 16 Dec 2026 05:50:29 GMT",
     "fetched_at": "2026-12-25T10:07:28.276923+00:00"
-  },
-  {
-    "id": "360cda6d28bd",
-    "title": "Nearly 20 A-Share Companies Invest in AI Drug Discovery: Who Will Earn the First Bucket of Gold?",
-    "source": "36Kr",
-    "summary": "Nearly 20 A-Share Companies Invest in AI Drug Discovery: Who Will Earn the First Bucket of Gold?&nbsp;&nbsp;36Kr",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81NEk4cHRuMllMdUZfTC1rUG1FMXJILUtLQV9oLXlscEJ1N2pRbkRzTTZ2eVZ2T05meGwyWWdya0pOV2lNa25CZ1dFX0I0Q2hWdWtr?oc=5",
-    "image": "",
-    "published_at": "Fri, 25 Dec 2026 08:53:45 GMT",
-    "fetched_at": "2026-12-25T10:07:29.224672+00:00"
-  },
-  {
-    "id": "e5523f8d0341",
-    "title": "France to get accelerated access to pancreatic cancer treatment Rasonque",
-    "source": "France 24",
-    "summary": "France to get accelerated access to pancreatic cancer treatment Rasonque&nbsp;&nbsp;France 24",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMkpVVEMwaGtuSmJTVGhVSmpnXzdBLVBYMXFFWUFOMks2UTc4VnRiZkM4MTFhWFo3SE02NkVtaTZNYW1FNEhKU0RsSUgtLXNDZ2p3dnJpa0RNZEtXNXQxNTYtT0x6Q2dSXzN6ZUs4c1NZRl91dDdHQS1FUzF1RnBRSUZkemhoNVNTRmtTYXNzRW1BdlVCS193anhMNG1EeUpEa2hQT19qZ0NEajNRdHc?oc=5",
-    "image": "",
-    "published_at": "Thu, 24 Dec 2026 18:59:47 GMT",
-    "fetched_at": "2026-12-25T10:07:29.224697+00:00"
-  },
-  {
-    "id": "8b33334f3889",
-    "title": "Biotech manufacturing grows 11.7% in the Triad, fueled by lower costs and talent",
-    "source": "The Business Journals",
-    "summary": "Biotech manufacturing grows 11.7% in the Triad, fueled by lower costs and talent&nbsp;&nbsp;The Business Journals",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRkI1WUJxdUZXOFhBSkZOZVQxcDBpMGVHaTcyYzZNV05JWHZlcXhBZGRtQjMteURCQkQ0VjdiXzA3ZzNVZ3pWTy1BcjFELWZGQUtHTVY4aXRTNk5CT3FZYWViOEhOTEJzQnJBT3M1SURVYk1LWXA3eV9tVUd2THNjZ3djZkd4TmVGaVNSUWNHbzBwb2ppZGlySDBpQ3RkOEE5SFdSb2Nn?oc=5",
-    "image": "",
-    "published_at": "Thu, 24 Dec 2026 16:30:00 GMT",
-    "fetched_at": "2026-12-25T10:07:29.224710+00:00"
-  },
-  {
-    "id": "8d037165e649",
-    "title": "Drug middlemen work through business orgs like the Ohio Chamber to fight change",
-    "source": "Ohio Capital Journal",
-    "summary": "Drug middlemen work through business orgs like the Ohio Chamber to fight change&nbsp;&nbsp;Ohio Capital Journal",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTktrdkZ1TnZhUjlXUVcwekdPcjczUmE0aHA4MTJjQ3BjaXNHd01XRUM1dEp4aUN2bXI1d1p4Q3ZISjIyck1tLWZlMW91TkFPNHJubTJaRzQyX0l6UE9uNlJ0TUZiNEhVM25hSW9XclNpRFdKazA4SWlmcjl4QnlrUUZOTi10VXlHSkRKT2p3a1JxMGJJc0N5MkROY3R3M09ycU5ocnVLMzRidTUxWG84Q2dnVEM3dEhFTmZnYUt6UQ?oc=5",
-    "image": "",
-    "published_at": "Tue, 22 Dec 2026 09:04:04 GMT",
-    "fetched_at": "2026-12-25T10:07:29.224721+00:00"
-  },
-  {
-    "id": "329927229478",
-    "title": "Business Watch: Chipotle gets in hot water over Teflon grills, and more",
-    "source": "Chemical & Engineering News",
-    "summary": "Business Watch: Chipotle gets in hot water over Teflon grills, and more&nbsp;&nbsp;Chemical & Engineering News",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZFJNUTdwYk1OaFhIT3BwT2hucE91X3JuMjNzeUpSaDJJcndteE1LYnFCbkhxV04zandoY0lwNlhFUG1wQ3BOUWRZbDJVQ1JWVlRQVDZ0eloxTEM1Zkk2eFVQVFh6VnJXbG45U1lkNDJtckFZWUpvN1g3VmptX1d5SWJJaTJna3ZiOXVEQktqRWNSaUlodFhTYW5rUlVyQS1tZ2xCbmd2LXEtNldNd0tpTkNn?oc=5",
-    "image": "",
-    "published_at": "Tue, 22 Dec 2026 19:02:52 GMT",
-    "fetched_at": "2026-12-25T10:07:29.224733+00:00"
-  },
-  {
-    "id": "8e04e411e062",
-    "title": "Roche Pins Hopes for Oncology Business on Breast-Cancer Pill",
-    "source": "WSJ",
-    "summary": "Roche Pins Hopes for Oncology Business on Breast-Cancer Pill&nbsp;&nbsp;WSJ",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMG9uandrWFhJT3h2N0Y3bzc0bmpNOWpjMDJXeGJHNHdYVWZTU0cwLUxjYmZVV2JyNnZfVW9lelNLYktxdm1fU1BTUFpyZnBEOGZtR0lWUTlwclI5V1YtQWJaUTdtODhPZmhRQzRpUWwzRHNscDYzeHdSbk1EZXVYdHJwZkhLRExva3M3TXJMRDNvWlRpSVRnTTN5QXFlRVVUQzdQZ1N3?oc=5",
-    "image": "",
-    "published_at": "Wed, 23 Dec 2026 12:53:00 GMT",
-    "fetched_at": "2026-12-25T10:07:29.224742+00:00"
-  },
-  {
-    "id": "b875587ed536",
-    "title": "Missed Astellas Pharma (TSE:4503)'s Rally? Here's The Bet Holders Made",
-    "source": "Yahoo Finance",
-    "summary": "Missed Astellas Pharma (TSE:4503)'s Rally? Here's The Bet Holders Made&nbsp;&nbsp;Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTHVnWE9kVVoyWGRZVFNvU2VhLURoREVTZkRIY3pCOE0yeHBYbjF5RUM0WEw0TmNzamRBc25sNnJkYzFkLUFPNmtzN3FuVmk5bzlFRmE5YjZvcEdKckFLdXc0dHB2R1dYUl9zYUhmQnhrNGhWblgxcWdRQWdwb3NCQTl3ZHNpWGVDMlFNMU9mcHJETWJzY1VsVWgxNFE?oc=5",
-    "image": "",
-    "published_at": "Fri, 25 Dec 2026 02:09:00 GMT",
-    "fetched_at": "2026-12-25T10:07:29.224752+00:00"
-  },
-  {
-    "id": "8397b0c106d2",
-    "title": "German chemical industry faces tough 2027 as structural problems resurface, Ifo says",
-    "source": "Reuters",
-    "summary": "German chemical industry faces tough 2027 as structural problems resurface, Ifo says&nbsp;&nbsp;Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYlJGdm0yNWdaVzQ3RTZZeU9jcjkycGtlN0NMTEF3b1V4R1BzcUxiQVBSQkpiajZFeFFOQTB4QXo1NHdoSkxnM1N5bzlYMllEZkMza1FpRVNfWkpoeGpzbFlKYU1WYVRwcHFsdmtLblVkWE5obF9mWHRfM25wUXA2YVNRRDJtSThDUVJ2RzJGQlpsRXBQMWpScjRJeW9vUUpMZXNiZ19pa1dONzZfbmg0aXdJb1VQSzRwMTc3aC13R0VBTzA?oc=5",
-    "image": "",
-    "published_at": "Wed, 23 Dec 2026 06:34:49 GMT",
-    "fetched_at": "2026-12-25T10:07:29.224763+00:00"
-  },
-  {
-    "id": "c92c813541af",
-    "title": "What Next for Pharma in 2027?",
-    "source": "The Medicine Maker",
-    "summary": "What Next for Pharma in 2027?&nbsp;&nbsp;The Medicine Maker",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNd0dXWGxYNkxqSWc1RjM4WWlEWnVIa0l6ODh2YnVxcTNWX3p5YjZ3VVA0Q1g4dlRJTkhZN1I1NjU4WjBJbUEzYVZrRVkxRjZvQXhKd0dsalpjcUhoOHBaSkVjbEh1WGI5cnFJNlBEUGViSEpOSmxXbDVudl9McWRJcU16Zms1UUhhVDZPVnBvTFhLUQ?oc=5",
-    "image": "",
-    "published_at": "Wed, 23 Dec 2026 10:36:49 GMT",
-    "fetched_at": "2026-12-25T10:07:29.224772+00:00"
   },
   {
     "id": "dbd3440e5aef",
@@ -320,16 +410,6 @@
     "fetched_at": "2026-12-25T02:19:30.401595+00:00"
   },
   {
-    "id": "a6cdb025c969",
-    "title": "Child dies from RSV in Wisconsin",
-    "source": "5 EYEWITNESS NEWS",
-    "summary": "Child dies from RSV in Wisconsin&nbsp;&nbsp;5 EYEWITNESS NEWSWisconsin reports first pediatric RSV death of 2026-27 season&nbsp;&nbsp;Milwaukee Journal SentinelWisconsin reports first child death linked to RSV this respiratory virus season&nbsp;&nbsp;news8000.comWisconsin records first pediatric RSV",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE52clVBM2Q4eGtWNXd2SnVUcEZCUVF1RnViNHE3b1kxQ0pDUnB5VW5BclVxZHZuYVZGZVViYW42Ujh1RUJGSjBjUkdzTHRHSVEtcFkzS0FLRVgxdlprZlU3OXMwdFNDVnJVNFRSUmpGdkRvUGNHUkxYNEhOTQ?oc=5",
-    "image": "",
-    "published_at": "Thu, 24 Dec 2026 19:57:21 GMT",
-    "fetched_at": "2026-12-25T02:19:30.401662+00:00"
-  },
-  {
     "id": "8c70b0df6aa0",
     "title": "California-Developed Galleri blood test approved for adults 50 and older",
     "source": "KCRA",
@@ -338,16 +418,6 @@
     "image": "",
     "published_at": "Wed, 23 Dec 2026 05:22:00 GMT",
     "fetched_at": "2026-12-25T02:19:30.401684+00:00"
-  },
-  {
-    "id": "1d464b22a726",
-    "title": "Preparing for a New Era of Healthcare Affordability Policies",
-    "source": "Forvis Mazars US",
-    "summary": "Preparing for a New Era of Healthcare Affordability Policies&nbsp;&nbsp;Forvis Mazars US",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObG0zR09pbUk2MlZGNGQ1RDNQUTFMS3BsRzQ1ckdPRFpaLURJYzRNTE1ZdF9BTTJ1c29oeENCSTdMWjdGWDZnWjZoWThUS2ltbXZMR3pNcDZWRzBVX3JnN0xicW5qdHB6X1UzanQ4VXFSRkdzVnJrMW9mdjR5cEd6X2QzWWNmUUhsWlVIYUI5SXpkLXFFWUEwVGhqX2dCbTkxUUF2cUMzYmFOQQ?oc=5",
-    "image": "",
-    "published_at": "Wed, 23 Dec 2026 14:23:54 GMT",
-    "fetched_at": "2026-12-25T02:19:30.804681+00:00"
   },
   {
     "id": "8bb70c51904e",
@@ -390,16 +460,6 @@
     "fetched_at": "2026-12-24T21:54:38.237283+00:00"
   },
   {
-    "id": "10e42c32d777",
-    "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
-    "source": "The Guardian",
-    "summary": "Fear among doctors after AI found to abandon medical advice as patients push back&nbsp;&nbsp;The GuardianA.I. Models Gave Sound Health Advice, Until They Faced Pushback&nbsp;&nbsp;The New York TimesAI chatbots can give safe medical advice — until they get pushback&nbsp;&nbsp;STATAI chatbots abandon ",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc252Qk1XMklWYlFYTGVPODR0ODFuRjhhaFZTV0VoazRNcWN4TTZqSEFZVkRiR1JDcGQ5NFkwY3VUM2lTbk9RbjFaS2tuakNvTzdUQnJCU1pCZDdfQnZjemxmT2pZNkJES25lUXJBZHdKQmQ4b2Vnb1l2NkJHR1ZOMFlIdjA3bFROT2phaXRrZnVQZVVZ?oc=5",
-    "image": "",
-    "published_at": "Thu, 24 Dec 2026 19:00:00 GMT",
-    "fetched_at": "2026-12-24T21:54:38.237320+00:00"
-  },
-  {
     "id": "78946018c66e",
     "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
     "source": "Science Daily",
@@ -438,65 +498,5 @@
     "image": "",
     "published_at": "Thu, 17 Dec 2026 08:00:00 GMT",
     "fetched_at": "2026-12-24T21:54:38.720412+00:00"
-  },
-  {
-    "id": "3c0baf04c665",
-    "title": "Laxxon Medical: Company Profile",
-    "source": "The Pharma Letter",
-    "summary": "Laxxon Medical: Company Profile&nbsp;&nbsp;The Pharma Letter",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hSGszSFdzMkhpUDN2dmVxSzE5aFhmT2VjR084M0IzQzlNamdQMGxsYmZuNEd0RXZwMUN0ekVmM2VqeGw2Z3h0YTVrQUhmdDE1VG13bW9OT1pDeUUxNElrVF85Yzc4ajBBS2k2SQ?oc=5",
-    "image": "",
-    "published_at": "Thu, 24 Dec 2026 06:31:25 GMT",
-    "fetched_at": "2026-12-24T21:54:39.810477+00:00"
-  },
-  {
-    "id": "e4920a481843",
-    "title": "Pharma leaders share insights on latest industry trends",
-    "source": "Chemical & Engineering News",
-    "summary": "Pharma leaders share insights on latest industry trends&nbsp;&nbsp;Chemical & Engineering News",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZHMxVVpadjRYaGFfVFhhRHR6MWctTXF5aEhsR2dPX1F5d1JrNjc2WlctRXJLSG1sQWIya3NFWU1kSnNadGlyUTdReWtZU2RvamVqMExPLVJocGx0c2VERUJHVUxIZ2wyZkpUcW81WjM2NWdSRzZQRlNySUxYbHYwTDFnQmN5eUhq?oc=5",
-    "image": "",
-    "published_at": "Tue, 22 Dec 2026 15:09:20 GMT",
-    "fetched_at": "2026-12-24T21:54:39.810515+00:00"
-  },
-  {
-    "id": "47f4ce6f3573",
-    "title": "West Pharmaceutical: Margins Can Make Up For A Revenue Miss (WST)",
-    "source": "Seeking Alpha",
-    "summary": "West Pharmaceutical: Margins Can Make Up For A Revenue Miss (WST)&nbsp;&nbsp;Seeking Alpha",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNEl3TzlxaXBxYTZEWHFlcEppUUZiS1JDZmhmbzQzQ0I2RHpPejFhOHFSWE93LVV4QW5iLVpIMnNxMTF5MzRKcHl4OUgtMkVYTVhUeG9VclFxdUdrLXhTaTZob3BpdnhaOE13M1QzNkZjRjZBb0ZCa3QxQTI0SEpWeERQN3hHMm1POHByd3kyRTJkTXRQNlJlMnlUVGYtQ2FF?oc=5",
-    "image": "",
-    "published_at": "Thu, 24 Dec 2026 09:11:03 GMT",
-    "fetched_at": "2026-12-24T21:54:39.810560+00:00"
-  },
-  {
-    "id": "1422c9352bf9",
-    "title": "Traveling Within the U. S.? Your Baby May Need an Early Measles Shot",
-    "source": "WSJ",
-    "summary": "Traveling Within the U. S.? Your Baby May Need an Early Measles Shot&nbsp;&nbsp;WSJThe Return of Measles Is Changing What It Means to Be a Parent in America&nbsp;&nbsp;Time MagazineAmid measles surge, most Americans unaware how deadly it can be&nbsp;&nbsp;CIDRAPSome adults may need more measles prot",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNR25qaVNZVFo3NkxBZVVydThEUGpVMUhOdzJSTnBqZUFOb2lsMVVudVpydGpBWDRPd1ltVm9nRkt6V2ZzNElGY2NHNGJibERsWUhsdzV1VVllVDZvOG5zRXN4eGEyMG5rX2Y2M19HMGVkNmxoSzh6ckJiWF8tZXhPMjh3NE5KMkZmSXhPV3ZZX2ZQMlk5ZmhDV2ZWLXNfd1NWbFhQbjNKVDF3aU13WXJNSGJR?oc=5",
-    "image": "",
-    "published_at": "Tue, 22 Dec 2026 20:32:00 GMT",
-    "fetched_at": "2026-12-24T16:17:14.289716+00:00"
-  },
-  {
-    "id": "f120390407c1",
-    "title": "Wisconsin child dies from RSV",
-    "source": "Channel 3000",
-    "summary": "Wisconsin child dies from RSV&nbsp;&nbsp;Channel 3000Wisconsin reports first pediatric RSV death of 2026-27 season&nbsp;&nbsp;Milwaukee Journal SentinelChild dies from RSV in Wisconsin&nbsp;&nbsp;5 EYEWITNESS NEWSWisconsin records first pediatric RSV-linked death of the respiratory virus season&nbsp",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdkRrYkpGLTBIX0Z3SW0yZE1JUV9pNUdQLTVUQkdmNWVvR1J1a19QZXRwOEhLdzFuSWhNbm1qNFp5YlZSYjlESkJCUzBhUno0ZlR5am9YWllQWk5teHZjMkprR0JKVHg3cGhfeFkwLXBWVC1NVXpzRmlxZHhMSjN4Rk5xeTA1ems2aXI0cHAyd19kbzJtcWQzN1lwY3IxRlFVLVcxTFdGX21OWFZyVlR0YVBR?oc=5",
-    "image": "",
-    "published_at": "Wed, 23 Dec 2026 19:04:00 GMT",
-    "fetched_at": "2026-12-24T16:17:14.289775+00:00"
-  },
-  {
-    "id": "73309e88fbd9",
-    "title": "Mysterious MERS cases in China are no cause for alarm, scientists say",
-    "source": "Science | AAAS",
-    "summary": "Mysterious MERS cases in China are no cause for alarm, scientists say&nbsp;&nbsp;Science | AAASWhat to Know About the Mysterious New MERS Cases in China&nbsp;&nbsp;The New York TimesStatement of the WHO Technical Advisory Group on Virus Evolution (TAG-VE) on MERS-Coronavirus&nbsp;&nbsp;World Health ",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcldGNWZFTDZ0NFduN0RQUU40cEpCN202OWhMRmRBTGx2REFSeVdOUUR3eFJpNlgyZ1RTX2VTYnBhVDJSS1BieF80Ylo0RzRpdE45UVA0SmNBT2FQb0M0OXRyZmZ5MjQ3UmRDckpOeHZsVEZaWUtmUGk4blE5RWlBYktQY2NIWi1iendBYkx3WHNucUIzSjgtYTlQcl9LWGFMa09z?oc=5",
-    "image": "",
-    "published_at": "Tue, 22 Dec 2026 21:45:00 GMT",
-    "fetched_at": "2026-12-24T16:17:14.289856+00:00"
   }
 ]
